@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  2,
-    "version":  "1.1.0+rev.2",
-    "publishedAt":  "2026-12-26T05:23:58.2607486Z",
-    "notes":  "Adds the owner-only Send Updates button and automatic app updates.",
+    "revision":  3,
+    "version":  "1.1.0+rev.3",
+    "publishedAt":  "2026-12-26T05:24:32.3688876Z",
+    "notes":  "Published from the Send Updates button: adds automatic app updates and the owner-only Send Updates button.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1023,6 +1023,21 @@
                          "size":  346,
                          "files":  {
                                        "updates/infinitecode-updates/plugin.toml":  "d6972ab7e3f0d982413f0df0d82e9269bd19840e7e977f10180462c5b87b3de9"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  3,
+                         "version":  "1.1.0+rev.3",
+                         "publishedAt":  "2026-12-26T05:24:32.3688876Z",
+                         "notes":  "Published from the Send Updates button: adds automatic app updates and the owner-only Send Updates button.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-3/payload-3.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
