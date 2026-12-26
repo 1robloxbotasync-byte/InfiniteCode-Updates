@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  19,
-    "version":  "1.1.13",
-    "publishedAt":  "2026-12-26T21:56:10.9718755Z",
-    "notes":  "InfiniteCode 1.1.13: owner-only Ban Logs button at the bottom-left of the window showing encrypted ban reports from every install with the prompt that triggered each ban, plus one-click ban revocation that clears the ban on the banned install.",
+    "revision":  20,
+    "version":  "1.1.14",
+    "publishedAt":  "2026-12-26T22:25:50.3350567Z",
+    "notes":  "InfiniteCode 1.1.14: Ban Logs now opens an inline panel right above the button in the bottom-left strip of the window instead of a popover. Pressing Ban Logs expands the full list of encrypted ban reports (host, user, reason, date, trigger, install id, report id and the full prompt each person used), shows how many are active or revoked, and keeps Refresh and Revoke ban / Undo revocation. The old popover never opened on the owner machine; the list is now rendered directly in the bottom strip so pressing the button always shows it.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -998,7 +998,7 @@
                   "tools/infinitecode-enforce.ps1":  "2cfde134f9ebcd4b8839986df47e1a27b292ccc4b2411826f6c300a5d85d4b07",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-publish.ps1":  "61845f2392da643b4594aac31abdb2eece76794cbce4548e4b236e7bf35a3f6b",
+                  "tools/infinitecode-publish.ps1":  "27a25ee9066fb59383fa112c262d5529b9d8104b3538bd17daf118c5cd8fe6f5",
                   "tools/infinitecode-setup.ps1":  "608a972f172ff8538246295d280599f218bcaf65f1e4643c4e9bfaa83c57cffc",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
@@ -1025,7 +1025,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "d4ffa3e97877fda3ceda2f23d5794e887947f8c41b8c6d64d6cd9069ee8b9d2c",
+                  "updates/infinitecode-updates/init.js":  "aa9c17e2325cdb24fd1ce32e49a540eeddb038af808a2b7401e1b8c06e56b0fa",
                   "updates/infinitecode-updates/plugin.toml":  "1d74c68b877c5fe41ffbdb3d2146b41cb5a11059853812eec44331b018b97aa4"
               },
     "releases":  [
@@ -2959,6 +2959,22 @@
                                        "tools/infinitecode-publish.ps1":  "61845f2392da643b4594aac31abdb2eece76794cbce4548e4b236e7bf35a3f6b",
                                        "tools/infinitecode-setup.ps1":  "608a972f172ff8538246295d280599f218bcaf65f1e4643c4e9bfaa83c57cffc",
                                        "updates/infinitecode-updates/init.js":  "d4ffa3e97877fda3ceda2f23d5794e887947f8c41b8c6d64d6cd9069ee8b9d2c"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  20,
+                         "version":  "1.1.14",
+                         "publishedAt":  "2026-12-26T22:25:50.3350567Z",
+                         "notes":  "InfiniteCode 1.1.14: Ban Logs now opens an inline panel right above the button in the bottom-left strip of the window instead of a popover. Pressing Ban Logs expands the full list of encrypted ban reports (host, user, reason, date, trigger, install id, report id and the full prompt each person used), shows how many are active or revoked, and keeps Refresh and Revoke ban / Undo revocation. The old popover never opened on the owner machine; the list is now rendered directly in the bottom strip so pressing the button always shows it.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.14/payload-1.1.14.zip",
+                         "sha256":  "8a39a2ee17a9809ef605fe979dc3df9b6dc1518b6c451dba39a38b4284f6ec17",
+                         "size":  13187,
+                         "files":  {
+                                       "tools/infinitecode-publish.ps1":  "27a25ee9066fb59383fa112c262d5529b9d8104b3538bd17daf118c5cd8fe6f5",
+                                       "updates/infinitecode-updates/init.js":  "aa9c17e2325cdb24fd1ce32e49a540eeddb038af808a2b7401e1b8c06e56b0fa"
                                    },
                          "deleted":  [
 
