@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  14,
-    "version":  "1.1.0+rev.14",
-    "publishedAt":  "2026-12-26T09:42:13.9498159Z",
-    "notes":  "Voice dictation: new microphone button in the message box toolbar (beside +, Build and the model picker). Click it, speak, and your words are typed into the chat as you talk; after about 2 seconds of silence it presses Send for you. Click the red mic again to stop and send immediately. Uses offline Windows speech recognition. Also in the command palette as \u0027Voice: dictate and send\u0027.",
+    "revision":  15,
+    "version":  "1.1.0+rev.15",
+    "publishedAt":  "2026-12-26T19:09:39.2183031Z",
+    "notes":  "better encryption",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1250,6 +1250,21 @@
                                        "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
                                        "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
                                        "tools/infinitecode-setup.ps1":  "75fc3a404855df3545e9fe8d847983e23f83ffe26f83283b609e1bcae1d6face"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  15,
+                         "version":  "1.1.0+rev.15",
+                         "publishedAt":  "2026-12-26T19:09:39.2183031Z",
+                         "notes":  "better encryption",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-15/payload-15.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
