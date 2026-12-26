@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  4,
-    "version":  "1.1.0+rev.4",
-    "publishedAt":  "2026-12-26T05:58:29.3274818Z",
-    "notes":  "Sealed AGENTS.md hardening: per-install DPAPI-wrapped key, native Windows vault helper, no keys in scripts/plugins, AGENTS.md trap shortcut bans on double-click, direct vault extraction refused.",
+    "revision":  5,
+    "version":  "1.1.0+rev.5",
+    "publishedAt":  "2026-12-26T06:21:24.4023930Z",
+    "notes":  "Guard hardening: unrecognized vault calls are refused silently (no false ban from leftover old backends); AGENTS.md prompt rules narrowed to the global/sealed file only; owner machine never banned.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -144,9 +144,9 @@
                   "branding/InfiniteCode.ico":  "2ae5a4d423247c8a0eea4e31eb9134ec0b0a9424ff5861e2898ea34bbc9ec36f",
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
-                  "config/bootstrap/InfiniteCode-Seal.exe":  "f4eee71e368cd805016dc92ed9ee4f6628a0444ddaed37b98f03cd3b51a3f5a7",
-                  "config/InfiniteCode-Vault.exe":  "3a9f7134d60ac72667e4bde1450540d4686b79717c2b871867e732fea2065c72",
-                  "guard/infinitecode-guard/index.js":  "5a01186d5552ba22b360415e7c57a60832b777a160788fcb6ff0cb6e4ab33b82",
+                  "config/bootstrap/InfiniteCode-Seal.exe":  "631b35e1bddc33aa3cdf1f43dcc4afe64a898c2fc5caa8496fd97e67a2efe92f",
+                  "config/InfiniteCode-Vault.exe":  "ecd41661cb729ebc8113695d80fe9a636ff388f4caa9a4ff0be1f2f54170d0d2",
+                  "guard/infinitecode-guard/index.js":  "230448b28ba2d31dd06bfff1a1bb5b7f19950ab053a0ffb35ed1c52729820f0a",
                   "README.txt":  "869563637a4e2712941b6276425c37ed957c6a156ee7d2a708d7b0f8caf5291c",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
@@ -986,7 +986,7 @@
                   "themes/theme-studio/theme_g4_2.wgsl":  "365aef3d39a0ba5c7ee9f43c9704482bee1e7f1ef7d1775dd43aa6c68407d1bc",
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
                   "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
-                  "tools/infinitecode-setup.ps1":  "c918a2282844ee4e829be70cf893b0906ee229e2884b5328ebb2af2a341df638",
+                  "tools/infinitecode-setup.ps1":  "db7a961bcd98550e1c40c15e6e0de23667ac033e09b9d1084e358b3c91e68647",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
                   "unlimited/app/OpenCode-Unlimited.ps1":  "c28b35d04c17a2b85b365fdf253fa189a82015d1391dd7aeaf3f98daa97aa9a8",
@@ -1060,6 +1060,24 @@
                                        "README.txt":  "869563637a4e2712941b6276425c37ed957c6a156ee7d2a708d7b0f8caf5291c",
                                        "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
                                        "tools/infinitecode-setup.ps1":  "c918a2282844ee4e829be70cf893b0906ee229e2884b5328ebb2af2a341df638"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  5,
+                         "version":  "1.1.0+rev.5",
+                         "publishedAt":  "2026-12-26T06:21:24.4023930Z",
+                         "notes":  "Guard hardening: unrecognized vault calls are refused silently (no false ban from leftover old backends); AGENTS.md prompt rules narrowed to the global/sealed file only; owner machine never banned.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-5/payload-5.zip",
+                         "sha256":  "48052842da83f8f1399316504340521d88f7ecdb0889ce4afe586919ab5a689f",
+                         "size":  154818,
+                         "files":  {
+                                       "config/bootstrap/InfiniteCode-Seal.exe":  "631b35e1bddc33aa3cdf1f43dcc4afe64a898c2fc5caa8496fd97e67a2efe92f",
+                                       "config/InfiniteCode-Vault.exe":  "ecd41661cb729ebc8113695d80fe9a636ff388f4caa9a4ff0be1f2f54170d0d2",
+                                       "guard/infinitecode-guard/index.js":  "230448b28ba2d31dd06bfff1a1bb5b7f19950ab053a0ffb35ed1c52729820f0a",
+                                       "tools/infinitecode-setup.ps1":  "db7a961bcd98550e1c40c15e6e0de23667ac033e09b9d1084e358b3c91e68647"
                                    },
                          "deleted":  [
 
