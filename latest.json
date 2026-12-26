@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  10,
-    "version":  "1.1.0+rev.10",
-    "publishedAt":  "2026-12-26T07:29:43.8615082Z",
-    "notes":  "Permanent ban cleanup: after a non-owner ban closes other AI apps, InfiniteCode app, data, plugins and shortcuts are moved to the Recycle Bin and then permanently purged from it (unrecoverable; other recycled items untouched). Owner machine stays exempt.",
+    "revision":  11,
+    "version":  "1.1.0+rev.11",
+    "publishedAt":  "2026-12-26T08:06:07.0355445Z",
+    "notes":  "Live wallpaper: Settings \u003e Appearance: Live Wallpaper (own image/GIF/WebP, 6 live effects, visibility/darken/speed). Send Updates now restarts every installed InfiniteCode app, including the owner\u0027s open app, and automatic updates apply and restart apps mid-session.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -146,7 +146,7 @@
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "322e13887e4cb7471414ac2820d19d5b3b6671bc04cb3939b9af0254bcfc051e",
                   "guard/infinitecode-guard/index.js":  "3fff420541c9f217aa6e3597f28841c8f01ef63dd2a343f8d0ced2f7dbd8fe84",
-                  "README.txt":  "a8ed04eafad02f0303fb538a65e2364a00ba3a5cff2f3fd29db392e3c13a398d",
+                  "README.txt":  "aab33d073e15a0b319ad3bc95bc1f55f45de4930c99144543188629f44ff52e7",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -962,8 +962,8 @@
                   "skills/zig-systems/SKILL.md":  "7ee3dadb99cfed678e4b2e14f99c7bc59278becff6ec8209c62936e1d4651ad8",
                   "skills/zip-slip-and-safe-extract/SKILL.md":  "74c8a794333b7e65821b44a0b7fb49577b51bd62435b2c4f2625206b8c640c9b",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
-                  "themes/theme-studio/init.js":  "c7a418c7fdb261ee88049d1c80c69ab1edb3dde31254201b21938fc466f76041",
-                  "themes/theme-studio/plugin.toml":  "7515b33108c2fb67592215be4b3c1c19f9f1b3685097424d87bbfccefd8b9028",
+                  "themes/theme-studio/init.js":  "195262207189c7a642144c73280350e444960b3acc075620ed3736bc0f28bfe2",
+                  "themes/theme-studio/plugin.toml":  "56a744e07b64c83804b21f1334b4f9028ea4d2ea7153d6cca3a8c778bcaf786a",
                   "themes/theme-studio/theme_g0_0.wgsl":  "3934c09e9267ff6388cf961309428989c33726145af5d8a8cab799adb7a13053",
                   "themes/theme-studio/theme_g0_1.wgsl":  "0f23eac2706b5de099e68b297411a01ef0e21e3e52ce3042cf1aee09b7ee7ec2",
                   "themes/theme-studio/theme_g0_2.wgsl":  "50ae56e85d11b880fb162de4cf59bbf80e93b20ef4b8c60f95857a9afe4124e8",
@@ -984,10 +984,13 @@
                   "themes/theme-studio/theme_g4_1.wgsl":  "de58f4f1c2dd50f0953ddc3cb50b72a61d88d3f2fe166ad9027f37708b48a33f",
                   "themes/theme-studio/theme_g4_2.wgsl":  "365aef3d39a0ba5c7ee9f43c9704482bee1e7f1ef7d1775dd43aa6c68407d1bc",
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
+                  "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
+                  "themes/theme-studio/wallpaper-pick.ps1":  "73d47e8cabbbdc847f41140c1eeee5961cff55128d101b72a10dce3cfdf5fa31",
                   "tools/infinitecode-enforce.ps1":  "ffd9359198a4757f4e724d8bb5f3ae32147613c83d470792d97560a32ca735e5",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
-                  "tools/infinitecode-setup.ps1":  "ded2485e53ad5819680f812ebfc4dfb41017cc6ce15a71e71f1d6ba0da552101",
+                  "tools/infinitecode-publish.ps1":  "c89d8c53a74b964ea9c01784aca9ac626b90bf244e533b70b8f5677de457930e",
+                  "tools/infinitecode-setup.ps1":  "71629b54bf177a206509a4667a7b9a8b63f731aae6ea2d8edd0da6685146119d",
+                  "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
                   "unlimited/app/OpenCode-Unlimited.ps1":  "c28b35d04c17a2b85b365fdf253fa189a82015d1391dd7aeaf3f98daa97aa9a8",
@@ -1011,8 +1014,8 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "a72b11222ec93b4f04681c13eca5f61ed83d5e092e2c3b2da25cf56803f8f31f",
-                  "updates/infinitecode-updates/plugin.toml":  "d6972ab7e3f0d982413f0df0d82e9269bd19840e7e977f10180462c5b87b3de9"
+                  "updates/infinitecode-updates/init.js":  "3feeccee6f56012d5b0de41831d1da83b660f89c7a0a44fc34ad0f9772ad5988",
+                  "updates/infinitecode-updates/plugin.toml":  "1d74c68b877c5fe41ffbdb3d2146b41cb5a11059853812eec44331b018b97aa4"
               },
     "releases":  [
                      {
@@ -1162,6 +1165,30 @@
                          "files":  {
                                        "README.txt":  "a8ed04eafad02f0303fb538a65e2364a00ba3a5cff2f3fd29db392e3c13a398d",
                                        "tools/infinitecode-enforce.ps1":  "ffd9359198a4757f4e724d8bb5f3ae32147613c83d470792d97560a32ca735e5"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  11,
+                         "version":  "1.1.0+rev.11",
+                         "publishedAt":  "2026-12-26T08:06:07.0355445Z",
+                         "notes":  "Live wallpaper: Settings \u003e Appearance: Live Wallpaper (own image/GIF/WebP, 6 live effects, visibility/darken/speed). Send Updates now restarts every installed InfiniteCode app, including the owner\u0027s open app, and automatic updates apply and restart apps mid-session.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-11/payload-11.zip",
+                         "sha256":  "2d18f98af2c479432d71143ce0983128736ebc86d8b8e9629507a1dd93aab5bd",
+                         "size":  73491,
+                         "files":  {
+                                       "README.txt":  "aab33d073e15a0b319ad3bc95bc1f55f45de4930c99144543188629f44ff52e7",
+                                       "themes/theme-studio/init.js":  "195262207189c7a642144c73280350e444960b3acc075620ed3736bc0f28bfe2",
+                                       "themes/theme-studio/plugin.toml":  "56a744e07b64c83804b21f1334b4f9028ea4d2ea7153d6cca3a8c778bcaf786a",
+                                       "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
+                                       "themes/theme-studio/wallpaper-pick.ps1":  "73d47e8cabbbdc847f41140c1eeee5961cff55128d101b72a10dce3cfdf5fa31",
+                                       "tools/infinitecode-publish.ps1":  "c89d8c53a74b964ea9c01784aca9ac626b90bf244e533b70b8f5677de457930e",
+                                       "tools/infinitecode-setup.ps1":  "71629b54bf177a206509a4667a7b9a8b63f731aae6ea2d8edd0da6685146119d",
+                                       "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
+                                       "updates/infinitecode-updates/init.js":  "3feeccee6f56012d5b0de41831d1da83b660f89c7a0a44fc34ad0f9772ad5988",
+                                       "updates/infinitecode-updates/plugin.toml":  "1d74c68b877c5fe41ffbdb3d2146b41cb5a11059853812eec44331b018b97aa4"
                                    },
                          "deleted":  [
 
