@@ -1,9 +1,9 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  8,
-    "version":  "1.1.0+rev.8",
-    "publishedAt":  "2026-12-26T07:11:45.4155449Z",
+    "revision":  9,
+    "version":  "1.1.0+rev.9",
+    "publishedAt":  "2026-12-26T07:16:55.1550834Z",
     "notes":  "better encrytion",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
@@ -1127,6 +1127,21 @@
                          "publishedAt":  "2026-12-26T07:11:45.4155449Z",
                          "notes":  "better encrytion",
                          "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-8/payload-8.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  9,
+                         "version":  "1.1.0+rev.9",
+                         "publishedAt":  "2026-12-26T07:16:55.1550834Z",
+                         "notes":  "better encrytion",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-9/payload-9.zip",
                          "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
                          "size":  22,
                          "files":  {
