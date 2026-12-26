@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  1,
-    "version":  "1.1.0+rev.1",
-    "publishedAt":  "2026-12-26T05:19:42.3730641Z",
-    "notes":  "InfiniteCode 1.1.0 baseline",
+    "revision":  2,
+    "version":  "1.1.0+rev.2",
+    "publishedAt":  "2026-12-26T05:23:58.2607486Z",
+    "notes":  "Adds the owner-only Send Updates button and automatic app updates.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1010,9 +1010,23 @@
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
                   "updates/infinitecode-updates/init.js":  "a72b11222ec93b4f04681c13eca5f61ed83d5e092e2c3b2da25cf56803f8f31f",
-                  "updates/infinitecode-updates/plugin.toml":  "dee1dcfb83165fa1b8d265806d5dbd39dec8473c57e310fb55b66cbff019bff4"
+                  "updates/infinitecode-updates/plugin.toml":  "d6972ab7e3f0d982413f0df0d82e9269bd19840e7e977f10180462c5b87b3de9"
               },
     "releases":  [
+                     {
+                         "revision":  2,
+                         "version":  "1.1.0+rev.2",
+                         "publishedAt":  "2026-12-26T05:23:58.2607486Z",
+                         "notes":  "Adds the owner-only Send Updates button and automatic app updates.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-2/payload-2.zip",
+                         "sha256":  "dd1b40be6d284945089ca4a63d76abadac88dccee591cd84862f254cfeab2742",
+                         "size":  346,
+                         "files":  {
+                                       "updates/infinitecode-updates/plugin.toml":  "d6972ab7e3f0d982413f0df0d82e9269bd19840e7e977f10180462c5b87b3de9"
+                                   },
+                         "deleted":  [
 
+                                     ]
+                     }
                  ]
 }
