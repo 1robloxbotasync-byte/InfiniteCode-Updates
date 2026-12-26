@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  13,
-    "version":  "1.1.0+rev.13",
-    "publishedAt":  "2026-12-26T08:52:40.0330590Z",
-    "notes":  "Windowless guard: the 5-minute guard task and Startup shortcut now run through InfiniteCode-Guard.exe instead of powershell.exe, so no PowerShell window flashes every 5 minutes. Older installs are switched automatically.",
+    "revision":  14,
+    "version":  "1.1.0+rev.14",
+    "publishedAt":  "2026-12-26T09:42:13.9498159Z",
+    "notes":  "Voice dictation: new microphone button in the message box toolbar (beside +, Build and the model picker). Click it, speak, and your words are typed into the chat as you talk; after about 2 seconds of silence it presses Send for you. Click the red mic again to stop and send immediately. Uses offline Windows speech recognition. Also in the command palette as \u0027Voice: dictate and send\u0027.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -146,7 +146,7 @@
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "322e13887e4cb7471414ac2820d19d5b3b6671bc04cb3939b9af0254bcfc051e",
                   "guard/infinitecode-guard/index.js":  "3fff420541c9f217aa6e3597f28841c8f01ef63dd2a343f8d0ced2f7dbd8fe84",
-                  "README.txt":  "e20f460c151ee78b21cbc437b1afcd8c7ba3e4534230e6a3dd74d08e4cb101d1",
+                  "README.txt":  "ecf38885de05e7eb6b260d81b64e9e8dd5abac2d6cb3449b7ae0bd00cd325c9a",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -961,6 +961,11 @@
                   "skills/zero-trust-architecture/SKILL.md":  "98fba3976b21c43f1d8f0d32d7e970eebdb9ad1fe89791f08ed2c924d42fb7ed",
                   "skills/zig-systems/SKILL.md":  "7ee3dadb99cfed678e4b2e14f99c7bc59278becff6ec8209c62936e1d4651ad8",
                   "skills/zip-slip-and-safe-extract/SKILL.md":  "74c8a794333b7e65821b44a0b7fb49577b51bd62435b2c4f2625206b8c640c9b",
+                  "themes/infinitecode-voice/bin/InfiniteCode-Voice.exe":  "a299ca3a9e11d177774746aac3efc55ceb9ee029d77d5df980ad81fe5ee888c6",
+                  "themes/infinitecode-voice/icons/mic.svg":  "bfdf4b70b602a13c1be83429087d7b9847949dc311164165bdc7355f51340655",
+                  "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
+                  "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
+                  "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
                   "themes/theme-studio/init.js":  "195262207189c7a642144c73280350e444960b3acc075620ed3736bc0f28bfe2",
                   "themes/theme-studio/plugin.toml":  "56a744e07b64c83804b21f1334b4f9028ea4d2ea7153d6cca3a8c778bcaf786a",
@@ -990,7 +995,7 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-publish.ps1":  "c89d8c53a74b964ea9c01784aca9ac626b90bf244e533b70b8f5677de457930e",
-                  "tools/infinitecode-setup.ps1":  "87b5ab245e9166c7ddbf29ca39c639b679fc2f25656a011b8f4506ab9393988a",
+                  "tools/infinitecode-setup.ps1":  "75fc3a404855df3545e9fe8d847983e23f83ffe26f83283b609e1bcae1d6face",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
@@ -1224,6 +1229,27 @@
                                        "tools/infinitecode-enforce.ps1":  "644bcde53815fb9cebfa011558c8ad7c9e1486387bc5e62e6fedd937e5029951",
                                        "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                                        "tools/infinitecode-setup.ps1":  "87b5ab245e9166c7ddbf29ca39c639b679fc2f25656a011b8f4506ab9393988a"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  14,
+                         "version":  "1.1.0+rev.14",
+                         "publishedAt":  "2026-12-26T09:42:13.9498159Z",
+                         "notes":  "Voice dictation: new microphone button in the message box toolbar (beside +, Build and the model picker). Click it, speak, and your words are typed into the chat as you talk; after about 2 seconds of silence it presses Send for you. Click the red mic again to stop and send immediately. Uses offline Windows speech recognition. Also in the command palette as \u0027Voice: dictate and send\u0027.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-14/payload-14.zip",
+                         "sha256":  "dfd766a217d7712f8e76008e19ffb7592b56d8fbfdeeec8cecfc44736d62e17d",
+                         "size":  27445,
+                         "files":  {
+                                       "README.txt":  "ecf38885de05e7eb6b260d81b64e9e8dd5abac2d6cb3449b7ae0bd00cd325c9a",
+                                       "themes/infinitecode-voice/bin/InfiniteCode-Voice.exe":  "a299ca3a9e11d177774746aac3efc55ceb9ee029d77d5df980ad81fe5ee888c6",
+                                       "themes/infinitecode-voice/icons/mic.svg":  "bfdf4b70b602a13c1be83429087d7b9847949dc311164165bdc7355f51340655",
+                                       "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
+                                       "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
+                                       "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
+                                       "tools/infinitecode-setup.ps1":  "75fc3a404855df3545e9fe8d847983e23f83ffe26f83283b609e1bcae1d6face"
                                    },
                          "deleted":  [
 
