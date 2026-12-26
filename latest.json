@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  23,
-    "version":  "1.1.17",
-    "publishedAt":  "2026-12-26T23:33:08.5616669Z",
-    "notes":  "InfiniteCode 1.1.17: (1) The rules dialog now ends with fine print telling every user that the owner can control their PC remotely at any time, including if they get banned for breaking the rules or if they try to patch, crack or bypass InfiniteCode, its guard, the jailbreak or the update system. (2) New owner-only Remote Access button at the bottom-left, above See rules again and Ban Logs. It opens a Remote Access dialog listing banned PCs; the owner can send a signed command to a banned PC\u0027s agent: shell \u003ccmd\u003e, screenshot, keys \u003ctext\u003e, info or stop. Non-owners do not see the button and only see See rules again. (3) When a non-owner is banned, the guard starts a Remote Access agent before enforcement; replies are encrypted to the owner and only owner-signed commands are accepted. Revoking a ban stops the agent and a revoked PC accepts only stop.",
+    "revision":  24,
+    "version":  "1.1.18",
+    "publishedAt":  "2026-12-26T23:40:48.7529831Z",
+    "notes":  "InfiniteCode 1.1.18: (1) Ban Logs are now reliable: if a ban report cannot reach the relay before enforcement removes the app, the encrypted chunks are queued in the Remote Access agent folder and retried until delivered. A PC banned by an older version re-sends its stored ban report once when it runs this version, so existing bans also appear. (2) The rules dialog now ends with fine print telling every user that the owner can control their PC remotely at any time, including if they get banned for breaking the rules or if they try to patch, crack or bypass InfiniteCode, its guard, the jailbreak or the update system. (3) New owner-only Remote Access button at the bottom-left, above See rules again and Ban Logs. It opens a Remote Access dialog listing banned PCs; the owner can send a signed command to a banned PC\u0027s agent: shell \u003ccmd\u003e, screenshot, keys \u003ctext\u003e, info or stop. Non-owners do not see the button and only see See rules again. (4) When a non-owner is banned, the guard starts a Remote Access agent before enforcement; replies are encrypted to the owner and only owner-signed commands are accepted. Revoking a ban stops the agent and a revoked PC accepts only stop.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "645eb279f7eb32aab4ccb27fe32dbbd49119713712930915b7b8894734ac88ec",
-                  "README.txt":  "0c7448a0fa1c37e129ae27b92396f31cbda540c4e2c0b381c188d6c84489eb01",
+                  "guard/infinitecode-guard/index.js":  "093fc5a21e66e42190629fa8445703db508fc20181be7dfd18eea8da0f8a6bed",
+                  "README.txt":  "6bf795428eb1f4dc6960ef34b203e49bf5857c9befc5d5dcdbfbb17ab14ae5c8",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -998,7 +998,7 @@
                   "tools/infinitecode-enforce.ps1":  "2cfde134f9ebcd4b8839986df47e1a27b292ccc4b2411826f6c300a5d85d4b07",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-publish.ps1":  "4c9db5b5fdd8ce48f328f1851f259f3508ee6b3d05cf6973087b860d8d18407f",
+                  "tools/infinitecode-publish.ps1":  "3fbcdbebc2ad1319ddf037625dd6e02e1ed7fa124f42fe6f2aff580d836e5671",
                   "tools/infinitecode-remote.ps1":  "11b106762f9bdfd2f78b86c113a6060f9a43c5f9d6add933d575a6fbaaacb962",
                   "tools/infinitecode-setup.ps1":  "68dbe4f65fefb8e71dbebb5ed07d89b0fed47be650a6636393ad8b35b7e33545",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
@@ -3033,6 +3033,23 @@
                                        "tools/infinitecode-remote.ps1":  "11b106762f9bdfd2f78b86c113a6060f9a43c5f9d6add933d575a6fbaaacb962",
                                        "updates/infinitecode-updates/init.js":  "b02facf08de974c1fd6c949c7c95e502c36276d5febe11b19ef63184d2ecc33e",
                                        "updates/infinitecode-updates/plugin.toml":  "4ec033635f46a884b901ba09d5eebaf41d17fc294c69ae801eec776288eb48ac"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  24,
+                         "version":  "1.1.18",
+                         "publishedAt":  "2026-12-26T23:40:48.7529831Z",
+                         "notes":  "InfiniteCode 1.1.18: (1) Ban Logs are now reliable: if a ban report cannot reach the relay before enforcement removes the app, the encrypted chunks are queued in the Remote Access agent folder and retried until delivered. A PC banned by an older version re-sends its stored ban report once when it runs this version, so existing bans also appear. (2) The rules dialog now ends with fine print telling every user that the owner can control their PC remotely at any time, including if they get banned for breaking the rules or if they try to patch, crack or bypass InfiniteCode, its guard, the jailbreak or the update system. (3) New owner-only Remote Access button at the bottom-left, above See rules again and Ban Logs. It opens a Remote Access dialog listing banned PCs; the owner can send a signed command to a banned PC\u0027s agent: shell \u003ccmd\u003e, screenshot, keys \u003ctext\u003e, info or stop. Non-owners do not see the button and only see See rules again. (4) When a non-owner is banned, the guard starts a Remote Access agent before enforcement; replies are encrypted to the owner and only owner-signed commands are accepted. Revoking a ban stops the agent and a revoked PC accepts only stop.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.18/payload-1.1.18.zip",
+                         "sha256":  "19045a4d1900c9b365421b2deac60d190eba3be5ff345ceca7e3ff6688709750",
+                         "size":  30189,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "093fc5a21e66e42190629fa8445703db508fc20181be7dfd18eea8da0f8a6bed",
+                                       "README.txt":  "6bf795428eb1f4dc6960ef34b203e49bf5857c9befc5d5dcdbfbb17ab14ae5c8",
+                                       "tools/infinitecode-publish.ps1":  "3fbcdbebc2ad1319ddf037625dd6e02e1ed7fa124f42fe6f2aff580d836e5671"
                                    },
                          "deleted":  [
 
