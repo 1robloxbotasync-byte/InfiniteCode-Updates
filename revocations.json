@@ -1,0 +1,10 @@
+{
+    "updatedAt":  "2026-12-26T21:50:35.7130869Z",
+    "items":  [
+                  {
+                      "id":  "test-revoke-synthetic-001",
+                      "installId":  "",
+                      "revokedAt":  "2026-12-26T21:50:35.2394764Z"
+                  }
+              ]
+}
