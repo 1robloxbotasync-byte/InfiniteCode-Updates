@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  12,
-    "version":  "1.1.0+rev.12",
-    "publishedAt":  "2026-12-26T08:33:21.4582868Z",
-    "notes":  "Fix \u0027Compaction summary reached the output token limit\u0027: compaction summaries now run on the low reasoning-effort variant of the free DeepSeek model, and compaction triggers by half the context window so summaries keep full output room. Existing user settings are preserved unless missing or unsafe.",
+    "revision":  13,
+    "version":  "1.1.0+rev.13",
+    "publishedAt":  "2026-12-26T08:52:40.0330590Z",
+    "notes":  "Windowless guard: the 5-minute guard task and Startup shortcut now run through InfiniteCode-Guard.exe instead of powershell.exe, so no PowerShell window flashes every 5 minutes. Older installs are switched automatically.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -146,7 +146,7 @@
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "322e13887e4cb7471414ac2820d19d5b3b6671bc04cb3939b9af0254bcfc051e",
                   "guard/infinitecode-guard/index.js":  "3fff420541c9f217aa6e3597f28841c8f01ef63dd2a343f8d0ced2f7dbd8fe84",
-                  "README.txt":  "1398625044f6cb9a42bb7e2e70492c03dadfbe823c4af9d4fa9564a59cfdcb69",
+                  "README.txt":  "e20f460c151ee78b21cbc437b1afcd8c7ba3e4534230e6a3dd74d08e4cb101d1",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -986,10 +986,11 @@
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "73d47e8cabbbdc847f41140c1eeee5961cff55128d101b72a10dce3cfdf5fa31",
-                  "tools/infinitecode-enforce.ps1":  "ffd9359198a4757f4e724d8bb5f3ae32147613c83d470792d97560a32ca735e5",
+                  "tools/infinitecode-enforce.ps1":  "644bcde53815fb9cebfa011558c8ad7c9e1486387bc5e62e6fedd937e5029951",
+                  "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-publish.ps1":  "c89d8c53a74b964ea9c01784aca9ac626b90bf244e533b70b8f5677de457930e",
-                  "tools/infinitecode-setup.ps1":  "d08270fbe3bf9d252ca76c814a1629a0fde12df6cc7b31631c3b93a0393711b1",
+                  "tools/infinitecode-setup.ps1":  "87b5ab245e9166c7ddbf29ca39c639b679fc2f25656a011b8f4506ab9393988a",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
@@ -1205,6 +1206,24 @@
                          "files":  {
                                        "README.txt":  "1398625044f6cb9a42bb7e2e70492c03dadfbe823c4af9d4fa9564a59cfdcb69",
                                        "tools/infinitecode-setup.ps1":  "d08270fbe3bf9d252ca76c814a1629a0fde12df6cc7b31631c3b93a0393711b1"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  13,
+                         "version":  "1.1.0+rev.13",
+                         "publishedAt":  "2026-12-26T08:52:40.0330590Z",
+                         "notes":  "Windowless guard: the 5-minute guard task and Startup shortcut now run through InfiniteCode-Guard.exe instead of powershell.exe, so no PowerShell window flashes every 5 minutes. Older installs are switched automatically.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-13/payload-13.zip",
+                         "sha256":  "fe8f3372e49ac4bc6c5fb98c7000a9fda29c6fa8d772774bf5f1ab5ee9ca13d4",
+                         "size":  114776,
+                         "files":  {
+                                       "README.txt":  "e20f460c151ee78b21cbc437b1afcd8c7ba3e4534230e6a3dd74d08e4cb101d1",
+                                       "tools/infinitecode-enforce.ps1":  "644bcde53815fb9cebfa011558c8ad7c9e1486387bc5e62e6fedd937e5029951",
+                                       "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
+                                       "tools/infinitecode-setup.ps1":  "87b5ab245e9166c7ddbf29ca39c639b679fc2f25656a011b8f4506ab9393988a"
                                    },
                          "deleted":  [
 
