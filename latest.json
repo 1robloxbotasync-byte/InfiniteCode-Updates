@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  9,
-    "version":  "1.1.0+rev.9",
-    "publishedAt":  "2026-12-26T07:16:55.1550834Z",
-    "notes":  "better encrytion",
+    "revision":  10,
+    "version":  "1.1.0+rev.10",
+    "publishedAt":  "2026-12-26T07:29:43.8615082Z",
+    "notes":  "Permanent ban cleanup: after a non-owner ban closes other AI apps, InfiniteCode app, data, plugins and shortcuts are moved to the Recycle Bin and then permanently purged from it (unrecoverable; other recycled items untouched). Owner machine stays exempt.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -146,7 +146,7 @@
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "322e13887e4cb7471414ac2820d19d5b3b6671bc04cb3939b9af0254bcfc051e",
                   "guard/infinitecode-guard/index.js":  "3fff420541c9f217aa6e3597f28841c8f01ef63dd2a343f8d0ced2f7dbd8fe84",
-                  "README.txt":  "adbf01f5267e5c000e2472543df1e1c26c3a0461655a5f17f9e8ddbb40545e45",
+                  "README.txt":  "a8ed04eafad02f0303fb538a65e2364a00ba3a5cff2f3fd29db392e3c13a398d",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -984,7 +984,7 @@
                   "themes/theme-studio/theme_g4_1.wgsl":  "de58f4f1c2dd50f0953ddc3cb50b72a61d88d3f2fe166ad9027f37708b48a33f",
                   "themes/theme-studio/theme_g4_2.wgsl":  "365aef3d39a0ba5c7ee9f43c9704482bee1e7f1ef7d1775dd43aa6c68407d1bc",
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
-                  "tools/infinitecode-enforce.ps1":  "ddb73404fd934346267993ef0429eba9c9d47a867ac7df84d4c341c3ca8d49d1",
+                  "tools/infinitecode-enforce.ps1":  "ffd9359198a4757f4e724d8bb5f3ae32147613c83d470792d97560a32ca735e5",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
                   "tools/infinitecode-setup.ps1":  "ded2485e53ad5819680f812ebfc4dfb41017cc6ce15a71e71f1d6ba0da552101",
@@ -1146,6 +1146,22 @@
                          "size":  22,
                          "files":  {
 
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  10,
+                         "version":  "1.1.0+rev.10",
+                         "publishedAt":  "2026-12-26T07:29:43.8615082Z",
+                         "notes":  "Permanent ban cleanup: after a non-owner ban closes other AI apps, InfiniteCode app, data, plugins and shortcuts are moved to the Recycle Bin and then permanently purged from it (unrecoverable; other recycled items untouched). Owner machine stays exempt.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-10/payload-10.zip",
+                         "sha256":  "4e02d82d20b61fd1514ac3a9a0d6a66028d596633e9750fe7a3b1f83599995c8",
+                         "size":  7262,
+                         "files":  {
+                                       "README.txt":  "a8ed04eafad02f0303fb538a65e2364a00ba3a5cff2f3fd29db392e3c13a398d",
+                                       "tools/infinitecode-enforce.ps1":  "ffd9359198a4757f4e724d8bb5f3ae32147613c83d470792d97560a32ca735e5"
                                    },
                          "deleted":  [
 
