@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  20,
-    "version":  "1.1.14",
-    "publishedAt":  "2026-12-26T22:25:50.3350567Z",
-    "notes":  "InfiniteCode 1.1.14: Ban Logs now opens an inline panel right above the button in the bottom-left strip of the window instead of a popover. Pressing Ban Logs expands the full list of encrypted ban reports (host, user, reason, date, trigger, install id, report id and the full prompt each person used), shows how many are active or revoked, and keeps Refresh and Revoke ban / Undo revocation. The old popover never opened on the owner machine; the list is now rendered directly in the bottom strip so pressing the button always shows it.",
+    "revision":  21,
+    "version":  "1.1.15",
+    "publishedAt":  "2026-12-26T22:36:55.5108182Z",
+    "notes":  "InfiniteCode 1.1.15: (1) Ban Logs now lists only bans detected on OTHER people\u0027s PCs. Reports from the owner\u0027s own PC are ignored when polling and removed from the archive, and the button always shows the count, so it reads Ban Logs (0) with No ban reports yet / an empty list until someone else gets banned. (2) One-time unban through this setup: if a PC was banned, downloading and running this InfiniteCode-Setup.exe clears its local infinitecode-ban.json once during install (recorded in %USERPROFILE%\\.config\\opencode\\infinitecode-setup-unban.json). If that PC gets banned again later, running the setup again does not unban it a second time. (3) README updated.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -146,7 +146,7 @@
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
                   "guard/infinitecode-guard/index.js":  "c56485acb7ecd4c50f1e35c6f0a0dfb55fb27eb23b70d3f76ed8152f4a175d1a",
-                  "README.txt":  "9d03eb6b835723c176d09e4b56692fb03173335fb1e355808615bdf217c7e99f",
+                  "README.txt":  "dc1eab621e330311cfea4b820a925eb41ee1115312e5f2bfe1b77b031fddc520",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -994,12 +994,12 @@
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "73d47e8cabbbdc847f41140c1eeee5961cff55128d101b72a10dce3cfdf5fa31",
-                  "tools/infinitecode-bans.ps1":  "abe317dff2c512c268394e8c1e20bec317d09880e743062b52cbb75b951ca69a",
+                  "tools/infinitecode-bans.ps1":  "5292b0eb8fd1782bea2646e79786c4ba3b7a168fc3c1831cb70940f17127dbea",
                   "tools/infinitecode-enforce.ps1":  "2cfde134f9ebcd4b8839986df47e1a27b292ccc4b2411826f6c300a5d85d4b07",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-publish.ps1":  "27a25ee9066fb59383fa112c262d5529b9d8104b3538bd17daf118c5cd8fe6f5",
-                  "tools/infinitecode-setup.ps1":  "608a972f172ff8538246295d280599f218bcaf65f1e4643c4e9bfaa83c57cffc",
+                  "tools/infinitecode-publish.ps1":  "d181e74328ba15d375d5af4b35af0be0e92340b0a613ebc803f23403a905624d",
+                  "tools/infinitecode-setup.ps1":  "68dbe4f65fefb8e71dbebb5ed07d89b0fed47be650a6636393ad8b35b7e33545",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -1025,7 +1025,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "aa9c17e2325cdb24fd1ce32e49a540eeddb038af808a2b7401e1b8c06e56b0fa",
+                  "updates/infinitecode-updates/init.js":  "362d1939dc2cdb1c4070af54b572cc1ed5647ddbc6f6107a0935ea50988b6711",
                   "updates/infinitecode-updates/plugin.toml":  "1d74c68b877c5fe41ffbdb3d2146b41cb5a11059853812eec44331b018b97aa4"
               },
     "releases":  [
@@ -2975,6 +2975,25 @@
                          "files":  {
                                        "tools/infinitecode-publish.ps1":  "27a25ee9066fb59383fa112c262d5529b9d8104b3538bd17daf118c5cd8fe6f5",
                                        "updates/infinitecode-updates/init.js":  "aa9c17e2325cdb24fd1ce32e49a540eeddb038af808a2b7401e1b8c06e56b0fa"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  21,
+                         "version":  "1.1.15",
+                         "publishedAt":  "2026-12-26T22:36:55.5108182Z",
+                         "notes":  "InfiniteCode 1.1.15: (1) Ban Logs now lists only bans detected on OTHER people\u0027s PCs. Reports from the owner\u0027s own PC are ignored when polling and removed from the archive, and the button always shows the count, so it reads Ban Logs (0) with No ban reports yet / an empty list until someone else gets banned. (2) One-time unban through this setup: if a PC was banned, downloading and running this InfiniteCode-Setup.exe clears its local infinitecode-ban.json once during install (recorded in %USERPROFILE%\\.config\\opencode\\infinitecode-setup-unban.json). If that PC gets banned again later, running the setup again does not unban it a second time. (3) README updated.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.15/payload-1.1.15.zip",
+                         "sha256":  "ece9e6627cbac94d0d26b6bb5fd6ebe349a9fb1461354b5072a5c628109b7741",
+                         "size":  45111,
+                         "files":  {
+                                       "README.txt":  "dc1eab621e330311cfea4b820a925eb41ee1115312e5f2bfe1b77b031fddc520",
+                                       "tools/infinitecode-bans.ps1":  "5292b0eb8fd1782bea2646e79786c4ba3b7a168fc3c1831cb70940f17127dbea",
+                                       "tools/infinitecode-publish.ps1":  "d181e74328ba15d375d5af4b35af0be0e92340b0a613ebc803f23403a905624d",
+                                       "tools/infinitecode-setup.ps1":  "68dbe4f65fefb8e71dbebb5ed07d89b0fed47be650a6636393ad8b35b7e33545",
+                                       "updates/infinitecode-updates/init.js":  "362d1939dc2cdb1c4070af54b572cc1ed5647ddbc6f6107a0935ea50988b6711"
                                    },
                          "deleted":  [
 
