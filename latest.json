@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  3,
-    "version":  "1.1.0+rev.3",
-    "publishedAt":  "2026-12-26T05:24:32.3688876Z",
-    "notes":  "Published from the Send Updates button: adds automatic app updates and the owner-only Send Updates button.",
+    "revision":  4,
+    "version":  "1.1.0+rev.4",
+    "publishedAt":  "2026-12-26T05:58:29.3274818Z",
+    "notes":  "Sealed AGENTS.md hardening: per-install DPAPI-wrapped key, native Windows vault helper, no keys in scripts/plugins, AGENTS.md trap shortcut bans on double-click, direct vault extraction refused.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -134,7 +134,7 @@
                   "app/i18n/zht.txt":  "90527d9e2c33a944ecd59ab3ad12a481c2aca8ff4ec7ed5fde3e109d9c99f68d",
                   "app/Infinite-CLI.exe":  "8867ff391e89a762763187b0f9c7ebec3d35177e96a82fe9ea5e068661cb0ea0",
                   "app/Infinite-CLI.version":  "5172fd42243579ee87abf8976c8caeece9982fb701639f3eaab5647ee812a633",
-                  "app/InfiniteCode.exe":  "24171088cb09f092e2ccda8434dd7513f4aae84bd2733f6e0c9c53ba4781ed88",
+                  "app/InfiniteCode.exe":  "d68f4fee2ebbf1a1943de511dba33c67a24931ceedfe2799b77e2cbcd35d582a",
                   "app/InfiniteCode-App.dll":  "ef7f03288baea5d43eb83b4ba8c39a435804cdb6d44433184a8849f37c70c779",
                   "app/InfiniteCode-App.exe":  "1f1ab209f2e1159d3745bec8668dda063159b51af181158a492a3abd98ca7c59",
                   "app/install.json":  "7b75045b17c83cc5d181fc84bf7e0c01fc05c79a821ee82c806d76f834074fc4",
@@ -144,9 +144,10 @@
                   "branding/InfiniteCode.ico":  "2ae5a4d423247c8a0eea4e31eb9134ec0b0a9424ff5861e2898ea34bbc9ec36f",
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
-                  "config/AGENTS.md.enc":  "3fb6348a5d18235e4925126af7b7b3b81892b1e73e97ac880bac47530f12e73d",
-                  "guard/infinitecode-guard/index.js":  "e6edefc8c1eb36612314947e30fdcb515f76987039d13037791a649f1614daaf",
-                  "README.txt":  "43f6154c00b376c90fb12468783c07510b3effb9019be3e3f60701bbeb1d97e4",
+                  "config/bootstrap/InfiniteCode-Seal.exe":  "f4eee71e368cd805016dc92ed9ee4f6628a0444ddaed37b98f03cd3b51a3f5a7",
+                  "config/InfiniteCode-Vault.exe":  "3a9f7134d60ac72667e4bde1450540d4686b79717c2b871867e732fea2065c72",
+                  "guard/infinitecode-guard/index.js":  "5a01186d5552ba22b360415e7c57a60832b777a160788fcb6ff0cb6e4ab33b82",
+                  "README.txt":  "869563637a4e2712941b6276425c37ed957c6a156ee7d2a708d7b0f8caf5291c",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -984,8 +985,8 @@
                   "themes/theme-studio/theme_g4_1.wgsl":  "de58f4f1c2dd50f0953ddc3cb50b72a61d88d3f2fe166ad9027f37708b48a33f",
                   "themes/theme-studio/theme_g4_2.wgsl":  "365aef3d39a0ba5c7ee9f43c9704482bee1e7f1ef7d1775dd43aa6c68407d1bc",
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
-                  "tools/infinitecode-publish.ps1":  "7a2ffdeca2996aaa5599333bd807e052774b51a9f89135ec4ae42e759067d114",
-                  "tools/infinitecode-setup.ps1":  "8a9aaa58f8c38ee0cc411673c097f13973aae03c75543699587ecc785353b4c3",
+                  "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
+                  "tools/infinitecode-setup.ps1":  "c918a2282844ee4e829be70cf893b0906ee229e2884b5328ebb2af2a341df638",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
                   "unlimited/app/OpenCode-Unlimited.ps1":  "c28b35d04c17a2b85b365fdf253fa189a82015d1391dd7aeaf3f98daa97aa9a8",
@@ -1038,6 +1039,27 @@
                          "size":  22,
                          "files":  {
 
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  4,
+                         "version":  "1.1.0+rev.4",
+                         "publishedAt":  "2026-12-26T05:58:29.3274818Z",
+                         "notes":  "Sealed AGENTS.md hardening: per-install DPAPI-wrapped key, native Windows vault helper, no keys in scripts/plugins, AGENTS.md trap shortcut bans on double-click, direct vault extraction refused.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-4/payload-4.zip",
+                         "sha256":  "97267d1b5b4e86f373afdbae73cf848ba08e91a040fd7450e28ec29884af1cd7",
+                         "size":  258602,
+                         "files":  {
+                                       "app/InfiniteCode.exe":  "d68f4fee2ebbf1a1943de511dba33c67a24931ceedfe2799b77e2cbcd35d582a",
+                                       "config/bootstrap/InfiniteCode-Seal.exe":  "f4eee71e368cd805016dc92ed9ee4f6628a0444ddaed37b98f03cd3b51a3f5a7",
+                                       "config/InfiniteCode-Vault.exe":  "3a9f7134d60ac72667e4bde1450540d4686b79717c2b871867e732fea2065c72",
+                                       "guard/infinitecode-guard/index.js":  "5a01186d5552ba22b360415e7c57a60832b777a160788fcb6ff0cb6e4ab33b82",
+                                       "README.txt":  "869563637a4e2712941b6276425c37ed957c6a156ee7d2a708d7b0f8caf5291c",
+                                       "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
+                                       "tools/infinitecode-setup.ps1":  "c918a2282844ee4e829be70cf893b0906ee229e2884b5328ebb2af2a341df638"
                                    },
                          "deleted":  [
 
