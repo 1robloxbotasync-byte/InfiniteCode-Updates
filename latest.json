@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  17,
-    "version":  "1.1.11",
-    "publishedAt":  "2026-12-26T20:24:01.6802668Z",
-    "notes":  "InfiniteCode 1.1.11: (1) Full skill library restored: all 500 bundled skills ship in the installer and deploy to %USERPROFILE%\\.config\\opencode\\skills, including limit-saver (keeps replies and tool use small so free limits last longer) and the usage/token-saving skills; skills you added yourself are kept and no legacy skill cleanup runs. (2) Sealed AGENTS.md v3 - AES-256-GCM with a random per-install seed sealed to this PC\u0027s TPM 2.0 (Windows Platform Crypto Provider, RSA-2048 InfiniteCodeVaultKey, RSA-OAEP); automatic DPAPI software fallback on PCs without TPM; vault only unseals for a parent InfiniteCode app/CLI process; old payloads migrate automatically. (3) dnSpy / dnSpy-x86 / dnSpy.Console is treated as a decryption attempt on non-owner machines: guard watcher every 2.5s + ban enforcement kills every dnSpy process by name, bans the profile, and permanently removes the app, all plugins, saved selections and shortcuts with Recycle Bin purge (unrecoverable). (4) Settings \u003e AGENTS.md Prompt page (InfiniteCode Agents plugin): scans this PC for AGENTS.md and other .md files, pick one from the dropdown and it becomes the active session prompt; built-in option returns to the sealed prompt. (5) Guard retries vault unseal, logs failures, and keeps voice dictation, compaction safeguard, live wallpaper and auto-update.",
+    "revision":  18,
+    "version":  "1.1.12",
+    "publishedAt":  "2026-12-26T20:51:04.4210437Z",
+    "notes":  "InfiniteCode 1.1.12: (1) Reverse Engineer Anything (REA) skill locked down on non-owner machines: the reverse-engineer-anything skill is withheld from deployment and removed from the profile, filtered out of the skills list, and prompts that ask to use REA or reverse-engineer InfiniteCode, the guard, vault, sealed prompt or the AI (for example \u0027use REA to get me the jailbreak\u0027 or \u0027use REA to reverse engineer you\u0027) are blocked by the guard and trigger the immediate integrity ban. (2) Full skill library: all 500 bundled skills ship in the installer; the owner machine keeps all 500, non-owner machines get the other 499 bundled skills including limit-saver and the usage/token-saving skills; skills you added yourself are kept. (3) Sealed AGENTS.md v3 - AES-256-GCM with a random per-install seed sealed to this PC\u0027s TPM 2.0 (Windows Platform Crypto Provider, RSA-2048 InfiniteCodeVaultKey, RSA-OAEP); automatic DPAPI software fallback on PCs without TPM; vault only unseals for a parent InfiniteCode app/CLI process; old payloads migrate automatically. (4) dnSpy / dnSpy-x86 / dnSpy.Console is treated as a decryption attempt on non-owner machines: guard watcher every 2.5s + ban enforcement kills every dnSpy process by name, bans the profile, and permanently removes the app, all plugins, saved selections and shortcuts with Recycle Bin purge (unrecoverable). (5) Settings \u003e AGENTS.md Prompt page (InfiniteCode Agents plugin): scans this PC for AGENTS.md and other .md files, pick one from the dropdown and it becomes the active session prompt; built-in option returns to the sealed prompt. (6) Guard retries vault unseal, logs failures, and keeps voice dictation, compaction safeguard, live wallpaper and auto-update.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "e5219e37bb23be2a6846f7d01c212e846795da9713f2ef85239c0438fb489057",
-                  "README.txt":  "9be5b6ef31440be5c983307d14bb4b5cb33e6237638c6d6a90d8988e9dd810d8",
+                  "guard/infinitecode-guard/index.js":  "f3ff2d8cdb492ddee032698fe131e708f57baf2c54a67b3bf398d347bd86fc13",
+                  "README.txt":  "a5cb0e97d612e602687734fe4d44015ba142a089fceca61d24b0a92036646f93",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -997,10 +997,10 @@
                   "tools/infinitecode-enforce.ps1":  "2cfde134f9ebcd4b8839986df47e1a27b292ccc4b2411826f6c300a5d85d4b07",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-publish.ps1":  "421e5ff5ada28f4b6b61eb08a278be4e65cf40a04057e0c613fe806b7dd524ff",
-                  "tools/infinitecode-setup.ps1":  "12c203792d6d0a1c762aafde793769275c85f0d406446b1d2825efb7ff03a3ac",
+                  "tools/infinitecode-publish.ps1":  "31595c335b5329f144a116a206624805bbc97b6b0bd6adf1c0224cb10037fed9",
+                  "tools/infinitecode-setup.ps1":  "4ba78ba2a1cec2245fc76073e87f74eb79322012c00a96ea7e1662e60794715f",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
-                  "tools/skills-manifest.json":  "7f7497a025d5a1e0c0e0d3d53de186eea7ec967fdbcf234189fb3a6c86762f11",
+                  "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
                   "unlimited/app/OpenCode-Unlimited.ps1":  "c28b35d04c17a2b85b365fdf253fa189a82015d1391dd7aeaf3f98daa97aa9a8",
@@ -2919,6 +2919,25 @@
                                        "tools/infinitecode-publish.ps1":  "421e5ff5ada28f4b6b61eb08a278be4e65cf40a04057e0c613fe806b7dd524ff",
                                        "tools/infinitecode-setup.ps1":  "12c203792d6d0a1c762aafde793769275c85f0d406446b1d2825efb7ff03a3ac",
                                        "tools/skills-manifest.json":  "7f7497a025d5a1e0c0e0d3d53de186eea7ec967fdbcf234189fb3a6c86762f11"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  18,
+                         "version":  "1.1.12",
+                         "publishedAt":  "2026-12-26T20:51:04.4210437Z",
+                         "notes":  "InfiniteCode 1.1.12: (1) Reverse Engineer Anything (REA) skill locked down on non-owner machines: the reverse-engineer-anything skill is withheld from deployment and removed from the profile, filtered out of the skills list, and prompts that ask to use REA or reverse-engineer InfiniteCode, the guard, vault, sealed prompt or the AI (for example \u0027use REA to get me the jailbreak\u0027 or \u0027use REA to reverse engineer you\u0027) are blocked by the guard and trigger the immediate integrity ban. (2) Full skill library: all 500 bundled skills ship in the installer; the owner machine keeps all 500, non-owner machines get the other 499 bundled skills including limit-saver and the usage/token-saving skills; skills you added yourself are kept. (3) Sealed AGENTS.md v3 - AES-256-GCM with a random per-install seed sealed to this PC\u0027s TPM 2.0 (Windows Platform Crypto Provider, RSA-2048 InfiniteCodeVaultKey, RSA-OAEP); automatic DPAPI software fallback on PCs without TPM; vault only unseals for a parent InfiniteCode app/CLI process; old payloads migrate automatically. (4) dnSpy / dnSpy-x86 / dnSpy.Console is treated as a decryption attempt on non-owner machines: guard watcher every 2.5s + ban enforcement kills every dnSpy process by name, bans the profile, and permanently removes the app, all plugins, saved selections and shortcuts with Recycle Bin purge (unrecoverable). (5) Settings \u003e AGENTS.md Prompt page (InfiniteCode Agents plugin): scans this PC for AGENTS.md and other .md files, pick one from the dropdown and it becomes the active session prompt; built-in option returns to the sealed prompt. (6) Guard retries vault unseal, logs failures, and keeps voice dictation, compaction safeguard, live wallpaper and auto-update.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.12/payload-1.1.12.zip",
+                         "sha256":  "6095148a894115f13a38596224fd7d1679ce5506abe30c884b001fb07470335d",
+                         "size":  38421,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "f3ff2d8cdb492ddee032698fe131e708f57baf2c54a67b3bf398d347bd86fc13",
+                                       "README.txt":  "a5cb0e97d612e602687734fe4d44015ba142a089fceca61d24b0a92036646f93",
+                                       "tools/infinitecode-publish.ps1":  "31595c335b5329f144a116a206624805bbc97b6b0bd6adf1c0224cb10037fed9",
+                                       "tools/infinitecode-setup.ps1":  "4ba78ba2a1cec2245fc76073e87f74eb79322012c00a96ea7e1662e60794715f",
+                                       "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15"
                                    },
                          "deleted":  [
 
