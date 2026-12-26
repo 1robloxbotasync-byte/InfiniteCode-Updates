@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  6,
-    "version":  "1.1.0+rev.6",
-    "publishedAt":  "2026-12-26T06:46:29.8794781Z",
-    "notes":  "Ban enforcement + remote lockdown: non-owner AI-agent extraction bans and closes other AI apps; ban moves app/data/plugins/shortcuts to Recycle Bin; owner machine always exempt; vault re-bans direct extraction; lockdown.json switch.",
+    "revision":  7,
+    "version":  "1.1.0+rev.7",
+    "publishedAt":  "2026-12-26T06:50:18.2896109Z",
+    "notes":  "Ban cleanup scope fix: only closes AI apps running from the banned user\u0027s own profile (never other users/system processes); owner machine remains exempt.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -984,10 +984,10 @@
                   "themes/theme-studio/theme_g4_1.wgsl":  "de58f4f1c2dd50f0953ddc3cb50b72a61d88d3f2fe166ad9027f37708b48a33f",
                   "themes/theme-studio/theme_g4_2.wgsl":  "365aef3d39a0ba5c7ee9f43c9704482bee1e7f1ef7d1775dd43aa6c68407d1bc",
                   "themes/theme-studio/theme_g4_3.wgsl":  "9da235ea75296cf4e7200f7e3a126e55e73a69b224be202cabe2f0ed9945385a",
-                  "tools/infinitecode-enforce.ps1":  "15718f63858241fafd88b31e6e98ee7e73fe507fe6bb3fd779c55c8704ffab28",
+                  "tools/infinitecode-enforce.ps1":  "ddb73404fd934346267993ef0429eba9c9d47a867ac7df84d4c341c3ca8d49d1",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-publish.ps1":  "5f7e460f46f2e524aebd65c1e4e0ff34157c3e44703a8955dc6b4761e83039e9",
-                  "tools/infinitecode-setup.ps1":  "7e01bac796c8ea5b8a3e2f660ced1a1dc6e8ade59f50235a1167659cee71e3c0",
+                  "tools/infinitecode-setup.ps1":  "ded2485e53ad5819680f812ebfc4dfb41017cc6ce15a71e71f1d6ba0da552101",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
                   "unlimited/app/OpenCode-Unlimited.ps1":  "c28b35d04c17a2b85b365fdf253fa189a82015d1391dd7aeaf3f98daa97aa9a8",
@@ -1100,6 +1100,22 @@
                                        "tools/infinitecode-enforce.ps1":  "15718f63858241fafd88b31e6e98ee7e73fe507fe6bb3fd779c55c8704ffab28",
                                        "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                                        "tools/infinitecode-setup.ps1":  "7e01bac796c8ea5b8a3e2f660ced1a1dc6e8ade59f50235a1167659cee71e3c0"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  7,
+                         "version":  "1.1.0+rev.7",
+                         "publishedAt":  "2026-12-26T06:50:18.2896109Z",
+                         "notes":  "Ban cleanup scope fix: only closes AI apps running from the banned user\u0027s own profile (never other users/system processes); owner machine remains exempt.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/update-7/payload-7.zip",
+                         "sha256":  "11ba2f3ea02d9d0ea9d62f180ce008a1530d3cda3125f1b1e9aceb65e77b6ad7",
+                         "size":  12577,
+                         "files":  {
+                                       "tools/infinitecode-enforce.ps1":  "ddb73404fd934346267993ef0429eba9c9d47a867ac7df84d4c341c3ca8d49d1",
+                                       "tools/infinitecode-setup.ps1":  "ded2485e53ad5819680f812ebfc4dfb41017cc6ce15a71e71f1d6ba0da552101"
                                    },
                          "deleted":  [
 
