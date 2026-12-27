@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  36,
-    "version":  "1.1.30",
-    "publishedAt":  "2026-12-27T09:06:42.6541134Z",
-    "notes":  "InfiniteCode 1.1.30 - what\u0027s new:\n\n- Shells now always run in the background automatically and never stop for permission: the guard plugin auto-approves shell/bash/code-mode execute and outside-folder asks (deny rules and other actions stay untouched) and forces every shell tool call to background: true, so builds, tests and downloads keep running while the agent moves on. Works for owner and non-owners.\n- Faster agent on every model and effort level (including high): a speed directive in the prompt tells the model to launch shells directly, never poll, batch independent calls in parallel, filter huge outputs at the source and keep replies terse. 8 new speed skills were added (background-shell-execution, fast-agent-execution, high-effort-speed, shell-output-filtering, tool-call-batching, permissionless-shell-flow, parallel-subagent-dispatch, turn-budget-optimization) and every one of the 1008 skills got a Speed Playbook (1322 files; non-owner PCs get 1007, REA stays withheld).\n- Theme Studio doubled: 1000 more animated themes, now 2000 themes in 10 groups of 200 with 40 WGSL shader files (new groups Nebula to Neon, Crystal to Cinder, Monsoon to Mirage, Velvet to Volt, Prism to Dusk).\n- Still included: 400k DeepSeek V4.1 Flash 1214 Free on high effort, compaction near 400k (396,000), 30-second guard, Send Updates within a minute, Get newest update button, Remote Access Message to banned or revoked PCs, and web browsers are never closed.",
+    "revision":  37,
+    "version":  "1.1.31",
+    "publishedAt":  "2026-12-27T21:39:40.3883517Z",
+    "notes":  "InfiniteCode 1.1.31 - what\u0027s new:\n\n- Limit Hits now shows THIS PC\u0027s own free-limit hits too (marked \"(this PC)\"): when your own PC hits the free message limit, the guard captures the live screenshot and records the hit locally, and the Limit Hits (N) button in Remote Access lists it with the log line, rotation result and Open screenshot - no longer only hits from other PCs.\n- Auto-rotate follow-up: when rotation is handed to Opencode Unlimited Forever, the guard now checks after 12 seconds that Forever really changed the IP after the hit; if not, it runs its own hop/WARP rotation as a fallback and updates the recorded result.\n- Included from 1.1.30: shells always run in the background and never stop for permission (owner and non-owners); faster agent with a speed prompt directive, 8 new speed skills and a Speed Playbook on every one of the 1008 skills; 1000 more animated themes (now 2000 themes in 10 groups of 200, 40 WGSL files); 400k DeepSeek on high effort, compaction near 400k (396,000), 30-second guard, Send Updates within a minute, Get newest update button, Remote Access Message to banned or revoked PCs, and web browsers are never closed.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "3289ee83cbab53fad4dec9c55c67ddfdc8b90ee811885eff5dcbb610e9e768cd",
-                  "README.txt":  "bff74e326812c768b1256a17b41b5072c1d506e75edf5723032990533bd7c9c5",
+                  "guard/infinitecode-guard/index.js":  "d10afed468470fa52d5fbead2fdba05a57971a8947f998d7b3745b90f2de7d92",
+                  "README.txt":  "50562433c00d1c933552bd4ed423de0158a7d90593eefe3e1ae59c05a072dd94",
                   "skills/3d-cad/SKILL.md":  "d0d1fe98ff8405bad6dc1ba0af84c2017e5573d2304cc6cadb3f0d48323fbd6b",
                   "skills/3d-printing/SKILL.md":  "8126755719df6e3f92805dcbaa8917be09db7191a3eb223e5ae6bb078ecfe109",
                   "skills/abac-policy-engine/SKILL.md":  "0b176b3e799a431ee9ef5a62b8b86341ca712d7f9a359a85f801ef60fc88069c",
@@ -1527,11 +1527,11 @@
                   "tools/infinitecode-enforce.ps1":  "ad579c8352fddf8bc1c705e3eeea1aefef3656610a76fe7e9ecf6aae5cd746b4",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-pcs.ps1":  "88b27bddb53d487b3734c015938a8e3f09b67161bcc72ba598e5f197079c844a",
-                  "tools/infinitecode-publish.ps1":  "14a4956f7cc960bb6ff422fe554e9f1a64508aa3caf5bb482d60430a5e050dfb",
+                  "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
+                  "tools/infinitecode-publish.ps1":  "5aabed44cdd120ccac401e93b43e848152732f50a590805270b24ea322c102a7",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "2456377b5f3c9132033d9ab16fb7b2efd02948b4110fd752aca1c730b566d567",
-                  "tools/infinitecode-setup.ps1":  "030e2b29fbd1d59b2c886f4e1ed7c3ea147dc7287af25d3de5475f5331fda7f1",
+                  "tools/infinitecode-remote-agent.ps1":  "7d9f1dd25775207a6a203981755810dbe51b7839ff57c44c18899126863fa978",
+                  "tools/infinitecode-setup.ps1":  "5a50768d73c0fb5d94fb5dc650665710f36b8fbfdafdde17d035cf70e6260548",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "382f48e0aed5ae0d23f6e21e005e8506ed1fe0080a6ee4f456e63d4c5bc9c4b6",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -1557,7 +1557,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "4ce9037f643884c3ff247c1ca99a50b5d809bb98cbbccc951da214cf000d1d9e",
+                  "updates/infinitecode-updates/init.js":  "a534381b28db0a2cca9803bc5057d4dd2e7a758047f2b6d667d0d6784a32d8e4",
                   "updates/infinitecode-updates/plugin.toml":  "4ec033635f46a884b901ba09d5eebaf41d17fc294c69ae801eec776288eb48ac"
               },
     "releases":  [
@@ -5854,6 +5854,27 @@
                                        "tools/infinitecode-remote-agent.ps1":  "2456377b5f3c9132033d9ab16fb7b2efd02948b4110fd752aca1c730b566d567",
                                        "tools/infinitecode-setup.ps1":  "030e2b29fbd1d59b2c886f4e1ed7c3ea147dc7287af25d3de5475f5331fda7f1",
                                        "tools/skills-manifest.json":  "382f48e0aed5ae0d23f6e21e005e8506ed1fe0080a6ee4f456e63d4c5bc9c4b6"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  37,
+                         "version":  "1.1.31",
+                         "publishedAt":  "2026-12-27T21:39:40.3883517Z",
+                         "notes":  "InfiniteCode 1.1.31 - what\u0027s new:\n\n- Limit Hits now shows THIS PC\u0027s own free-limit hits too (marked \"(this PC)\"): when your own PC hits the free message limit, the guard captures the live screenshot and records the hit locally, and the Limit Hits (N) button in Remote Access lists it with the log line, rotation result and Open screenshot - no longer only hits from other PCs.\n- Auto-rotate follow-up: when rotation is handed to Opencode Unlimited Forever, the guard now checks after 12 seconds that Forever really changed the IP after the hit; if not, it runs its own hop/WARP rotation as a fallback and updates the recorded result.\n- Included from 1.1.30: shells always run in the background and never stop for permission (owner and non-owners); faster agent with a speed prompt directive, 8 new speed skills and a Speed Playbook on every one of the 1008 skills; 1000 more animated themes (now 2000 themes in 10 groups of 200, 40 WGSL files); 400k DeepSeek on high effort, compaction near 400k (396,000), 30-second guard, Send Updates within a minute, Get newest update button, Remote Access Message to banned or revoked PCs, and web browsers are never closed.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.31/payload-1.1.31.zip",
+                         "sha256":  "9ab0b8fcef12939e15ed74e62ae16aa086146c0704ad0b0fa99e811078c56e58",
+                         "size":  120091,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "d10afed468470fa52d5fbead2fdba05a57971a8947f998d7b3745b90f2de7d92",
+                                       "README.txt":  "50562433c00d1c933552bd4ed423de0158a7d90593eefe3e1ae59c05a072dd94",
+                                       "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
+                                       "tools/infinitecode-publish.ps1":  "5aabed44cdd120ccac401e93b43e848152732f50a590805270b24ea322c102a7",
+                                       "tools/infinitecode-remote-agent.ps1":  "7d9f1dd25775207a6a203981755810dbe51b7839ff57c44c18899126863fa978",
+                                       "tools/infinitecode-setup.ps1":  "5a50768d73c0fb5d94fb5dc650665710f36b8fbfdafdde17d035cf70e6260548",
+                                       "updates/infinitecode-updates/init.js":  "a534381b28db0a2cca9803bc5057d4dd2e7a758047f2b6d667d0d6784a32d8e4"
                                    },
                          "deleted":  [
 
