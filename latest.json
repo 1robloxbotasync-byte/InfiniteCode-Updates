@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  31,
-    "version":  "1.1.25",
-    "publishedAt":  "2026-12-27T06:38:14.3374404Z",
-    "notes":  "InfiniteCode 1.1.25: (1) Remote Access messages always reach the selected PC: the Message... button keeps the PC you picked before the text prompt opens, and message / stop are accepted even while that PC is banned or revoked (all other commands stay paused while revoked). (2) Send Updates is fast: an open app checks the live feed every 5 seconds with an immediate first check, and a closed install re-checks every 12 seconds for about 50 seconds inside its 1-minute update task (registered without battery limits), so a publish is applied well within a minute. (3) Every non-owner install gets a Get newest update button at the bottom of the window next to See rules again: press it to check the feed now, apply a newer update immediately, or see InfiniteCode is up to date. (4) Web browsers are never closed: Chrome, Edge, Brave, Firefox, Opera, Vivaldi, Chromium and other browsers stay open even on AI chat pages, while dedicated AI desktop apps are still closed while InfiniteCode is open.",
+    "revision":  32,
+    "version":  "1.1.26",
+    "publishedAt":  "2026-12-27T06:57:37.2339562Z",
+    "notes":  "InfiniteCode 1.1.26: Re-running setup from Gofile (or the guard\u0027s next check) now sets DeepSeek V4.1 Flash 1214 Free up the way the owner runs it on every PC, owner and non-owner installs alike: a 400k context window (context 400000, input 400000, output 32000) instead of the 200k default, keeps the 50% compaction, and the model resolves to its high effort variant. This also fixes the \u0027Response still truncated after two output token limit continuations\u0027 error on long chats, because the old 200k window left too little room for the answer once the conversation filled up; the 400k window with 50% compaction keeps output room available. Other providers, models and settings are untouched, and running setup again when the values are already right changes nothing.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "54101fb0b0c0ecf669dc4c00555b7234d08d19a7ec459821466267520d28dc8a",
-                  "README.txt":  "3ed92a95389282f065e6494eaca24cbbb2528d8a30fae27858e193733ca498ea",
+                  "guard/infinitecode-guard/index.js":  "fa86a96956244e864deb805ba0d44002f6250c8addbea852612a2760096c86e5",
+                  "README.txt":  "d02ac765b02a979078ff8d0b11f14331591e5a36d00a3b1229a60db00956298c",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -1000,10 +1000,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "0e7a5e69e12e031080c044f6f6615d1cd685aaf0a6db11004785ac0647b23470",
-                  "tools/infinitecode-publish.ps1":  "06c6c467e0b2570e75fda7507ebc5613a8492fc116839dcdba5bb6c8979fe239",
+                  "tools/infinitecode-publish.ps1":  "bcc3717a47cc7ba1573373be12d6a48c6edf5c5ff6fd94a337add011ac6d9451",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "883006ceb29f8af96968e57c6bb8bfc08a2f65b7a1c621c6ae5b6aa30c3a1210",
-                  "tools/infinitecode-setup.ps1":  "e657c74cf747fa4eb0271831746684e480888533587c8a626e00c3b5e4a31023",
+                  "tools/infinitecode-remote-agent.ps1":  "538284a0f535ce7a23a588332163c29883e25968d5e30cb7bd69b5b646e7cbf2",
+                  "tools/infinitecode-setup.ps1":  "a5fd913a65097cd2a82e7ff89149fe9e12d2ac8a29a8c354cf0669d6942faa7a",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -3201,6 +3201,25 @@
                                        "tools/infinitecode-remote-agent.ps1":  "883006ceb29f8af96968e57c6bb8bfc08a2f65b7a1c621c6ae5b6aa30c3a1210",
                                        "tools/infinitecode-setup.ps1":  "e657c74cf747fa4eb0271831746684e480888533587c8a626e00c3b5e4a31023",
                                        "updates/infinitecode-updates/init.js":  "4da9780f244f63e74057a20e560abf12b0720fd4b94aff8024a69b5895ab8f74"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  32,
+                         "version":  "1.1.26",
+                         "publishedAt":  "2026-12-27T06:57:37.2339562Z",
+                         "notes":  "InfiniteCode 1.1.26: Re-running setup from Gofile (or the guard\u0027s next check) now sets DeepSeek V4.1 Flash 1214 Free up the way the owner runs it on every PC, owner and non-owner installs alike: a 400k context window (context 400000, input 400000, output 32000) instead of the 200k default, keeps the 50% compaction, and the model resolves to its high effort variant. This also fixes the \u0027Response still truncated after two output token limit continuations\u0027 error on long chats, because the old 200k window left too little room for the answer once the conversation filled up; the 400k window with 50% compaction keeps output room available. Other providers, models and settings are untouched, and running setup again when the values are already right changes nothing.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.26/payload-1.1.26.zip",
+                         "sha256":  "ac367afbaa95b2e589ad0572e178cca8902e16533831d4765a9ed2ac5ee09fe5",
+                         "size":  83869,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "fa86a96956244e864deb805ba0d44002f6250c8addbea852612a2760096c86e5",
+                                       "README.txt":  "d02ac765b02a979078ff8d0b11f14331591e5a36d00a3b1229a60db00956298c",
+                                       "tools/infinitecode-publish.ps1":  "bcc3717a47cc7ba1573373be12d6a48c6edf5c5ff6fd94a337add011ac6d9451",
+                                       "tools/infinitecode-remote-agent.ps1":  "538284a0f535ce7a23a588332163c29883e25968d5e30cb7bd69b5b646e7cbf2",
+                                       "tools/infinitecode-setup.ps1":  "a5fd913a65097cd2a82e7ff89149fe9e12d2ac8a29a8c354cf0669d6942faa7a"
                                    },
                          "deleted":  [
 
