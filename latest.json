@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  32,
-    "version":  "1.1.26",
-    "publishedAt":  "2026-12-27T06:57:37.2339562Z",
-    "notes":  "InfiniteCode 1.1.26: Re-running setup from Gofile (or the guard\u0027s next check) now sets DeepSeek V4.1 Flash 1214 Free up the way the owner runs it on every PC, owner and non-owner installs alike: a 400k context window (context 400000, input 400000, output 32000) instead of the 200k default, keeps the 50% compaction, and the model resolves to its high effort variant. This also fixes the \u0027Response still truncated after two output token limit continuations\u0027 error on long chats, because the old 200k window left too little room for the answer once the conversation filled up; the 400k window with 50% compaction keeps output room available. Other providers, models and settings are untouched, and running setup again when the values are already right changes nothing.",
+    "revision":  33,
+    "version":  "1.1.27",
+    "publishedAt":  "2026-12-27T07:17:21.3777003Z",
+    "notes":  "InfiniteCode 1.1.27 - what\u0027s new:\n\n- Guard runs every 30 seconds (was every 5 minutes). The Windows task now uses two 1-minute triggers 30 seconds apart, with battery limits off and StartWhenAvailable, so it also runs on laptops on battery and after sleep.\n- Updates land in about 30 seconds: each guard run checks the live update feed, and when a new update is published it is installed and the running app restarts by itself. Installs on older versions switch to the 30-second guard automatically on their next guard run.\n- \"Get newest update\" checks the feed right away: it installs a newer update and restarts, or says \"InfiniteCode is up to date\".\n- DeepSeek V4.1 Flash 1214 Free now has a 400k context window on every install (owner and non-owner alike), the same as the owner\u0027s setup, with 50% compaction. This fixes \"Response still truncated after two output token limit continuations\" on long chats; other providers, models and settings are left untouched.\n- Also included: Remote Access \"Message\" reaches the selected PC even when it is Banned or Revoked (only stop and message are allowed while revoked), Send Updates reaches open and closed apps within a minute, and web browsers are never closed by the other-AI closing.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "fa86a96956244e864deb805ba0d44002f6250c8addbea852612a2760096c86e5",
-                  "README.txt":  "d02ac765b02a979078ff8d0b11f14331591e5a36d00a3b1229a60db00956298c",
+                  "guard/infinitecode-guard/index.js":  "f64f3de6b97a6dd13f01154e6d137de18c60c6116735404f14c8b525f06aa971",
+                  "README.txt":  "a34b2bfc9a645593b79544f1fecf3c777b0c2d91d39775e0f564699ee3850c34",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -1000,10 +1000,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "0e7a5e69e12e031080c044f6f6615d1cd685aaf0a6db11004785ac0647b23470",
-                  "tools/infinitecode-publish.ps1":  "bcc3717a47cc7ba1573373be12d6a48c6edf5c5ff6fd94a337add011ac6d9451",
+                  "tools/infinitecode-publish.ps1":  "162a494fbb4254346c509485de68e7bf848e337aebba28ab0a323eaa12dbc0b3",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "538284a0f535ce7a23a588332163c29883e25968d5e30cb7bd69b5b646e7cbf2",
-                  "tools/infinitecode-setup.ps1":  "a5fd913a65097cd2a82e7ff89149fe9e12d2ac8a29a8c354cf0669d6942faa7a",
+                  "tools/infinitecode-remote-agent.ps1":  "6c9dff6c415fb13ff852fd17a8f130e304c6a6af247d1b445e5bc6a41e8d5d4c",
+                  "tools/infinitecode-setup.ps1":  "cf5530c0fcf45ad30ab7e97e13956c75fdec969aa134d480509b60ac146a45db",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -3220,6 +3220,25 @@
                                        "tools/infinitecode-publish.ps1":  "bcc3717a47cc7ba1573373be12d6a48c6edf5c5ff6fd94a337add011ac6d9451",
                                        "tools/infinitecode-remote-agent.ps1":  "538284a0f535ce7a23a588332163c29883e25968d5e30cb7bd69b5b646e7cbf2",
                                        "tools/infinitecode-setup.ps1":  "a5fd913a65097cd2a82e7ff89149fe9e12d2ac8a29a8c354cf0669d6942faa7a"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  33,
+                         "version":  "1.1.27",
+                         "publishedAt":  "2026-12-27T07:17:21.3777003Z",
+                         "notes":  "InfiniteCode 1.1.27 - what\u0027s new:\n\n- Guard runs every 30 seconds (was every 5 minutes). The Windows task now uses two 1-minute triggers 30 seconds apart, with battery limits off and StartWhenAvailable, so it also runs on laptops on battery and after sleep.\n- Updates land in about 30 seconds: each guard run checks the live update feed, and when a new update is published it is installed and the running app restarts by itself. Installs on older versions switch to the 30-second guard automatically on their next guard run.\n- \"Get newest update\" checks the feed right away: it installs a newer update and restarts, or says \"InfiniteCode is up to date\".\n- DeepSeek V4.1 Flash 1214 Free now has a 400k context window on every install (owner and non-owner alike), the same as the owner\u0027s setup, with 50% compaction. This fixes \"Response still truncated after two output token limit continuations\" on long chats; other providers, models and settings are left untouched.\n- Also included: Remote Access \"Message\" reaches the selected PC even when it is Banned or Revoked (only stop and message are allowed while revoked), Send Updates reaches open and closed apps within a minute, and web browsers are never closed by the other-AI closing.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.27/payload-1.1.27.zip",
+                         "sha256":  "751003d8d1c35c42e11a2151693f97d999d205902b12790c05ee96f32f4ff663",
+                         "size":  85378,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "f64f3de6b97a6dd13f01154e6d137de18c60c6116735404f14c8b525f06aa971",
+                                       "README.txt":  "a34b2bfc9a645593b79544f1fecf3c777b0c2d91d39775e0f564699ee3850c34",
+                                       "tools/infinitecode-publish.ps1":  "162a494fbb4254346c509485de68e7bf848e337aebba28ab0a323eaa12dbc0b3",
+                                       "tools/infinitecode-remote-agent.ps1":  "6c9dff6c415fb13ff852fd17a8f130e304c6a6af247d1b445e5bc6a41e8d5d4c",
+                                       "tools/infinitecode-setup.ps1":  "cf5530c0fcf45ad30ab7e97e13956c75fdec969aa134d480509b60ac146a45db"
                                    },
                          "deleted":  [
 
