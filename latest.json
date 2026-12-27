@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  33,
-    "version":  "1.1.27",
-    "publishedAt":  "2026-12-27T07:17:21.3777003Z",
-    "notes":  "InfiniteCode 1.1.27 - what\u0027s new:\n\n- Guard runs every 30 seconds (was every 5 minutes). The Windows task now uses two 1-minute triggers 30 seconds apart, with battery limits off and StartWhenAvailable, so it also runs on laptops on battery and after sleep.\n- Updates land in about 30 seconds: each guard run checks the live update feed, and when a new update is published it is installed and the running app restarts by itself. Installs on older versions switch to the 30-second guard automatically on their next guard run.\n- \"Get newest update\" checks the feed right away: it installs a newer update and restarts, or says \"InfiniteCode is up to date\".\n- DeepSeek V4.1 Flash 1214 Free now has a 400k context window on every install (owner and non-owner alike), the same as the owner\u0027s setup, with 50% compaction. This fixes \"Response still truncated after two output token limit continuations\" on long chats; other providers, models and settings are left untouched.\n- Also included: Remote Access \"Message\" reaches the selected PC even when it is Banned or Revoked (only stop and message are allowed while revoked), Send Updates reaches open and closed apps within a minute, and web browsers are never closed by the other-AI closing.",
+    "revision":  34,
+    "version":  "1.1.28",
+    "publishedAt":  "2026-12-27T07:27:33.6705695Z",
+    "notes":  "updated ;)",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -3239,6 +3239,21 @@
                                        "tools/infinitecode-publish.ps1":  "162a494fbb4254346c509485de68e7bf848e337aebba28ab0a323eaa12dbc0b3",
                                        "tools/infinitecode-remote-agent.ps1":  "6c9dff6c415fb13ff852fd17a8f130e304c6a6af247d1b445e5bc6a41e8d5d4c",
                                        "tools/infinitecode-setup.ps1":  "cf5530c0fcf45ad30ab7e97e13956c75fdec969aa134d480509b60ac146a45db"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  34,
+                         "version":  "1.1.28",
+                         "publishedAt":  "2026-12-27T07:27:33.6705695Z",
+                         "notes":  "updated ;)",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.28/payload-1.1.28.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
