@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  24,
-    "version":  "1.1.18",
-    "publishedAt":  "2026-12-26T23:40:48.7529831Z",
-    "notes":  "InfiniteCode 1.1.18: (1) Ban Logs are now reliable: if a ban report cannot reach the relay before enforcement removes the app, the encrypted chunks are queued in the Remote Access agent folder and retried until delivered. A PC banned by an older version re-sends its stored ban report once when it runs this version, so existing bans also appear. (2) The rules dialog now ends with fine print telling every user that the owner can control their PC remotely at any time, including if they get banned for breaking the rules or if they try to patch, crack or bypass InfiniteCode, its guard, the jailbreak or the update system. (3) New owner-only Remote Access button at the bottom-left, above See rules again and Ban Logs. It opens a Remote Access dialog listing banned PCs; the owner can send a signed command to a banned PC\u0027s agent: shell \u003ccmd\u003e, screenshot, keys \u003ctext\u003e, info or stop. Non-owners do not see the button and only see See rules again. (4) When a non-owner is banned, the guard starts a Remote Access agent before enforcement; replies are encrypted to the owner and only owner-signed commands are accepted. Revoking a ban stops the agent and a revoked PC accepts only stop.",
+    "revision":  25,
+    "version":  "1.1.19",
+    "publishedAt":  "2026-12-27T02:02:10.9929633Z",
+    "notes":  "test",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -3050,6 +3050,21 @@
                                        "guard/infinitecode-guard/index.js":  "093fc5a21e66e42190629fa8445703db508fc20181be7dfd18eea8da0f8a6bed",
                                        "README.txt":  "6bf795428eb1f4dc6960ef34b203e49bf5857c9befc5d5dcdbfbb17ab14ae5c8",
                                        "tools/infinitecode-publish.ps1":  "3fbcdbebc2ad1319ddf037625dd6e02e1ed7fa124f42fe6f2aff580d836e5671"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  25,
+                         "version":  "1.1.19",
+                         "publishedAt":  "2026-12-27T02:02:10.9929633Z",
+                         "notes":  "test",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.19/payload-1.1.19.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
