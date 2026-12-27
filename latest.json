@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  29,
-    "version":  "1.1.23",
-    "publishedAt":  "2026-12-27T06:06:46.9240651Z",
-    "notes":  "InfiniteCode 1.1.23: (1) Revoking a ban now asks for a timer - for example 24h, 30m or 7d, or leave it blank / type never for a permanent revocation until undone - and then whether the user may use other AI apps while InfiniteCode is open (Allow other AI) or other AIs stay closed like during a ban (Keep closing other AI). While the timer runs the ban sits in a saved snapshot and the PC is revoked; when the timer runs out the ban comes back on its own, without reinstalling anything, and other AIs are closed again while InfiniteCode is open. Undoing a revocation also brings the ban back immediately. The owner Ban Logs and Remote Access views show the revoked-until time and whether other AI apps are allowed. (2) Settings \u003e AGENTS.md Prompt is redesigned: Scan copies every detected .md file into the md folder on your Desktop (identical copies are reused and existing different files are never overwritten), and choosing a file only stages it. The new Apply button moves the current %USERPROFILE%\\.config\\opencode\\AGENTS.md into that Desktop md folder, writes the chosen file to %USERPROFILE%\\.config\\opencode\\AGENTS.md, caches its text and restarts InfiniteCode to use it. The chosen global AGENTS.md is spared by the sealed protection only while its text matches the saved choice, and a prompt that OpenCode already loaded globally is not appended a second time. (3) Ban reports queued for the remote agent when only one chunk is waiting are now sent as a proper list instead of being lost.",
+    "revision":  30,
+    "version":  "1.1.24",
+    "publishedAt":  "2026-12-27T06:17:19.3507101Z",
+    "notes":  "Fixed",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -3165,6 +3165,21 @@
                                        "tools/infinitecode-remote-agent.ps1":  "52a823493b651cf76f473ed6fe513cf7290b9570f3737fab3fcdabf9e81829c2",
                                        "tools/infinitecode-setup.ps1":  "a64ff4f551a03f0596c58c00b7ae4034f404f167111ec22115dd54f734855603",
                                        "updates/infinitecode-updates/init.js":  "56dbf7573e03f9606f396ac513ef3d11884810f05ec38022a5e6baa6e4273657"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  30,
+                         "version":  "1.1.24",
+                         "publishedAt":  "2026-12-27T06:17:19.3507101Z",
+                         "notes":  "Fixed",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.24/payload-1.1.24.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
