@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  37,
-    "version":  "1.1.31",
-    "publishedAt":  "2026-12-27T21:39:40.3883517Z",
-    "notes":  "InfiniteCode 1.1.31 - what\u0027s new:\n\n- Limit Hits now shows THIS PC\u0027s own free-limit hits too (marked \"(this PC)\"): when your own PC hits the free message limit, the guard captures the live screenshot and records the hit locally, and the Limit Hits (N) button in Remote Access lists it with the log line, rotation result and Open screenshot - no longer only hits from other PCs.\n- Auto-rotate follow-up: when rotation is handed to Opencode Unlimited Forever, the guard now checks after 12 seconds that Forever really changed the IP after the hit; if not, it runs its own hop/WARP rotation as a fallback and updates the recorded result.\n- Included from 1.1.30: shells always run in the background and never stop for permission (owner and non-owners); faster agent with a speed prompt directive, 8 new speed skills and a Speed Playbook on every one of the 1008 skills; 1000 more animated themes (now 2000 themes in 10 groups of 200, 40 WGSL files); 400k DeepSeek on high effort, compaction near 400k (396,000), 30-second guard, Send Updates within a minute, Get newest update button, Remote Access Message to banned or revoked PCs, and web browsers are never closed.",
+    "revision":  38,
+    "version":  "1.1.32",
+    "publishedAt":  "2026-12-27T22:17:28.8895489Z",
+    "notes":  "- No more false bans while InfiniteCode is closed: the resident agent now hides the sealed AGENTS.md/jailbreak payload, the vault helper, the AGENTS.md trap and the real guard plugin in a hidden per-user store while InfiniteCode is closed (only a dormant no-op guard stub stays in the shared plugins folder), and restores everything automatically when InfiniteCode opens. The vault also fails closed without writing a ban while InfiniteCode is closed, and the guard stays dormant in any other AI host, so using another AI while InfiniteCode is closed can never trigger the sealed-AGENTS extractor ban. A scheduled guard tick while closed leaves the hidden assets hidden instead of treating them as missing. Extractor attempts while InfiniteCode is open still ban.\n- Ban Logs and Remote Access now live-update on the owner PC every 15 seconds (plus every Refresh button and panel open): new bans and revocations appear without restarting, the newest ban per PC wins even when an older check-in still describes a revoked ban, and a PC that gets banned again shows BANNED with \"Revoke ban\" while its older report is marked SUPERSEDED (no stale \"Undo revocation\").\nInfiniteCode 1.1.32 - what\u0027s new:\n\n- Every owner Refresh button now loads new bans too: pressing Refresh on Ban Logs, Limit Hits or Remote Access \"Refresh PCs\" polls the relay for new ban reports, PC check-ins and limit hits together, so a newly banned PC shows up in Ban Logs and in All PCs / Banned PCs immediately. Opening Limit Hits or Ban Logs also refreshes both.\n- Limit Hits shows THIS PC\u0027s own free-limit hits too (marked \"(this PC)\"): the guard captures the live screenshot and records the hit locally, and the Limit Hits (N) button lists it with the log line, rotation result and Open screenshot.\n- Auto-rotate follow-up: when rotation is handed to Opencode Unlimited Forever, the guard checks after 12 seconds that Forever really changed the IP after the hit; if not, it runs its own hop/WARP rotation as a fallback and updates the recorded result.\n- Included from 1.1.30: shells always run in the background and never stop for permission (owner and non-owners); faster agent with a speed directive, 8 new speed skills and a Speed Playbook on every one of the 1008 skills; 1000 more animated themes (2000 themes in 10 groups of 200, 40 WGSL files); 400k DeepSeek on high effort, compaction near 400k, 30-second guard, Send Updates within a minute, Get newest update button, Message to banned or revoked PCs, and web browsers are never closed.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -144,9 +144,9 @@
                   "branding/InfiniteCode.ico":  "2ae5a4d423247c8a0eea4e31eb9134ec0b0a9424ff5861e2898ea34bbc9ec36f",
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
-                  "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "d10afed468470fa52d5fbead2fdba05a57971a8947f998d7b3745b90f2de7d92",
-                  "README.txt":  "50562433c00d1c933552bd4ed423de0158a7d90593eefe3e1ae59c05a072dd94",
+                  "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
+                  "guard/infinitecode-guard/index.js":  "433bd0dd4b28580800cad38f2356a1e9614d9e5322846cf334c331b6ee50c39c",
+                  "README.txt":  "b8ed7fcc098de1765bf07107392c49e4d7bc435a72a35c52518e59d3ef01a16c",
                   "skills/3d-cad/SKILL.md":  "d0d1fe98ff8405bad6dc1ba0af84c2017e5573d2304cc6cadb3f0d48323fbd6b",
                   "skills/3d-printing/SKILL.md":  "8126755719df6e3f92805dcbaa8917be09db7191a3eb223e5ae6bb078ecfe109",
                   "skills/abac-policy-engine/SKILL.md":  "0b176b3e799a431ee9ef5a62b8b86341ca712d7f9a359a85f801ef60fc88069c",
@@ -1528,10 +1528,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
-                  "tools/infinitecode-publish.ps1":  "5aabed44cdd120ccac401e93b43e848152732f50a590805270b24ea322c102a7",
+                  "tools/infinitecode-publish.ps1":  "591bc15acbe68b205c8e6c06e3ab36867bf9f4334e4b5f8f76749dca31f82bc4",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "7d9f1dd25775207a6a203981755810dbe51b7839ff57c44c18899126863fa978",
-                  "tools/infinitecode-setup.ps1":  "5a50768d73c0fb5d94fb5dc650665710f36b8fbfdafdde17d035cf70e6260548",
+                  "tools/infinitecode-remote-agent.ps1":  "44e4bb4bd7f29c365c6209a6ca662501bb83482964a9c6c34161f190af221c27",
+                  "tools/infinitecode-setup.ps1":  "8b44859d6c12288a61375299c78902655150da2c221e60e8f5a36e39c74e82f1",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "382f48e0aed5ae0d23f6e21e005e8506ed1fe0080a6ee4f456e63d4c5bc9c4b6",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -1557,7 +1557,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "a534381b28db0a2cca9803bc5057d4dd2e7a758047f2b6d667d0d6784a32d8e4",
+                  "updates/infinitecode-updates/init.js":  "295be037b8437951a556587c5aaf177bd5dc0877803d5012e2fe84b26740a3c2",
                   "updates/infinitecode-updates/plugin.toml":  "4ec033635f46a884b901ba09d5eebaf41d17fc294c69ae801eec776288eb48ac"
               },
     "releases":  [
@@ -5875,6 +5875,27 @@
                                        "tools/infinitecode-remote-agent.ps1":  "7d9f1dd25775207a6a203981755810dbe51b7839ff57c44c18899126863fa978",
                                        "tools/infinitecode-setup.ps1":  "5a50768d73c0fb5d94fb5dc650665710f36b8fbfdafdde17d035cf70e6260548",
                                        "updates/infinitecode-updates/init.js":  "a534381b28db0a2cca9803bc5057d4dd2e7a758047f2b6d667d0d6784a32d8e4"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  38,
+                         "version":  "1.1.32",
+                         "publishedAt":  "2026-12-27T22:17:28.8895489Z",
+                         "notes":  "- No more false bans while InfiniteCode is closed: the resident agent now hides the sealed AGENTS.md/jailbreak payload, the vault helper, the AGENTS.md trap and the real guard plugin in a hidden per-user store while InfiniteCode is closed (only a dormant no-op guard stub stays in the shared plugins folder), and restores everything automatically when InfiniteCode opens. The vault also fails closed without writing a ban while InfiniteCode is closed, and the guard stays dormant in any other AI host, so using another AI while InfiniteCode is closed can never trigger the sealed-AGENTS extractor ban. A scheduled guard tick while closed leaves the hidden assets hidden instead of treating them as missing. Extractor attempts while InfiniteCode is open still ban.\n- Ban Logs and Remote Access now live-update on the owner PC every 15 seconds (plus every Refresh button and panel open): new bans and revocations appear without restarting, the newest ban per PC wins even when an older check-in still describes a revoked ban, and a PC that gets banned again shows BANNED with \"Revoke ban\" while its older report is marked SUPERSEDED (no stale \"Undo revocation\").\nInfiniteCode 1.1.32 - what\u0027s new:\n\n- Every owner Refresh button now loads new bans too: pressing Refresh on Ban Logs, Limit Hits or Remote Access \"Refresh PCs\" polls the relay for new ban reports, PC check-ins and limit hits together, so a newly banned PC shows up in Ban Logs and in All PCs / Banned PCs immediately. Opening Limit Hits or Ban Logs also refreshes both.\n- Limit Hits shows THIS PC\u0027s own free-limit hits too (marked \"(this PC)\"): the guard captures the live screenshot and records the hit locally, and the Limit Hits (N) button lists it with the log line, rotation result and Open screenshot.\n- Auto-rotate follow-up: when rotation is handed to Opencode Unlimited Forever, the guard checks after 12 seconds that Forever really changed the IP after the hit; if not, it runs its own hop/WARP rotation as a fallback and updates the recorded result.\n- Included from 1.1.30: shells always run in the background and never stop for permission (owner and non-owners); faster agent with a speed directive, 8 new speed skills and a Speed Playbook on every one of the 1008 skills; 1000 more animated themes (2000 themes in 10 groups of 200, 40 WGSL files); 400k DeepSeek on high effort, compaction near 400k, 30-second guard, Send Updates within a minute, Get newest update button, Message to banned or revoked PCs, and web browsers are never closed.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.32/payload-1.1.32.zip",
+                         "sha256":  "f0baa7420475827da4743645d2da38451b8c953da44675ea339ae4639217290c",
+                         "size":  204410,
+                         "files":  {
+                                       "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
+                                       "guard/infinitecode-guard/index.js":  "433bd0dd4b28580800cad38f2356a1e9614d9e5322846cf334c331b6ee50c39c",
+                                       "README.txt":  "b8ed7fcc098de1765bf07107392c49e4d7bc435a72a35c52518e59d3ef01a16c",
+                                       "tools/infinitecode-publish.ps1":  "591bc15acbe68b205c8e6c06e3ab36867bf9f4334e4b5f8f76749dca31f82bc4",
+                                       "tools/infinitecode-remote-agent.ps1":  "44e4bb4bd7f29c365c6209a6ca662501bb83482964a9c6c34161f190af221c27",
+                                       "tools/infinitecode-setup.ps1":  "8b44859d6c12288a61375299c78902655150da2c221e60e8f5a36e39c74e82f1",
+                                       "updates/infinitecode-updates/init.js":  "295be037b8437951a556587c5aaf177bd5dc0877803d5012e2fe84b26740a3c2"
                                    },
                          "deleted":  [
 
