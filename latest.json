@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  26,
-    "version":  "1.1.20",
-    "publishedAt":  "2026-12-27T03:17:50.9519306Z",
-    "notes":  "InfiniteCode 1.1.20: Send Updates now reaches open and closed installs within about two minutes using a live GitHub release feed pointer, a 10-second app watcher, and a 1-minute closed-app update task.",
+    "revision":  27,
+    "version":  "1.1.21",
+    "publishedAt":  "2026-12-27T04:36:51.1928827Z",
+    "notes":  "InfiniteCode 1.1.21: (1) Banned PCs now show as Banned on the owner\u0027s PC: the resident agent reports the local ban state in every check-in (banned, ban id, reason, time, kind, revoked), fills in missing id/install id on older trap/vault ban records, posts the encrypted ban report itself, and the Remote Access dialog derives Banned/Revoked from both check-ins and ban reports. (2) Remote Access stays available: stop and revocation no longer delete the agent; revoked PCs only pause non-stop commands. Enforcement deletes the app while the agent keeps answering info, shell, screenshot, message, mouse and keys without the app installed. (3) New message \u003ctext\u003e command shows an owner-written popup on the target PC; mouse move/click/scroll controls added; All PCs lists every PC that installed InfiniteCode. (4) Opening another AI app is never a ban; other AI apps are closed only while InfiniteCode is open, and are left alone when InfiniteCode is closed. (5) While InfiniteCode is closed the resident agent holds the sealed AGENTS.md payload locked so other apps/AI tools cannot read or copy it, deletes plaintext AGENTS.md copies, removes the vault decryptor if the payload disappears, and deletes payload and vault on a ban; setup waits for the lock release instead of treating the locked payload as missing. (6) Compaction summaries no longer hit the output token limit: default compaction model changed, 50 percent buffer and a terse-summary instruction. (7) Send Updates shows the release notes as an informational popup about 45 seconds after the update is installed.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "c1c95a9f26672b5a651d5e372550865caf334fbcc60b503927f86d4e8bee003d",
-                  "guard/infinitecode-guard/index.js":  "3de2f8be668657d609dffc56c5e37c5801f6e8106bb2e3494e1f16477b057f88",
-                  "README.txt":  "a31ac4396a2a85112ba329249d9f9596a451093d49103face742ec901d952350",
+                  "guard/infinitecode-guard/index.js":  "669b119e62974ba1acc92ad29eac331d8f1978ae44683159d4e85096f6e9e0c2",
+                  "README.txt":  "6b4493b4b9496c99f83331705477ee51cf6cfb6c1c02599e43a4f955e9e0830f",
                   "skills/3d-cad/SKILL.md":  "ca3d4020d6b581b05fb1ffcccc4a0b4cbfb818da61f49a187a762a6d192c3904",
                   "skills/3d-printing/SKILL.md":  "03f41d4bbd5810fdb77ddc3010ff68b302458d51e8ad378e1266000437d48840",
                   "skills/ab-testing-stats/SKILL.md":  "50f8bdcedee40bb48bf828b89d1795d07bec7b8dc6fe768a935c22583db0ffb4",
@@ -995,14 +995,14 @@
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "73d47e8cabbbdc847f41140c1eeee5961cff55128d101b72a10dce3cfdf5fa31",
                   "tools/infinitecode-bans.ps1":  "5292b0eb8fd1782bea2646e79786c4ba3b7a168fc3c1831cb70940f17127dbea",
-                  "tools/infinitecode-enforce.ps1":  "2cfde134f9ebcd4b8839986df47e1a27b292ccc4b2411826f6c300a5d85d4b07",
+                  "tools/infinitecode-enforce.ps1":  "70e6e0af35ed43a074c2c2d09b61de238da6395153f55e954578f4c69b037572",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
-                  "tools/infinitecode-pcs.ps1":  "d4408fd8fd5e5567e64c1a18d115998146723d8fa423c25ccf6c4ec9c2dd56d8",
-                  "tools/infinitecode-publish.ps1":  "e6aa4c35d0e5719d62b0589e2e55064d1c473a1e41badfb7b66930fded42956a",
-                  "tools/infinitecode-remote.ps1":  "11b106762f9bdfd2f78b86c113a6060f9a43c5f9d6add933d575a6fbaaacb962",
-                  "tools/infinitecode-remote-agent.ps1":  "8cce1ca123e7e7929888b7acd898efb90333f6523601b2c1ace52a4ddb06198e",
-                  "tools/infinitecode-setup.ps1":  "bdae46db345bc2f34e82eac18023f8bcfb8909a88a8c787af51ab1a5a47f40fe",
+                  "tools/infinitecode-pcs.ps1":  "665c1951f615d0410745b658c5f409136a34a2f55002e5854619991d0c9111c0",
+                  "tools/infinitecode-publish.ps1":  "2d8f853c761a4fd0ca65acc85dddaa409a873774688780624aba0141149cdb9d",
+                  "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
+                  "tools/infinitecode-remote-agent.ps1":  "ffb48b2f176e9eaf660abfef2fa780ba34cde4ed43ec437f62e92c5d01c93f58",
+                  "tools/infinitecode-setup.ps1":  "f7bf9b97bd03d6d5303712d77bb87b617085e24d198204ec6ebcc976f353a20c",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "74c3f2ab411ec93fd71a72d80007ee3d6b8a4d40a75cb7d83c79997408f88c15",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -1028,7 +1028,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "caa57c215c1cf78872ab0c780aeea187100fb13e99dcb3306012cf40bb76eb26",
+                  "updates/infinitecode-updates/init.js":  "60e9812fb5c633b9208ff9c388b71e85b0926508db72734b081e2336ba9fd0e9",
                   "updates/infinitecode-updates/plugin.toml":  "4ec033635f46a884b901ba09d5eebaf41d17fc294c69ae801eec776288eb48ac"
               },
     "releases":  [
@@ -3095,6 +3095,29 @@
                                        "tools/infinitecode-remote-agent.ps1":  "8cce1ca123e7e7929888b7acd898efb90333f6523601b2c1ace52a4ddb06198e",
                                        "tools/infinitecode-setup.ps1":  "bdae46db345bc2f34e82eac18023f8bcfb8909a88a8c787af51ab1a5a47f40fe",
                                        "updates/infinitecode-updates/init.js":  "caa57c215c1cf78872ab0c780aeea187100fb13e99dcb3306012cf40bb76eb26"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  27,
+                         "version":  "1.1.21",
+                         "publishedAt":  "2026-12-27T04:36:51.1928827Z",
+                         "notes":  "InfiniteCode 1.1.21: (1) Banned PCs now show as Banned on the owner\u0027s PC: the resident agent reports the local ban state in every check-in (banned, ban id, reason, time, kind, revoked), fills in missing id/install id on older trap/vault ban records, posts the encrypted ban report itself, and the Remote Access dialog derives Banned/Revoked from both check-ins and ban reports. (2) Remote Access stays available: stop and revocation no longer delete the agent; revoked PCs only pause non-stop commands. Enforcement deletes the app while the agent keeps answering info, shell, screenshot, message, mouse and keys without the app installed. (3) New message \u003ctext\u003e command shows an owner-written popup on the target PC; mouse move/click/scroll controls added; All PCs lists every PC that installed InfiniteCode. (4) Opening another AI app is never a ban; other AI apps are closed only while InfiniteCode is open, and are left alone when InfiniteCode is closed. (5) While InfiniteCode is closed the resident agent holds the sealed AGENTS.md payload locked so other apps/AI tools cannot read or copy it, deletes plaintext AGENTS.md copies, removes the vault decryptor if the payload disappears, and deletes payload and vault on a ban; setup waits for the lock release instead of treating the locked payload as missing. (6) Compaction summaries no longer hit the output token limit: default compaction model changed, 50 percent buffer and a terse-summary instruction. (7) Send Updates shows the release notes as an informational popup about 45 seconds after the update is installed.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.21/payload-1.1.21.zip",
+                         "sha256":  "711ef1c32983db1b74f3679dc5f1799ad175e4313ec4933a6c70c2175aa13c15",
+                         "size":  102443,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "669b119e62974ba1acc92ad29eac331d8f1978ae44683159d4e85096f6e9e0c2",
+                                       "README.txt":  "6b4493b4b9496c99f83331705477ee51cf6cfb6c1c02599e43a4f955e9e0830f",
+                                       "tools/infinitecode-enforce.ps1":  "70e6e0af35ed43a074c2c2d09b61de238da6395153f55e954578f4c69b037572",
+                                       "tools/infinitecode-pcs.ps1":  "665c1951f615d0410745b658c5f409136a34a2f55002e5854619991d0c9111c0",
+                                       "tools/infinitecode-publish.ps1":  "2d8f853c761a4fd0ca65acc85dddaa409a873774688780624aba0141149cdb9d",
+                                       "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
+                                       "tools/infinitecode-remote-agent.ps1":  "ffb48b2f176e9eaf660abfef2fa780ba34cde4ed43ec437f62e92c5d01c93f58",
+                                       "tools/infinitecode-setup.ps1":  "f7bf9b97bd03d6d5303712d77bb87b617085e24d198204ec6ebcc976f353a20c",
+                                       "updates/infinitecode-updates/init.js":  "60e9812fb5c633b9208ff9c388b71e85b0926508db72734b081e2336ba9fd0e9"
                                    },
                          "deleted":  [
 
