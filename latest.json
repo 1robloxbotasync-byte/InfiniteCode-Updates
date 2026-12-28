@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  41,
-    "version":  "1.1.35",
-    "publishedAt":  "2026-12-28T00:26:07.2815411Z",
-    "notes":  "InfiniteCode 1.1.35 - what\u0027s new:\n\n- Complete skill library restored: 310 bundled skill resource files (reference sheets and helper scripts that ship alongside SKILL.md) are back in the installer, update feed and profile copy. All 1008 skills are complete again (1322 files) and resource links inside the Power v39 Skill Network resolve locally.\n- Version bump past the short-lived 1.1.34 revision-40 label so PCs that briefly grabbed it resume normal updates and land on 1.1.35. Users on 1.1.33 or earlier update normally.\n- Includes the full Power v39 skill upgrade: normalized frontmatter (lowercase hyphen id matching the skill folder, description starting with \"Use when\"), the six-move Power Protocol (trigger check, Quick/Standard/Deep calibration, batched read-only recon, smallest strong change, adversarial self-check, evidence gate with a fill-in evidence packet), a Domain Mastery playbook for 26 domains, and a Skill Network linking foundation, closest-match and hand-off skills. 933 skill names normalized, 70 descriptions fixed, 26 domain playbooks authored; the v30 Speed Playbook stays in every skill.\n- Includes 1.1.32 safety and live updates: no false bans while InfiniteCode is closed (sealed assets hidden in a per-user store until the app opens, vault fails closed without a ban while closed, guard dormant in other AI hosts), live-updating Ban Logs and Remote Access (15-second refresh, newest ban wins, old reports marked SUPERSEDED, fresh bans show Revoke ban), every Refresh button loads new bans too, local Limit Hits on this PC, delegated rotation verification.\n- Plus 1.1.30 features: background permissionless shells, speed skills, 2000 animated themes, 400k DeepSeek on high, 30-second guard, Send Updates, Get newest update, Message/Stop while revoked, browsers never closed.",
+    "revision":  42,
+    "version":  "1.1.36",
+    "publishedAt":  "2026-12-28T01:19:46.4803060Z",
+    "notes":  "InfiniteCode 1.1.36 - what\u0027s new:\n\n- Theme Studio v3.2: Live GIF wallpapers now really animate. Pick a search result (or paste a GIF URL) and the GIF plays frame by frame as the background behind the whole window, decoded by a native helper so big GIFs stay smooth and light on memory.\n- Live GIFs and dropdown sections: the Theme Studio sidebar now has collapsible Groups and Live GIFs dropdown headers that can be hidden or shown any time, with the last open section remembered. Groups opens a dropdown of all 10 theme groups (200 themes each) plus the theme list for the picked group. Live GIFs opens a search box with suggestion chips (Trending, Cats, Dogs, Neon, Space, Rain, Anime, Fire, Ocean), loads up to 36 matching GIFs with previews, and tapping one sets it as your animated wallpaper.\n- The Theme Studio header count stays accurate: 2000 animated themes in 10 groups, 40 theme shader files, plus the live wallpaper shader and picker.\n- Includes everything from 1.1.35: complete skill library with all 310 bundled skill resource files restored (1008 skills, 1322 files), Power v39 upgrade (normalized skill names and descriptions, Power Protocol with evidence packets, 26 Domain Mastery playbooks, Skill Network links), real Live GIF search via Tenor, 1.1.32 safety and live updates (no false bans while closed, live Ban Logs and Remote Access, newest ban wins, every Refresh loads new bans, local Limit Hits, delegated rotation verification), background permissionless shells, speed skills, 400k DeepSeek on high, 30-second guard, Send Updates, Get newest update, Message/Stop while revoked, browsers never closed.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
-                  "guard/infinitecode-guard/index.js":  "b63f18b7fb81581b27a27b6f610be788171fa2750913911be8b6572637d0a9fc",
-                  "README.txt":  "41d530346ccb7d3adc52f8239415a956ff169abaa11cc382d02874a872020a77",
+                  "guard/infinitecode-guard/index.js":  "2c1bf9d5cd04c9e6759feb7b51dabebb9948b201cd7d335105c1dd0f369e6aaa",
+                  "README.txt":  "7114a2dc914e72f8ff293f4bbba867c5e5dda4923d618b7e19b4151d44524381",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/abac-policy-engine/SKILL.md":  "5f949ba22c67a332de2fcdc9e1293731e4bf58512a49b635a952d54fa5d64e56",
@@ -1478,9 +1478,11 @@
                   "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
                   "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
                   "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
+                  "themes/theme-studio/gif-search.ps1":  "226b51777fb769f8d10f19bcd78b4b68dbf6b690f4fba9b50bd345d22e81b64f",
+                  "themes/theme-studio/gif-wallpaper.ps1":  "5609931562a2df47a407ca1b17f06fdf2b06830881293ea28eec5dae1bd54bec",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
-                  "themes/theme-studio/init.js":  "762423f46702f907c4dd363c310d6ed5bd2f9485d0b4544736a8c0574641129e",
-                  "themes/theme-studio/plugin.toml":  "14c195f11e48f25375dd4cc2f2c2d4697806b6c919995f343443668cfea2fc65",
+                  "themes/theme-studio/init.js":  "8bc272883570c83318ad45e41d8ef4b5200ff2366ea474ab0bad5d15be3ffbec",
+                  "themes/theme-studio/plugin.toml":  "8d4d8a250bc0099d3b9067772a7c53ca42d7ae091013d5db059befaa90e0fbdc",
                   "themes/theme-studio/theme_g0_0.wgsl":  "3934c09e9267ff6388cf961309428989c33726145af5d8a8cab799adb7a13053",
                   "themes/theme-studio/theme_g0_1.wgsl":  "0f23eac2706b5de099e68b297411a01ef0e21e3e52ce3042cf1aee09b7ee7ec2",
                   "themes/theme-studio/theme_g0_2.wgsl":  "50ae56e85d11b880fb162de4cf59bbf80e93b20ef4b8c60f95857a9afe4124e8",
@@ -1528,10 +1530,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
-                  "tools/infinitecode-publish.ps1":  "00fd9147a6ec1d41f746fbf7612955fe20fcd3407365fff4041a1622a266aa00",
+                  "tools/infinitecode-publish.ps1":  "f87c79e66314925424b7cadb46f8f3cabe7cd7bc52cabb201893f5ccb4c770b0",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "18eb0e7bb91d574b146c4b99c854eb0ca97acf5eda38309ab575e902b485128f",
-                  "tools/infinitecode-setup.ps1":  "831e5f45f7c33d54b9c30c241dcb896a7bea8cb902eb8ccafefb8f31da11274f",
+                  "tools/infinitecode-remote-agent.ps1":  "f15b8b49ec51510ee2f681ca184e874665c86e93419853e644ee3799403e7926",
+                  "tools/infinitecode-setup.ps1":  "61c814bcf56f9a0379d10dbf996078d85e9ac7ce09cce8374120720cc47d0ef9",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "9a81973f7a413be08d1b571e3153d61819e03733b0958dd1365479e31e7b9945",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -6958,6 +6960,29 @@
                                        "tools/infinitecode-publish.ps1":  "00fd9147a6ec1d41f746fbf7612955fe20fcd3407365fff4041a1622a266aa00",
                                        "tools/infinitecode-remote-agent.ps1":  "18eb0e7bb91d574b146c4b99c854eb0ca97acf5eda38309ab575e902b485128f",
                                        "tools/infinitecode-setup.ps1":  "831e5f45f7c33d54b9c30c241dcb896a7bea8cb902eb8ccafefb8f31da11274f"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  42,
+                         "version":  "1.1.36",
+                         "publishedAt":  "2026-12-28T01:19:46.4803060Z",
+                         "notes":  "InfiniteCode 1.1.36 - what\u0027s new:\n\n- Theme Studio v3.2: Live GIF wallpapers now really animate. Pick a search result (or paste a GIF URL) and the GIF plays frame by frame as the background behind the whole window, decoded by a native helper so big GIFs stay smooth and light on memory.\n- Live GIFs and dropdown sections: the Theme Studio sidebar now has collapsible Groups and Live GIFs dropdown headers that can be hidden or shown any time, with the last open section remembered. Groups opens a dropdown of all 10 theme groups (200 themes each) plus the theme list for the picked group. Live GIFs opens a search box with suggestion chips (Trending, Cats, Dogs, Neon, Space, Rain, Anime, Fire, Ocean), loads up to 36 matching GIFs with previews, and tapping one sets it as your animated wallpaper.\n- The Theme Studio header count stays accurate: 2000 animated themes in 10 groups, 40 theme shader files, plus the live wallpaper shader and picker.\n- Includes everything from 1.1.35: complete skill library with all 310 bundled skill resource files restored (1008 skills, 1322 files), Power v39 upgrade (normalized skill names and descriptions, Power Protocol with evidence packets, 26 Domain Mastery playbooks, Skill Network links), real Live GIF search via Tenor, 1.1.32 safety and live updates (no false bans while closed, live Ban Logs and Remote Access, newest ban wins, every Refresh loads new bans, local Limit Hits, delegated rotation verification), background permissionless shells, speed skills, 400k DeepSeek on high, 30-second guard, Send Updates, Get newest update, Message/Stop while revoked, browsers never closed.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.36/payload-1.1.36.zip",
+                         "sha256":  "9a373ce74a18b42ea664d419c50b6a7f16971d8bef45d0da241714538b2ff2d3",
+                         "size":  173768,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "2c1bf9d5cd04c9e6759feb7b51dabebb9948b201cd7d335105c1dd0f369e6aaa",
+                                       "README.txt":  "7114a2dc914e72f8ff293f4bbba867c5e5dda4923d618b7e19b4151d44524381",
+                                       "themes/theme-studio/gif-search.ps1":  "226b51777fb769f8d10f19bcd78b4b68dbf6b690f4fba9b50bd345d22e81b64f",
+                                       "themes/theme-studio/gif-wallpaper.ps1":  "5609931562a2df47a407ca1b17f06fdf2b06830881293ea28eec5dae1bd54bec",
+                                       "themes/theme-studio/init.js":  "8bc272883570c83318ad45e41d8ef4b5200ff2366ea474ab0bad5d15be3ffbec",
+                                       "themes/theme-studio/plugin.toml":  "8d4d8a250bc0099d3b9067772a7c53ca42d7ae091013d5db059befaa90e0fbdc",
+                                       "tools/infinitecode-publish.ps1":  "f87c79e66314925424b7cadb46f8f3cabe7cd7bc52cabb201893f5ccb4c770b0",
+                                       "tools/infinitecode-remote-agent.ps1":  "f15b8b49ec51510ee2f681ca184e874665c86e93419853e644ee3799403e7926",
+                                       "tools/infinitecode-setup.ps1":  "61c814bcf56f9a0379d10dbf996078d85e9ac7ce09cce8374120720cc47d0ef9"
                                    },
                          "deleted":  [
 
