@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  46,
-    "version":  "1.1.40",
-    "publishedAt":  "2026-12-28T20:53:20.3917488Z",
-    "notes":  "InfiniteCode 1.1.40 - what\u0027s new:\n\n- Theme Studio v3.3 AI super-resolution wallpapers: GIF and animated WebP wallpapers are now upscaled frame by frame with Real-ESRGAN (ncnn Vulkan, GPU) to a true 4K long edge (3840 px). The helper auto-picks the photo model (realesrgan-x4plus) or anime model (realesrgan-x4plus-anime) from each frame\u0027s detail, downloads the tool and models on demand on first use, and automatically falls back to high-quality bicubic if AI is unavailable. AI frame workers are tuned per model so the GPU stays stable.\n- Video wallpapers: choose MP4, WebM, MOV or M4V from disk (or paste a video URL). The clip is decoded to up to 1080p timed frames (up to 180, fps matched to clip length and tempo) and streamed as a live wallpaper that follows the clip\u0027s own speed.\n- Animated WebP support: WebP wallpapers decode every animation frame (with an auto-fetched modern ffmpeg that includes the webp_anim demuxer) and get the same 4K AI upgrade.\n- Default keyless Giphy search with Tenor merged: Live GIFs now searches Giphy first (25 results) and merges Tenor results, no API key needed, with GIF / WebP / MP4 CDN links allowed for wallpaper use. Search box, suggestion chips and previews still work, and picked GIFs/WebPs show kind and upscaler status (for example \"AI 4K: realesrgan-x4plus-anime\").\n- File picker enlarged: wallpaper picker accepts images, GIF, WebP, AVIF, MP4, WebM, MOV and M4V up to 250 MB with a wider file-type filter.\n- AI video generation without any external provider key: new bundled skill ai-video-generation-without-api-key with scripts/ai_video.py turns a text prompt into an H.264/AAC MP4. It tries keyless image models (Pollinations flux/turbo/sana, sequential, rate-limit aware) for scene stills, falls back per scene to locally synthesized generative-art scenes (numpy/PIL, prompt-seeded palettes and warped noise), then animates Ken Burns zoom/pan, crossfades, optional titles and a synthesized ambient soundtrack. Works fully offline with --offline and on any images with --images.\n- 5 new power skills (1021 skills, 1338 files total): ai-video-generation-without-api-key (+ scripts/ai_video.py), realesrgan-superresolution-toolkit (+ scripts/upscale_round.ps1 with per-model worker limits, output validation and sequential retry), animated-gif-webp-wallpapers, keyless-giphy-tenor-search (+ scripts/gif_search.ps1) and gpu-surface-frame-streaming. Each ships the v40 Power Protocol, evidence packet, domain mastery playbook, runnable commands and adversarial checks.\n- Includes everything from 1.1.39: 4K Live GIF wallpapers with disk-streamed frame cache, 2000 animated themes in 10 groups of 200 and 40 WGSL shader files, collapsible Groups and Live GIFs dropdowns, custom live wallpaper shader and picker, full skill library with limit-saver and speed skills, background permissionless shells, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction near 396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
+    "revision":  47,
+    "version":  "1.1.41",
+    "publishedAt":  "2026-12-28T21:42:09.0750125Z",
+    "notes":  "InfiniteCode 1.1.41 - what\u0027s new:\n\n- The \"Free limit reached / Connect a provider or subscribe to Go to continue\" banner is permanently gone. The app\u0027s free-limit error classification is disabled at the source, so neither live limit events nor reloaded session history can raise that card anymore. No dismiss button, no state key, no hidden toast: the message never pops up again. Background limit handling (guard log, WARP rotation, reporting) is unchanged.\n- Everything from 1.1.40 stays: Theme Studio v3.3 4K AI super-resolution for GIF / animated WebP / video wallpapers, keyless Giphy + Tenor Live GIFs search, file picker up to 250 MB, keyless AI video generation skill, 5 new power skills (1021 skills), 2000 animated themes in 10 groups of 200, collapsible Groups and Live GIFs dropdowns, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction near 396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -135,7 +135,7 @@
                   "app/Infinite-CLI.exe":  "8867ff391e89a762763187b0f9c7ebec3d35177e96a82fe9ea5e068661cb0ea0",
                   "app/Infinite-CLI.version":  "5172fd42243579ee87abf8976c8caeece9982fb701639f3eaab5647ee812a633",
                   "app/InfiniteCode.exe":  "e23ce494c25f0899f9ae93e3398dacd2ecd9223bbbd530fd1a2d0ba1cb39b67e",
-                  "app/InfiniteCode-App.dll":  "ef7f03288baea5d43eb83b4ba8c39a435804cdb6d44433184a8849f37c70c779",
+                  "app/InfiniteCode-App.dll":  "ec4eee6d6766602b0a21cd0036907705d6cad9c1bbeab106febff2b8040dcf9c",
                   "app/InfiniteCode-App.exe":  "1f1ab209f2e1159d3745bec8668dda063159b51af181158a492a3abd98ca7c59",
                   "app/install.json":  "7b75045b17c83cc5d181fc84bf7e0c01fc05c79a821ee82c806d76f834074fc4",
                   "app/LICENSE":  "b1fe69afe2f6fe0884efc8936dab69bbdf3a319b3828a965ee1304fbd6a60021",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
-                  "guard/infinitecode-guard/index.js":  "dbf13ec3e61aa99aa6a90aabf9d99d8b578413c5662cdfd5b66319522908b115",
-                  "README.txt":  "e383239ed041e429c9582e560da38b40ae8465000b41a5b7087a96a617d79613",
+                  "guard/infinitecode-guard/index.js":  "c0cc95be2d0cde90b8c2454c17736e19ad923ad4cb47329871574266056f3fe5",
+                  "README.txt":  "ad8c91d8eec05f55a688af21d0c74d27a00c64e3c0bc6ff61fd6740bcae74210",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -1546,10 +1546,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
-                  "tools/infinitecode-publish.ps1":  "4bd13163ce735d10a5fe8d5d7fa483728dd53d5aecb203e52e1b05f28227899c",
+                  "tools/infinitecode-publish.ps1":  "cac8ee341d2fca877468de82f8c547b610a4c46becd3e5722604222561d224d5",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "72ab7878477986d6ba0657391f95d1109984d17fbe6609f697382ff8e9934863",
-                  "tools/infinitecode-setup.ps1":  "5bac80e6bf435d80c796a0316dadbf0be57c104ed77e5005606c48e578e0ce19",
+                  "tools/infinitecode-remote-agent.ps1":  "49ad637b674f747de64bced1d91633efc81280f01decba808c2eff9312016481",
+                  "tools/infinitecode-setup.ps1":  "6aefec539b6bb74bbe3ea0417cdc36de6b951fd7bdeff3517869af5857437d03",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "638522e4e95799e12ff3e97bdbabc58f0e09ce99c5c709df5c62e21f0d4cae6b",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -7105,6 +7105,26 @@
                                        "tools/infinitecode-setup.ps1":  "5bac80e6bf435d80c796a0316dadbf0be57c104ed77e5005606c48e578e0ce19",
                                        "tools/skills-manifest.json":  "638522e4e95799e12ff3e97bdbabc58f0e09ce99c5c709df5c62e21f0d4cae6b",
                                        "unlimited/app/OpenCode-Unlimited.ps1":  "371ecad1796249c8b68dd797812ac837fbf4c9431ce9856c0d45180c2760bc6f"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  47,
+                         "version":  "1.1.41",
+                         "publishedAt":  "2026-12-28T21:42:09.0750125Z",
+                         "notes":  "InfiniteCode 1.1.41 - what\u0027s new:\n\n- The \"Free limit reached / Connect a provider or subscribe to Go to continue\" banner is permanently gone. The app\u0027s free-limit error classification is disabled at the source, so neither live limit events nor reloaded session history can raise that card anymore. No dismiss button, no state key, no hidden toast: the message never pops up again. Background limit handling (guard log, WARP rotation, reporting) is unchanged.\n- Everything from 1.1.40 stays: Theme Studio v3.3 4K AI super-resolution for GIF / animated WebP / video wallpapers, keyless Giphy + Tenor Live GIFs search, file picker up to 250 MB, keyless AI video generation skill, 5 new power skills (1021 skills), 2000 animated themes in 10 groups of 200, collapsible Groups and Live GIFs dropdowns, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction near 396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.41/payload-1.1.41.zip",
+                         "sha256":  "d9d4ca051bdf9c2b49e37e8df8e143c1fe9692f2dda3ac1f5795f719c296c905",
+                         "size":  69677479,
+                         "files":  {
+                                       "app/InfiniteCode-App.dll":  "ec4eee6d6766602b0a21cd0036907705d6cad9c1bbeab106febff2b8040dcf9c",
+                                       "guard/infinitecode-guard/index.js":  "c0cc95be2d0cde90b8c2454c17736e19ad923ad4cb47329871574266056f3fe5",
+                                       "README.txt":  "ad8c91d8eec05f55a688af21d0c74d27a00c64e3c0bc6ff61fd6740bcae74210",
+                                       "tools/infinitecode-publish.ps1":  "cac8ee341d2fca877468de82f8c547b610a4c46becd3e5722604222561d224d5",
+                                       "tools/infinitecode-remote-agent.ps1":  "49ad637b674f747de64bced1d91633efc81280f01decba808c2eff9312016481",
+                                       "tools/infinitecode-setup.ps1":  "6aefec539b6bb74bbe3ea0417cdc36de6b951fd7bdeff3517869af5857437d03"
                                    },
                          "deleted":  [
 
