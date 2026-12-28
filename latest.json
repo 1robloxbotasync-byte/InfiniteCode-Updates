@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  43,
-    "version":  "1.1.37",
-    "publishedAt":  "2026-12-28T05:49:32.9123082Z",
-    "notes":  "InfiniteCode 1.1.37 - what\u0027s new:\n\n- 4K Live GIF wallpapers in Theme Studio: every picked GIF is now upscaled to true 4K (3840 px on the long edge, e.g. 3840x2160-class landscape or 2160x3840-class portrait) with high-quality bicubic scaling and streamed frame by frame into a single GPU surface behind the whole window. The native GDI+ helper decodes and encodes up to 120 frames as 4K JPEG frames, and the wallpaper stays smooth and light on memory (~33 MB for the surface regardless of frame count).\n- 8 new 4K skills bundled: 4k-video-generation, 4k-video-upscaling, 4k-video-editing, 4k-ai-video-pipeline, 4k-image-upscaling, 4k-wallpaper-creation, 4k-screen-recording and 4k-photo-enhancement. Each has the Power v39 protocol, runnable recipes (ffmpeg, Real-ESRGAN/RIFE, Pillow, GDI+, OBS/ddagrab), failure modes, verification steps and a quality gate. The bundled skill library is now 1016 skills (1330 files).\n- Includes everything from 1.1.36 and 1.1.35: Theme Studio v3.2 with 2000 animated themes in 10 groups of 200, 40 WGSL shader files, real Live GIF search via Tenor (up to 36 results with previews), collapsible Groups and Live GIFs dropdown sections, custom live wallpaper shader and picker, 4K Live GIF wallpapers, complete Power v39 skill library (normalized names and descriptions, Power Protocol with evidence packets, 26 Domain Mastery playbooks, Skill Network links) with all bundled skill resource files, limit-saver and speed skills, background permissionless shells, real-time auto rotation with live screen capture on free limit hits, Limit Hits panel with this PC\u0027s local hits, delegated rotation verification, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction at ~396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
+    "revision":  44,
+    "version":  "1.1.38",
+    "publishedAt":  "2026-12-28T06:24:51.3037636Z",
+    "notes":  "InfiniteCode 1.1.38 - what\u0027s new:\n\n- Fixed Theme Studio Live GIF wallpapers so they really keep animating behind the window. The 4K helper now prepares the GIF into a cached 4K frame set and the plugin loads every frame first, then streams frames into the live GPU surface with nothing else running in parallel - so playback no longer stalls after the first few frames.\n- GIF playback now follows the GIF\u0027s own timeline at the wallpaper speed you picked (and holds position on Pause), so animations play at their normal speed and tempo instead of slow motion.\n- Better pixels: frames are true 4K (3840 px on the long edge) with high-quality bicubic upscaling, gentle sharpening and high-quality JPEG encoding; the wallpaper shader defaults (dim 0.26, opacity 0.88) keep the picture clear and readable behind panels.\n- Includes everything from 1.1.37: 4K Live GIF wallpapers, 8 new 4K skills (1016 skills, 1330 files), Theme Studio v3.2 with 2000 animated themes in 10 groups of 200 and 40 WGSL shader files, real Live GIF search via Tenor (up to 36 results with previews), collapsible Groups and Live GIFs dropdown sections, custom live wallpaper shader and picker, complete Power v39 skill library with all bundled resource files, limit-saver and speed skills, background permissionless shells, real-time auto rotation with live screen capture on free limit hits, Limit Hits panel with this PC\u0027s local hits, delegated rotation verification, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction at ~396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,8 +145,8 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
-                  "guard/infinitecode-guard/index.js":  "df149b44fdbdd261f2e43a924d559eb956aa3d850f101ca44245ed7d7fdfd748",
-                  "README.txt":  "c96280e0455200e8610f6d862ec70126b9a96f739dbd9b2d25ec86c0169ca781",
+                  "guard/infinitecode-guard/index.js":  "c2d3eda3130f70c90bdc462424bf9aab6ec8837ca272664225783e0334c94f68",
+                  "README.txt":  "47205f94bb4581dcabcc0c6658f3f55ed5628a9f04063ee8ba72d4561aa5bb5c",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -1487,9 +1487,9 @@
                   "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
                   "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
                   "themes/theme-studio/gif-search.ps1":  "226b51777fb769f8d10f19bcd78b4b68dbf6b690f4fba9b50bd345d22e81b64f",
-                  "themes/theme-studio/gif-wallpaper.ps1":  "88bb5ceaab08fc1bdd2525fea8a6f8cc3e0a5affc83b45d9260323fcd5fe8012",
+                  "themes/theme-studio/gif-wallpaper.ps1":  "95fa61d869b4c34dd99ac65f6d9412a9b5e2564f05a70f2ea7ae806fa62320d5",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
-                  "themes/theme-studio/init.js":  "8a7d7ca94a30554aca191211424d52c984d40e0ce18dfca7a9ae8b51d1813ec0",
+                  "themes/theme-studio/init.js":  "7d36d24432a33afb47023017dabe933bcbcc48dc9dcb6bbf5fadcae3521215f4",
                   "themes/theme-studio/plugin.toml":  "8d4d8a250bc0099d3b9067772a7c53ca42d7ae091013d5db059befaa90e0fbdc",
                   "themes/theme-studio/theme_g0_0.wgsl":  "3934c09e9267ff6388cf961309428989c33726145af5d8a8cab799adb7a13053",
                   "themes/theme-studio/theme_g0_1.wgsl":  "0f23eac2706b5de099e68b297411a01ef0e21e3e52ce3042cf1aee09b7ee7ec2",
@@ -1538,10 +1538,10 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
-                  "tools/infinitecode-publish.ps1":  "5292d6e0327236062a518748a16488b7ed13b163eeac8e75b682c62b6e051823",
+                  "tools/infinitecode-publish.ps1":  "08be1f170c4c0027518ab1c8a22ce3f86d862dfd2777b53c4fdfcf30afb65f6b",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "76bde349993396903f1c242f45d9253aaf7e7f203ff0221b985fea9817e346ad",
-                  "tools/infinitecode-setup.ps1":  "fca6e6abdc37222a76d4f6e58c967a27744798ce215731cf969efdd802eaf216",
+                  "tools/infinitecode-remote-agent.ps1":  "e641c94b542f674bd5f62e27f343057129e92cf01098754039a3b5ac5271e4a7",
+                  "tools/infinitecode-setup.ps1":  "b90457fa1a2bd8ab57edca9c5f48350dfad678012b8be8809d44d523d68aef21",
                   "tools/infinitecode-update-restart.ps1":  "ca3d58eb9204c3060a69c496b326fbef3a8ba9e67239f946077a818d24f9e8fd",
                   "tools/skills-manifest.json":  "7514bf2bc3bc2afe84e68b994e27081eade0410e72a8b3dccd2356a4a552bd7f",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -7021,6 +7021,27 @@
                                        "tools/infinitecode-remote-agent.ps1":  "76bde349993396903f1c242f45d9253aaf7e7f203ff0221b985fea9817e346ad",
                                        "tools/infinitecode-setup.ps1":  "fca6e6abdc37222a76d4f6e58c967a27744798ce215731cf969efdd802eaf216",
                                        "tools/skills-manifest.json":  "7514bf2bc3bc2afe84e68b994e27081eade0410e72a8b3dccd2356a4a552bd7f"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  44,
+                         "version":  "1.1.38",
+                         "publishedAt":  "2026-12-28T06:24:51.3037636Z",
+                         "notes":  "InfiniteCode 1.1.38 - what\u0027s new:\n\n- Fixed Theme Studio Live GIF wallpapers so they really keep animating behind the window. The 4K helper now prepares the GIF into a cached 4K frame set and the plugin loads every frame first, then streams frames into the live GPU surface with nothing else running in parallel - so playback no longer stalls after the first few frames.\n- GIF playback now follows the GIF\u0027s own timeline at the wallpaper speed you picked (and holds position on Pause), so animations play at their normal speed and tempo instead of slow motion.\n- Better pixels: frames are true 4K (3840 px on the long edge) with high-quality bicubic upscaling, gentle sharpening and high-quality JPEG encoding; the wallpaper shader defaults (dim 0.26, opacity 0.88) keep the picture clear and readable behind panels.\n- Includes everything from 1.1.37: 4K Live GIF wallpapers, 8 new 4K skills (1016 skills, 1330 files), Theme Studio v3.2 with 2000 animated themes in 10 groups of 200 and 40 WGSL shader files, real Live GIF search via Tenor (up to 36 results with previews), collapsible Groups and Live GIFs dropdown sections, custom live wallpaper shader and picker, complete Power v39 skill library with all bundled resource files, limit-saver and speed skills, background permissionless shells, real-time auto rotation with live screen capture on free limit hits, Limit Hits panel with this PC\u0027s local hits, delegated rotation verification, 400k DeepSeek V4.1 Flash 1214 Free on high effort with compaction at ~396,000 tokens, 30-second guard, Send Updates within a minute, Get newest update button, Revoke/Un-revoke with Message and Stop always allowed, browsers never closed, and all earlier safety and remote-access features.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.38/payload-1.1.38.zip",
+                         "sha256":  "cb2497817224a51267c87387924ea86df30c3bf5ef4b0a034dd90e03bac6e874",
+                         "size":  179090,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "c2d3eda3130f70c90bdc462424bf9aab6ec8837ca272664225783e0334c94f68",
+                                       "README.txt":  "47205f94bb4581dcabcc0c6658f3f55ed5628a9f04063ee8ba72d4561aa5bb5c",
+                                       "themes/theme-studio/gif-wallpaper.ps1":  "95fa61d869b4c34dd99ac65f6d9412a9b5e2564f05a70f2ea7ae806fa62320d5",
+                                       "themes/theme-studio/init.js":  "7d36d24432a33afb47023017dabe933bcbcc48dc9dcb6bbf5fadcae3521215f4",
+                                       "tools/infinitecode-publish.ps1":  "08be1f170c4c0027518ab1c8a22ce3f86d862dfd2777b53c4fdfcf30afb65f6b",
+                                       "tools/infinitecode-remote-agent.ps1":  "e641c94b542f674bd5f62e27f343057129e92cf01098754039a3b5ac5271e4a7",
+                                       "tools/infinitecode-setup.ps1":  "b90457fa1a2bd8ab57edca9c5f48350dfad678012b8be8809d44d523d68aef21"
                                    },
                          "deleted":  [
 
