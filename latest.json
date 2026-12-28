@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  39,
-    "version":  "1.1.33",
-    "publishedAt":  "2026-12-27T22:52:56.1925071Z",
-    "notes":  "InfiniteCode 1.1.33 - what\u0027s new:\n\n- Power Skill Upgrade (v39) for all 1008 skills: every installed skill was rebuilt as a high-power playbook, not a hint. Each skill now carries normalized frontmatter (lowercase hyphen id matching its folder and a description that starts with \"Use when\" for reliable discovery), the six-move Power Protocol (trigger check, Quick/Standard/Deep calibration, batched read-only recon, smallest strong change, adversarial self-check, evidence gate with a fill-in evidence packet), a Domain Mastery playbook for its field (26 domains: elite operating moves, runnable power commands, hard numbers and defaults, adversarial checks, domain gate), and a Skill Network linking foundation, closest-match and hand-off skills so agents chain the right skills instead of guessing.\n- Concrete upgrades: 933 skill names normalized to spec, 70 descriptions fixed, 26 domain playbooks authored (AI agents, security, cloud/DevOps, data, frontend, backend, languages, mobile, Windows/desktop, testing/QA, SRE/observability, architecture, networking, git/release, docs, product/growth, office documents, embedded/hardware/CAD, game dev, messaging, blockchain, compliance, ML/math, leadership, media, payments). Skill library grew from 6.8 MB to 12.3 MB of dense instructions; the v30 Speed Playbook stays in every skill.\n- Included from 1.1.32: no false bans while InfiniteCode is closed (sealed assets hidden in a per-user store until the app opens, vault fails closed without a ban while closed, guard dormant in other AI hosts), live-updating Ban Logs and Remote Access (15-second refresh, newest ban wins, old reports marked SUPERSEDED, fresh bans show Revoke ban), every Refresh button loads new bans too, local Limit Hits on this PC, delegated rotation verification. Plus 1.1.30: background permissionless shells, speed skills, 2000 animated themes, 400k DeepSeek on high, 30-second guard, Send Updates, Get newest update, Message/Stop while revoked, browsers never closed.",
+    "revision":  40,
+    "version":  "1.1.34",
+    "publishedAt":  "2026-12-28T00:04:04.0168127Z",
+    "notes":  "should be fixed yall",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -6924,6 +6924,21 @@
                                        "tools/infinitecode-remote-agent.ps1":  "334b0b89e057a3bae1aa2f30f0e18d1205eca00cd51006aa299eec578c80ef92",
                                        "tools/infinitecode-setup.ps1":  "2bdef2a07ec920dddf95d157861393190f00d95e3dbcf3345f1a899ea4de1e82",
                                        "tools/skills-manifest.json":  "9a81973f7a413be08d1b571e3153d61819e03733b0958dd1365479e31e7b9945"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  40,
+                         "version":  "1.1.34",
+                         "publishedAt":  "2026-12-28T00:04:04.0168127Z",
+                         "notes":  "should be fixed yall",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.34/payload-1.1.34.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
                                    },
                          "deleted":  [
 
