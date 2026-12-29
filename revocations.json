@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-29T03:16:15.8771218Z",
+    "updatedAt":  "2026-12-29T04:24:38.3322591Z",
     "items":  [
                   {
                       "id":  "5c27ddee-a455-4cfb-a20b-a5005f7f01f7",
@@ -48,6 +48,13 @@
                       "installId":  "d9a0c0fc-ec7f-4960-a85a-5fe9fd890b3e",
                       "revokedAt":  "2026-12-29T03:16:15.4714614Z",
                       "revokedUntil":  "2026-12-30T03:16:15.4714614Z",
+                      "allowOtherAi":  false
+                  },
+                  {
+                      "id":  "85a565ac-bea0-4c39-95ac-28a157bd9195",
+                      "installId":  "949d8854-6f07-4ac8-a427-771558db4202",
+                      "revokedAt":  "2026-12-29T04:24:37.9204380Z",
+                      "revokedUntil":  "2026-12-30T04:24:37.9204380Z",
                       "allowOtherAi":  false
                   }
               ]
