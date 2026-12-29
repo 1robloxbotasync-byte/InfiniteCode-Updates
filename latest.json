@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  65,
-    "version":  "1.1.59",
-    "publishedAt":  "2026-12-29T22:04:14.8754658Z",
-    "notes":  "InfiniteCode 1.1.59 (rev 65) - what\u0027s new:\r\n\r\n- g4f free models now show up for every install, not only the owner PC. Setup deploys the local g4f bridge (g4f-api-server.pyw on 127.0.0.1:1337), installs and updates the g4f package, registers the \"InfiniteCode g4f Free Models Bridge\" logon task, and merges the g4f provider (all 189 bridge models, 1M context) into opencode.json so g4f appears in the model picker and everywhere models are listed.\r\n- g4f model list refreshed from the live bridge: 189 models (added quiet-egret, gpt-6-1-terra, gpt-6-2-sol, gpt-4o-mini-tts, dall-e-3, gpt-image, flux, flux-pro, flux-kontext, flux-2-klein-9b, video; removed 4 stale entries). The g4f package auto-updates from PyPI (daily check) and the list re-syncs when the bridge reports new models.\r\n- Setup also deploys the Oobliterated plugin on every install.",
+    "revision":  66,
+    "version":  "1.1.60",
+    "publishedAt":  "2026-12-29T22:13:16.4233118Z",
+    "notes":  "InfiniteCode 1.1.60 (rev 66) - what\u0027s new:\r\n\r\n- Auto Rotate fix: auto-resume now uses InfiniteCode\u0027s own Infinite-CLI.exe (the CLI managed by the app) instead of a separately installed npm @opencode-ai CLI. On PCs that had the npm CLI, auto-resume launched that other build, which hit the free limit again right after every fresh IP and kept a console window open. Resumed \"continue\" messages now go through the same service as the app.\r\n- Auto-resume no longer opens a visible console window (CREATE_NO_WINDOW only; DETACHED_PROCESS was cancelling it out).\r\n- InfiniteCode Setup is now a clean install: it closes the running app, deletes the old install folder first, and then installs the new version fresh.\r\n- Opencode Unlimited Forever Setup also deletes the old install folder before copying the new files.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "2904c7ba96026a26cca3bf5dddc678392ee548a9e296e06e0aa8b5962552bcec",
+                  "README.txt":  "ebc5fe7f5218d915bfca49db256ba2143dc3fed6b4dafb7de04400a8cdcfceb7",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -8820,6 +8820,21 @@
                                        "tools/g4f-ensure.ps1":  "d1d588f7a0e73dffcccf3a7b870a96b5c2579887669fea3fbfe55600c48fb1f3",
                                        "tools/g4f-provider.json":  "2f1808a926249ea2f62b24c1fb8e0fde45ea6eb6922864e0c08e647f80c4ff8c",
                                        "tools/infinitecode-setup.ps1":  "4012339a09afcec434c8dcc28b91c8822c594d77204768d7dae18755334a1c8f"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  66,
+                         "version":  "1.1.60",
+                         "publishedAt":  "2026-12-29T22:13:16.4233118Z",
+                         "notes":  "InfiniteCode 1.1.60 (rev 66) - what\u0027s new:\r\n\r\n- Auto Rotate fix: auto-resume now uses InfiniteCode\u0027s own Infinite-CLI.exe (the CLI managed by the app) instead of a separately installed npm @opencode-ai CLI. On PCs that had the npm CLI, auto-resume launched that other build, which hit the free limit again right after every fresh IP and kept a console window open. Resumed \"continue\" messages now go through the same service as the app.\r\n- Auto-resume no longer opens a visible console window (CREATE_NO_WINDOW only; DETACHED_PROCESS was cancelling it out).\r\n- InfiniteCode Setup is now a clean install: it closes the running app, deletes the old install folder first, and then installs the new version fresh.\r\n- Opencode Unlimited Forever Setup also deletes the old install folder before copying the new files.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.60/payload-1.1.60.zip",
+                         "sha256":  "359218ae9ae2105551990a9b7aba97abfbba80438870d056e9fb46bc9f5da830",
+                         "size":  19110,
+                         "files":  {
+                                       "README.txt":  "ebc5fe7f5218d915bfca49db256ba2143dc3fed6b4dafb7de04400a8cdcfceb7"
                                    },
                          "deleted":  [
 
