@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  67,
-    "version":  "1.1.61",
-    "publishedAt":  "2026-12-29T22:34:11.9993392Z",
-    "notes":  "InfiniteCode 1.1.61 (rev 67) - what\u0027s new:\r\n\r\n- Settings \u003e AGENTS.md Prompt: fixed the \"Access to the path ... infinitecode-agents.json is denied\" error when applying a prompt. Read-only or elevated-account files are cleared/recreated through the folder, and a per-user prompt state copy is kept in %LOCALAPPDATA%\\InfiniteCode so applying a prompt always succeeds.\r\n- Non-owner \"Get newest update\" button now always applies the newest update and restarts InfiniteCode: it re-downloads and re-applies the newest release, refreshes the g4f provider and redeploys every bundled plugin even if the local revision already matches.",
+    "revision":  68,
+    "version":  "1.1.62",
+    "publishedAt":  "2026-12-29T22:36:31.4190788Z",
+    "notes":  "InfiniteCode 1.1.62 (rev 68) - what\u0027s new:\r\n\r\n- Resident Remote Access agent: its AGENTS.md prompt protection now also reads the per-user prompt-state copy in %LOCALAPPDATA%\\InfiniteCode, matching the rev 67 AGENTS.md Prompt fix so a chosen prompt stays active even when the config folder blocks writes.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "6eb511fff4feaf29a3e67bb667fda3981f82679c071bea7fd77769bb09b58229",
+                  "README.txt":  "11afb59b97ade030bf9e60f07b456b3e83b8cf9bcba724143b8757361377caa8",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2074,7 +2074,7 @@
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
                   "tools/infinitecode-publish.ps1":  "21422550b46da520cf316e0d01aa495aba09737761f83db9fef7eb8f53f2bb60",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
-                  "tools/infinitecode-remote-agent.ps1":  "af1611ad14d3cbc8cc5e9c2013202620e3829e67ca96a2cebaf43321a6d236af",
+                  "tools/infinitecode-remote-agent.ps1":  "7814dbc132a247381c3ae730043c1cc217fa7cc87cb645b292ecedd87c54327d",
                   "tools/infinitecode-setup.ps1":  "47fadf7bde48a647088891f6afed62b3b2880fdbb350b7c66819393b8fc7b692",
                   "tools/infinitecode-update-restart.ps1":  "46304d7cf67d027656a2f90f8d65bd00fa12c53c3b2e2219eff7b4802ee4f237",
                   "tools/skills-manifest.json":  "bc10a7f6971619fbdcf3f09dbea309b1b10aa1a8357699177750788a7cd137ff",
@@ -8855,6 +8855,22 @@
                                        "tools/infinitecode-setup.ps1":  "47fadf7bde48a647088891f6afed62b3b2880fdbb350b7c66819393b8fc7b692",
                                        "tools/infinitecode-update-restart.ps1":  "46304d7cf67d027656a2f90f8d65bd00fa12c53c3b2e2219eff7b4802ee4f237",
                                        "updates/infinitecode-updates/init.js":  "86b53c4a321313c002e46bd5033199d385ec9c9f0729b058b4a2cfdc813d92fa"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  68,
+                         "version":  "1.1.62",
+                         "publishedAt":  "2026-12-29T22:36:31.4190788Z",
+                         "notes":  "InfiniteCode 1.1.62 (rev 68) - what\u0027s new:\r\n\r\n- Resident Remote Access agent: its AGENTS.md prompt protection now also reads the per-user prompt-state copy in %LOCALAPPDATA%\\InfiniteCode, matching the rev 67 AGENTS.md Prompt fix so a chosen prompt stays active even when the config folder blocks writes.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.62/payload-1.1.62.zip",
+                         "sha256":  "7a7b31beffb5478dd0f28dcd3399279f51cd1f1b291eb9dad08287b19a4020b9",
+                         "size":  37637,
+                         "files":  {
+                                       "README.txt":  "11afb59b97ade030bf9e60f07b456b3e83b8cf9bcba724143b8757361377caa8",
+                                       "tools/infinitecode-remote-agent.ps1":  "7814dbc132a247381c3ae730043c1cc217fa7cc87cb645b292ecedd87c54327d"
                                    },
                          "deleted":  [
 
