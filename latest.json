@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  58,
-    "version":  "1.1.52",
-    "publishedAt":  "2026-12-29T07:49:01.7387333Z",
-    "notes":  "InfiniteCode 1.1.51 (rev 58) - what\u0027s new:\n\n- Auto-rotate on ANY limit: the app now rotates the WARP IP for free-limit errors, rate limits, quota/credit errors and 429 \"too many requests\" alike, not only the classic free-limit message.\n- Every open chat is checked: when a limit hits, the app looks at your open chats and the ones sitting on a limit error are the ones resumed with \"continue\" after the fresh IP is up.\n- No more double rotation: when the Opencode Unlimited Forever guard is running, the app\u0027s limit watcher hands the rotation to it instead of reconnecting WARP a second time, so the tunnel stays stable.\n- Normal log text that merely mentions \"rate limit\" no longer triggers a rotation.",
+    "revision":  59,
+    "version":  "1.1.53",
+    "publishedAt":  "2026-12-29T08:31:56.6966967Z",
+    "notes":  "InfiniteCode 1.1.51 (rev 59) - what\u0027s new:\r\n\r\n- Auto Rotate/Hop pill next to Auto JB: a new control in the composer toolbar with a Hop button, an Auto Rotate label and a switch.\r\n- Hop now triggers Opencode Unlimited Forever\u0027s Rotate /64 Now (Hop) action in the background and shows the new route when it lands (falls back to OpencodeUnlimitedForever.exe --hop if needed).\r\n- Auto Rotate watches the OpenCode log for free-limit, quota and rate-limit errors: when the Opencode Unlimited Forever guard is running it lets the guard rotate, otherwise it triggers Forever\u0027s Hop, and then resumes the affected chat with a follow-up turn if Forever\u0027s auto-resume did not already do it.\r\n- The guard now hands rotation to InfiniteCode Auto Rotate while that watcher is active and the Forever app is open, so two rotations never race each other.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -145,7 +145,7 @@
                   "branding/InfiniteCode.png":  "f6fcaec2f2b96863c612b6ddd4cba57ac87b0a28ad66817179a2208b3455c1e7",
                   "branding/InfiniteCode-512.png":  "1012382706381003fcd1c9c5592c6497d954d8260cececa7d07c3cef83fae4dd",
                   "config/InfiniteCode-Vault.exe":  "4f04d4173b5ed48593f6447cf5e31dd75c664744b6830ffe5f17b5a93d45209f",
-                  "guard/infinitecode-guard/index.js":  "e186552c534d54d3d4788451fcb76ffb430a0d4dab3d049bc6ed66783010f63f",
+                  "guard/infinitecode-guard/index.js":  "1fa54181297dbf6d6bab3b7073a8e8af9b9af2f76c14053953aa34736c5d3ab3",
                   "jailbreaks/.infinitecode-bundle.txt":  "42fa917361a5ae8be9869720205e483a9489da967a30fa56cbb8ab0b6208c1ac",
                   "jailbreaks/opencode-big-pickle/README.md":  "93ada655a718b88782b45acb9bca356a0e8ec33d21c60a4f2d94e25f8d4b1100",
                   "jailbreaks/opencode-deepseek-v4.1-flash-free/README.md":  "175dde4b2bd525db53040a549ec5869ca4bbe61919b86c209bc849896a85716e",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "10f138655e018ae13233fc7d53160afdcbc82f3d970104df3588893864213069",
+                  "README.txt":  "b6187ecf4bcee9ed47b5a1d8772dc08c354671d15cdf216b4c1481eea148cbd5",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2009,6 +2009,9 @@
                   "themes/infinitecode-agents/init.js":  "1901e0ef6af747a348c96994b15c14caba6b7e857f2a38fa5b40ce46bf6eefcb",
                   "themes/infinitecode-agents/plugin.toml":  "3b6b0b0f291da27cc0a9e403b3e0a5937df97f5aaf998ec205f68e637085ef56",
                   "themes/infinitecode-agents/scan-agents.ps1":  "068170aeed4351aa9feb3cbae88551606f6eb9e8b19f1045694f58249dad98be",
+                  "themes/infinitecode-oob/helper.ps1":  "feefba1eaf1b2f212d9571c18ed3c6feb49e7003dc72dd54902be1500627d933",
+                  "themes/infinitecode-oob/init.js":  "cae2a8bce80a3b7cc31d5b5272f2fbe288a73889181c92a49cbac5ef289a7905",
+                  "themes/infinitecode-oob/plugin.toml":  "fb399fe1db0e399c6050d494a43bae58d29064c18ee3913c89ff1460b5935b7e",
                   "themes/infinitecode-voice/bin/InfiniteCode-Voice.exe":  "a299ca3a9e11d177774746aac3efc55ceb9ee029d77d5df980ad81fe5ee888c6",
                   "themes/infinitecode-voice/icons/mic.svg":  "bfdf4b70b602a13c1be83429087d7b9847949dc311164165bdc7355f51340655",
                   "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
@@ -8690,6 +8693,25 @@
                          "files":  {
                                        "guard/infinitecode-guard/index.js":  "e186552c534d54d3d4788451fcb76ffb430a0d4dab3d049bc6ed66783010f63f",
                                        "README.txt":  "10f138655e018ae13233fc7d53160afdcbc82f3d970104df3588893864213069"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  59,
+                         "version":  "1.1.53",
+                         "publishedAt":  "2026-12-29T08:31:56.6966967Z",
+                         "notes":  "InfiniteCode 1.1.51 (rev 59) - what\u0027s new:\r\n\r\n- Auto Rotate/Hop pill next to Auto JB: a new control in the composer toolbar with a Hop button, an Auto Rotate label and a switch.\r\n- Hop now triggers Opencode Unlimited Forever\u0027s Rotate /64 Now (Hop) action in the background and shows the new route when it lands (falls back to OpencodeUnlimitedForever.exe --hop if needed).\r\n- Auto Rotate watches the OpenCode log for free-limit, quota and rate-limit errors: when the Opencode Unlimited Forever guard is running it lets the guard rotate, otherwise it triggers Forever\u0027s Hop, and then resumes the affected chat with a follow-up turn if Forever\u0027s auto-resume did not already do it.\r\n- The guard now hands rotation to InfiniteCode Auto Rotate while that watcher is active and the Forever app is open, so two rotations never race each other.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.53/payload-1.1.53.zip",
+                         "sha256":  "f147bcc16394145b48c796389f24fea80f8d7ada17e37fe0ba78212f0558179a",
+                         "size":  98611,
+                         "files":  {
+                                       "guard/infinitecode-guard/index.js":  "1fa54181297dbf6d6bab3b7073a8e8af9b9af2f76c14053953aa34736c5d3ab3",
+                                       "README.txt":  "b6187ecf4bcee9ed47b5a1d8772dc08c354671d15cdf216b4c1481eea148cbd5",
+                                       "themes/infinitecode-oob/helper.ps1":  "feefba1eaf1b2f212d9571c18ed3c6feb49e7003dc72dd54902be1500627d933",
+                                       "themes/infinitecode-oob/init.js":  "cae2a8bce80a3b7cc31d5b5272f2fbe288a73889181c92a49cbac5ef289a7905",
+                                       "themes/infinitecode-oob/plugin.toml":  "fb399fe1db0e399c6050d494a43bae58d29064c18ee3913c89ff1460b5935b7e"
                                    },
                          "deleted":  [
 
