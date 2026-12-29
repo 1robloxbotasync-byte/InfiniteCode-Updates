@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  63,
-    "version":  "1.1.57",
-    "publishedAt":  "2026-12-29T20:58:49.4748928Z",
-    "notes":  "InfiniteCode 1.1.57 (rev 63) - what\u0027s new:\r\n\r\n- Live GIF playback is smoother: the wallpaper shader repaints the GIF clock every frame instead of rebuilding the Theme Studio panel on every GIF frame.\r\n- Still GIFs move too: single-picture GIFs (such as Tenor stills) now get gentle shader motion instead of sitting frozen on the wallpaper.\r\n- Better GIF results: Tenor still pictures (duration 0) are skipped, Giphy and Tenor fill 16 + 16 of page one so the Bing whole-web GIFs keep their 16 slots, and \"Load 48 more GIFs\" pages through the web.\r\n- Theme Studio 3.4.1. Includes revision 62 (sidebar stays open in the look preset, hidden-sidebar arrow comes back, Hide button fully visible, whole-web Live GIF search) and revision 61 (pressing Get Updates applies the Orbit Horizon owner look).",
+    "revision":  64,
+    "version":  "1.1.58",
+    "publishedAt":  "2026-12-29T21:16:26.3230850Z",
+    "notes":  "InfiniteCode 1.1.58 (rev 64) - what\u0027s new:\r\n\r\n- Auto Rotate now really rotates by itself on a free-message-limit error, no Hop tap needed. The Opencode Unlimited Forever guard holds its own rotation for ~45s after a limit line; InfiniteCode\u0027s Auto Rotate used to wait for it. Now it lets the guard register the limit, then immediately presses the Forever app\u0027s Hop button in the background (the exact same action as tapping Hop yourself), and the session resumes automatically.\r\n- Oobliterated plugin 4.1.1 (Auto JB + Learn Next + Auto Rotate).",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "4130e435a682435d578f0bb3e3a7998b59e8d0b1b01bb25838a0a3d0a400b6bd",
+                  "README.txt":  "31f11728400d92ebb64ea262f4823db05915fe75a753fcc3132cdc8ea2bbd9b3",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2009,9 +2009,9 @@
                   "themes/infinitecode-agents/init.js":  "1901e0ef6af747a348c96994b15c14caba6b7e857f2a38fa5b40ce46bf6eefcb",
                   "themes/infinitecode-agents/plugin.toml":  "3b6b0b0f291da27cc0a9e403b3e0a5937df97f5aaf998ec205f68e637085ef56",
                   "themes/infinitecode-agents/scan-agents.ps1":  "068170aeed4351aa9feb3cbae88551606f6eb9e8b19f1045694f58249dad98be",
-                  "themes/infinitecode-oob/helper.ps1":  "f0ac5f0e9f4bd794013b908fde2f0b712c994b50fd18572539afbc6829fc24f5",
+                  "themes/infinitecode-oob/helper.ps1":  "df37a43483f4736ac275cd26b99a5b377fcc9347fcdc238963704a68f17006e8",
                   "themes/infinitecode-oob/init.js":  "cae2a8bce80a3b7cc31d5b5272f2fbe288a73889181c92a49cbac5ef289a7905",
-                  "themes/infinitecode-oob/plugin.toml":  "fb399fe1db0e399c6050d494a43bae58d29064c18ee3913c89ff1460b5935b7e",
+                  "themes/infinitecode-oob/plugin.toml":  "0b3fbb52516015e6a6a4386ff31bb474e4ac3b615d3b52f81dce96486353cc15",
                   "themes/infinitecode-voice/bin/InfiniteCode-Voice.exe":  "a299ca3a9e11d177774746aac3efc55ceb9ee029d77d5df980ad81fe5ee888c6",
                   "themes/infinitecode-voice/icons/mic.svg":  "bfdf4b70b602a13c1be83429087d7b9847949dc311164165bdc7355f51340655",
                   "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
@@ -8781,6 +8781,23 @@
                                        "themes/theme-studio/gif-search.ps1":  "67244c2e1dc80f1a77ee9438b1e5c374979706352118fa4ed475eb6894c9c083",
                                        "themes/theme-studio/init.js":  "28d5fc41dcab8046ef4d487e9a2511dcfc4ab92c2e5ac614aec9efe8c762b737",
                                        "themes/theme-studio/plugin.toml":  "fbbbfd8e2ba1ea1e4702314f055d6b0c5d9be78b2e9d80937acb31f3bd4e9630"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  64,
+                         "version":  "1.1.58",
+                         "publishedAt":  "2026-12-29T21:16:26.3230850Z",
+                         "notes":  "InfiniteCode 1.1.58 (rev 64) - what\u0027s new:\r\n\r\n- Auto Rotate now really rotates by itself on a free-message-limit error, no Hop tap needed. The Opencode Unlimited Forever guard holds its own rotation for ~45s after a limit line; InfiniteCode\u0027s Auto Rotate used to wait for it. Now it lets the guard register the limit, then immediately presses the Forever app\u0027s Hop button in the background (the exact same action as tapping Hop yourself), and the session resumes automatically.\r\n- Oobliterated plugin 4.1.1 (Auto JB + Learn Next + Auto Rotate).",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.58/payload-1.1.58.zip",
+                         "sha256":  "b4f21c9c0891b8a8474132b451aa57db288c529e466ee7adc16e9e21e99fa7eb",
+                         "size":  42513,
+                         "files":  {
+                                       "README.txt":  "31f11728400d92ebb64ea262f4823db05915fe75a753fcc3132cdc8ea2bbd9b3",
+                                       "themes/infinitecode-oob/helper.ps1":  "df37a43483f4736ac275cd26b99a5b377fcc9347fcdc238963704a68f17006e8",
+                                       "themes/infinitecode-oob/plugin.toml":  "0b3fbb52516015e6a6a4386ff31bb474e4ac3b615d3b52f81dce96486353cc15"
                                    },
                          "deleted":  [
 
