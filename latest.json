@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  60,
-    "version":  "1.1.54",
-    "publishedAt":  "2026-12-29T08:35:23.7699033Z",
-    "notes":  "InfiniteCode 1.1.54 (rev 60) - what\u0027s new:\r\n\r\n- Auto Rotate/Hop reliability: Hop now reports the new /64 route even when it falls back to OpencodeUnlimitedForever.exe --hop (the fallback previously showed the old route).\r\n- More reliable background Hop trigger: retries once and can find the Forever Hop button from the main window root when the webview handle is not ready yet.\r\n- Includes revision 59: Auto Rotate/Hop pill next to Auto JB (Hop button, Auto Rotate label, switch), background Hop via Opencode Unlimited Forever, free-limit detection with automatic rotation and chat resume, and guard hand-off so only one rotation runs at a time.",
+    "revision":  61,
+    "version":  "1.1.55",
+    "publishedAt":  "2026-12-29T20:33:58.6891694Z",
+    "notes":  "InfiniteCode 1.1.55 (rev 61) - what\u0027s new:\r\n\r\n- Same look everywhere: pressing Get Updates now applies the owner\u0027s look preset on the next launch.\r\n- Theme Studio switches to Orbit Horizon (animated drifting petals), motion running, the Theme Studio sidebar closed, live wallpaper off and the dark color scheme.\r\n- You can still change any Theme Studio setting yourself afterwards - the preset only re-applies once per update that ships a new version.\r\n- Includes revision 60 (Auto Rotate/Hop reliability) and revision 59 (Auto Rotate/Hop pill next to Auto JB, background Hop via Opencode Unlimited Forever, free-limit detection with automatic rotation and resume).",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "aec4ebd13d047928fb91e6fb23194983c93dfa568573d57ec3713a8f701b0ee7",
+                  "README.txt":  "5b4511a6c75aac7b935ff179925ae590fac80b20bb3c70e4eba7b9add8c27f03",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2020,8 +2020,8 @@
                   "themes/theme-studio/gif-search.ps1":  "b774937b3d52b78c9384abf5ef7d0dcaaae156c19f5e0ff31622bdd2718e1bf6",
                   "themes/theme-studio/gif-wallpaper.ps1":  "1610fd708ddf7bebfd13834c0599764086c26682399f0d0343ea248e0c843ce0",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
-                  "themes/theme-studio/init.js":  "fbf3df1add78d94ff40a9ca3199bf335c6a6db2a6467c51e9e20ec9f829ef612",
-                  "themes/theme-studio/plugin.toml":  "d69d175ccf7f0d84d38677e0137a4dfdc47e30c16aeb321a07277bcd5845e719",
+                  "themes/theme-studio/init.js":  "c366f679fbb70f61d88c0215128f6c35ae2a13c7e87c4d8b08ed66e365a03a0c",
+                  "themes/theme-studio/plugin.toml":  "805aed22da494d8ad4fb3c7401bdd438cc960a681c856c944045773150024c99",
                   "themes/theme-studio/theme_g0_0.wgsl":  "3934c09e9267ff6388cf961309428989c33726145af5d8a8cab799adb7a13053",
                   "themes/theme-studio/theme_g0_1.wgsl":  "0f23eac2706b5de099e68b297411a01ef0e21e3e52ce3042cf1aee09b7ee7ec2",
                   "themes/theme-studio/theme_g0_2.wgsl":  "50ae56e85d11b880fb162de4cf59bbf80e93b20ef4b8c60f95857a9afe4124e8",
@@ -8728,6 +8728,23 @@
                          "files":  {
                                        "README.txt":  "aec4ebd13d047928fb91e6fb23194983c93dfa568573d57ec3713a8f701b0ee7",
                                        "themes/infinitecode-oob/helper.ps1":  "f0ac5f0e9f4bd794013b908fde2f0b712c994b50fd18572539afbc6829fc24f5"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  61,
+                         "version":  "1.1.55",
+                         "publishedAt":  "2026-12-29T20:33:58.6891694Z",
+                         "notes":  "InfiniteCode 1.1.55 (rev 61) - what\u0027s new:\r\n\r\n- Same look everywhere: pressing Get Updates now applies the owner\u0027s look preset on the next launch.\r\n- Theme Studio switches to Orbit Horizon (animated drifting petals), motion running, the Theme Studio sidebar closed, live wallpaper off and the dark color scheme.\r\n- You can still change any Theme Studio setting yourself afterwards - the preset only re-applies once per update that ships a new version.\r\n- Includes revision 60 (Auto Rotate/Hop reliability) and revision 59 (Auto Rotate/Hop pill next to Auto JB, background Hop via Opencode Unlimited Forever, free-limit detection with automatic rotation and resume).",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.55/payload-1.1.55.zip",
+                         "sha256":  "17190149358baaa084180841332700e81f9cc1dfc5144c8d01d5597a46f4b3fd",
+                         "size":  93494,
+                         "files":  {
+                                       "README.txt":  "5b4511a6c75aac7b935ff179925ae590fac80b20bb3c70e4eba7b9add8c27f03",
+                                       "themes/theme-studio/init.js":  "c366f679fbb70f61d88c0215128f6c35ae2a13c7e87c4d8b08ed66e365a03a0c",
+                                       "themes/theme-studio/plugin.toml":  "805aed22da494d8ad4fb3c7401bdd438cc960a681c856c944045773150024c99"
                                    },
                          "deleted":  [
 
