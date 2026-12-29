@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  61,
-    "version":  "1.1.55",
-    "publishedAt":  "2026-12-29T20:33:58.6891694Z",
-    "notes":  "InfiniteCode 1.1.55 (rev 61) - what\u0027s new:\r\n\r\n- Same look everywhere: pressing Get Updates now applies the owner\u0027s look preset on the next launch.\r\n- Theme Studio switches to Orbit Horizon (animated drifting petals), motion running, the Theme Studio sidebar closed, live wallpaper off and the dark color scheme.\r\n- You can still change any Theme Studio setting yourself afterwards - the preset only re-applies once per update that ships a new version.\r\n- Includes revision 60 (Auto Rotate/Hop reliability) and revision 59 (Auto Rotate/Hop pill next to Auto JB, background Hop via Opencode Unlimited Forever, free-limit detection with automatic rotation and resume).",
+    "revision":  62,
+    "version":  "1.1.56",
+    "publishedAt":  "2026-12-29T20:52:50.6043583Z",
+    "notes":  "InfiniteCode 1.1.56 (rev 62) - what\u0027s new:\r\n\r\n- Sidebars stay visible: the look preset now keeps the Theme Studio sidebar open (groups + live GIFs) instead of collapsing it.\r\n- Hidden sidebar arrow: when the Theme Studio sidebar is hidden with Hide, a slim rail with a little left arrow stays on the right edge - click the arrow to bring the sidebar straight back. It can never be hidden forever.\r\n- Theme Studio header fixed: the Hide button is fully visible (\"Hide \u003c\") beside Pause on the title row, with the subtitle on its own line, so it is no longer clipped off the right edge.\r\n- Whole-web Live GIF search: the Live GIFs panel now searches Bing Images animated GIFs on top of Giphy and Tenor; page one mixes Giphy 16 + Tenor 16 + web results, and a \"Load 48 more GIFs\" button pages through the web so any GIF on the web can be found and used. Any https GIF/WebP/MP4 URL is accepted as a live wallpaper.\r\n- Theme Studio 3.4.0. Includes rev 61: pressing Get Updates applies the Orbit Horizon look preset (animated drifting petals, motion running, live wallpaper off, dark color scheme).",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "5b4511a6c75aac7b935ff179925ae590fac80b20bb3c70e4eba7b9add8c27f03",
+                  "README.txt":  "a0b42461ff29f48347912bb0f96d0278c61189305532fa83b2976a440e8d603c",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2017,11 +2017,11 @@
                   "themes/infinitecode-voice/icons/mic-live.svg":  "1f48f03387b5560894294bd6de3d64f9f3696dcb173ae3d80f5b6339cc2161f1",
                   "themes/infinitecode-voice/init.js":  "2b0e9faabc7a790209afd61ff535cc0842482b5dda7d4fd8d16707a608d39189",
                   "themes/infinitecode-voice/plugin.toml":  "b545ac2dd4fb04045bda7b852182720973ee14b56aabbf4575f91ab781ea09c2",
-                  "themes/theme-studio/gif-search.ps1":  "b774937b3d52b78c9384abf5ef7d0dcaaae156c19f5e0ff31622bdd2718e1bf6",
+                  "themes/theme-studio/gif-search.ps1":  "8adce471e91afc14480353b50a7c2dda3bbcddd56419abd2ac8a4b85a29ec632",
                   "themes/theme-studio/gif-wallpaper.ps1":  "1610fd708ddf7bebfd13834c0599764086c26682399f0d0343ea248e0c843ce0",
                   "themes/theme-studio/icons/ts-theme.svg":  "10c952d0cdba4e86c329c06d489d65893925483686de1f56d41a85bd801f9528",
-                  "themes/theme-studio/init.js":  "c366f679fbb70f61d88c0215128f6c35ae2a13c7e87c4d8b08ed66e365a03a0c",
-                  "themes/theme-studio/plugin.toml":  "805aed22da494d8ad4fb3c7401bdd438cc960a681c856c944045773150024c99",
+                  "themes/theme-studio/init.js":  "31f9df9640c527d7cd59b3a03acab7a379e56cb91caefa27ca1403b623649e8b",
+                  "themes/theme-studio/plugin.toml":  "53ae39b3dfcd2f591dc297a08e3eb13aaf74adc7aff1121866b1a30abd0d7d38",
                   "themes/theme-studio/theme_g0_0.wgsl":  "3934c09e9267ff6388cf961309428989c33726145af5d8a8cab799adb7a13053",
                   "themes/theme-studio/theme_g0_1.wgsl":  "0f23eac2706b5de099e68b297411a01ef0e21e3e52ce3042cf1aee09b7ee7ec2",
                   "themes/theme-studio/theme_g0_2.wgsl":  "50ae56e85d11b880fb162de4cf59bbf80e93b20ef4b8c60f95857a9afe4124e8",
@@ -8745,6 +8745,24 @@
                                        "README.txt":  "5b4511a6c75aac7b935ff179925ae590fac80b20bb3c70e4eba7b9add8c27f03",
                                        "themes/theme-studio/init.js":  "c366f679fbb70f61d88c0215128f6c35ae2a13c7e87c4d8b08ed66e365a03a0c",
                                        "themes/theme-studio/plugin.toml":  "805aed22da494d8ad4fb3c7401bdd438cc960a681c856c944045773150024c99"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  62,
+                         "version":  "1.1.56",
+                         "publishedAt":  "2026-12-29T20:52:50.6043583Z",
+                         "notes":  "InfiniteCode 1.1.56 (rev 62) - what\u0027s new:\r\n\r\n- Sidebars stay visible: the look preset now keeps the Theme Studio sidebar open (groups + live GIFs) instead of collapsing it.\r\n- Hidden sidebar arrow: when the Theme Studio sidebar is hidden with Hide, a slim rail with a little left arrow stays on the right edge - click the arrow to bring the sidebar straight back. It can never be hidden forever.\r\n- Theme Studio header fixed: the Hide button is fully visible (\"Hide \u003c\") beside Pause on the title row, with the subtitle on its own line, so it is no longer clipped off the right edge.\r\n- Whole-web Live GIF search: the Live GIFs panel now searches Bing Images animated GIFs on top of Giphy and Tenor; page one mixes Giphy 16 + Tenor 16 + web results, and a \"Load 48 more GIFs\" button pages through the web so any GIF on the web can be found and used. Any https GIF/WebP/MP4 URL is accepted as a live wallpaper.\r\n- Theme Studio 3.4.0. Includes rev 61: pressing Get Updates applies the Orbit Horizon look preset (animated drifting petals, motion running, live wallpaper off, dark color scheme).",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.56/payload-1.1.56.zip",
+                         "sha256":  "1190d03264ffb86a77ee6b850d995f7c66becefdcbd6cbe7cef35115e94cb289",
+                         "size":  98347,
+                         "files":  {
+                                       "README.txt":  "a0b42461ff29f48347912bb0f96d0278c61189305532fa83b2976a440e8d603c",
+                                       "themes/theme-studio/gif-search.ps1":  "8adce471e91afc14480353b50a7c2dda3bbcddd56419abd2ac8a4b85a29ec632",
+                                       "themes/theme-studio/init.js":  "31f9df9640c527d7cd59b3a03acab7a379e56cb91caefa27ca1403b623649e8b",
+                                       "themes/theme-studio/plugin.toml":  "53ae39b3dfcd2f591dc297a08e3eb13aaf74adc7aff1121866b1a30abd0d7d38"
                                    },
                          "deleted":  [
 
