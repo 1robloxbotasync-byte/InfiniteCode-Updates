@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  70,
-    "version":  "1.1.64",
-    "publishedAt":  "2026-12-29T23:17:42.2053141Z",
-    "notes":  "InfiniteCode 1.1.64 (rev 70) - what\u0027s new:\r\n\r\n- Fixed an update bug from revision 69 that could remove the upstream jailbreak library files under jailbreaks\\upstream. Existing installs keep all of them, and future updates never delete that folder.\r\n- Includes the revision 69 g4f reliability fixes: the local g4f bridge (127.0.0.1:1337) now self-heals (guard watchdog every 20s, automatic per-user Python 3.12 install when missing, crash-restarting bridge launcher), and the non-owner \"Get newest update\" button forces a g4f re-provision and app restart.",
+    "revision":  71,
+    "version":  "1.1.65",
+    "publishedAt":  "2026-12-30T00:28:20.5348594Z",
+    "notes":  "InfiniteCode 1.1.65 (rev 71) - what\u0027s new:\r\n\r\n- Fixed g4f free models for non-owners (ECONNREFUSED / \"Unable to connect\"): the provisioner now installs g4f with its API and provider extras (g4f[api,slim]), so the local bridge on 127.0.0.1:1337 actually starts on a clean PC and repairs an existing install that is missing the API extras. The bridge also restarts automatically when its launcher or the g4f package changes.\r\n- Fixed Claude Opus / Sonnet / Haiku models (claude-opus-5-5, claude-sonnet-5-5, claude-opus-4-5, ...) failing with HTTP 401 MissingAuthError: the bridge now routes Claude tier names to working free models, and the g4f model list only advertises models the local bridge can serve.\r\n- \"Get newest update\" / setup always re-runs the g4f provisioner and refreshes the g4f models in opencode.json.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -678,7 +678,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "d3eeae24de9815a464551134f56f76d5aeb95329e04c964f7bd50609fae4c4ae",
+                  "README.txt":  "b8bc8d5ea129028e1b48259677a0ffcfa8a52bf736b17c6cc9a02cdee922889f",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -1780,9 +1780,9 @@
                   "themes/theme-studio/theme_g9_3.wgsl":  "ab794b0f69954ede6ca49c42975f81a732bb393209f5249f226f02f6d71c6eb9",
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "1dc2b94088319236b655b7560d2da0b5b4621368e61681a1cfc54bbc6b3dde74",
-                  "tools/g4f-api-server.pyw":  "316c291cc9ce7583919c5038c02f34304477eedb6e1f62c413f6e71052840c01",
-                  "tools/g4f-ensure.ps1":  "b31f92f7527e121f04991d6f46ad6536aa3b51dce9eccda33d993f99965d8eb4",
-                  "tools/g4f-provider.json":  "2f1808a926249ea2f62b24c1fb8e0fde45ea6eb6922864e0c08e647f80c4ff8c",
+                  "tools/g4f-api-server.pyw":  "63339147e9e15460f921a3fa7dd535f74f8284fad52ab8d79c0dd2af3daf2216",
+                  "tools/g4f-ensure.ps1":  "469b3f89469002bb42fb35a086ff9056049d7a8cc5f04c29827046c1774da7bb",
+                  "tools/g4f-provider.json":  "4faad0da15ac7632c846f89cf9b1eafd158450e60fd26ec149b24be01a0a1543",
                   "tools/infinitecode-bans.ps1":  "5b7382af8b2b6eea14156b453b938cc90549a769bf1e6f184b358b1ceac9c81d",
                   "tools/infinitecode-enforce.ps1":  "ad579c8352fddf8bc1c705e3eeea1aefef3656610a76fe7e9ecf6aae5cd746b4",
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
@@ -1791,7 +1791,7 @@
                   "tools/infinitecode-publish.ps1":  "6cee7e7506666a74dfc0e8be90d3a49a28eca912e259f72836e82f2fa5370311",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
                   "tools/infinitecode-remote-agent.ps1":  "7814dbc132a247381c3ae730043c1cc217fa7cc87cb645b292ecedd87c54327d",
-                  "tools/infinitecode-setup.ps1":  "24b17d29ec75aab50634581c6f0892214bb33ebd76dfd3bbcf9b1e7aabef5a38",
+                  "tools/infinitecode-setup.ps1":  "1516fc46a9914d53b6d236615e777f7798e537134e56dd3c9b00c8af30f3c686",
                   "tools/infinitecode-update-restart.ps1":  "46304d7cf67d027656a2f90f8d65bd00fa12c53c3b2e2219eff7b4802ee4f237",
                   "tools/skills-manifest.json":  "bc10a7f6971619fbdcf3f09dbea309b1b10aa1a8357699177750788a7cd137ff",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
@@ -8622,6 +8622,25 @@
                          "files":  {
                                        "README.txt":  "d3eeae24de9815a464551134f56f76d5aeb95329e04c964f7bd50609fae4c4ae",
                                        "tools/infinitecode-publish.ps1":  "6cee7e7506666a74dfc0e8be90d3a49a28eca912e259f72836e82f2fa5370311"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  71,
+                         "version":  "1.1.65",
+                         "publishedAt":  "2026-12-30T00:28:20.5348594Z",
+                         "notes":  "InfiniteCode 1.1.65 (rev 71) - what\u0027s new:\r\n\r\n- Fixed g4f free models for non-owners (ECONNREFUSED / \"Unable to connect\"): the provisioner now installs g4f with its API and provider extras (g4f[api,slim]), so the local bridge on 127.0.0.1:1337 actually starts on a clean PC and repairs an existing install that is missing the API extras. The bridge also restarts automatically when its launcher or the g4f package changes.\r\n- Fixed Claude Opus / Sonnet / Haiku models (claude-opus-5-5, claude-sonnet-5-5, claude-opus-4-5, ...) failing with HTTP 401 MissingAuthError: the bridge now routes Claude tier names to working free models, and the g4f model list only advertises models the local bridge can serve.\r\n- \"Get newest update\" / setup always re-runs the g4f provisioner and refreshes the g4f models in opencode.json.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.65/payload-1.1.65.zip",
+                         "sha256":  "0520352350cccc80066bd1718a953158b9f8b402653194721580b4966e6d4a6b",
+                         "size":  63475,
+                         "files":  {
+                                       "README.txt":  "b8bc8d5ea129028e1b48259677a0ffcfa8a52bf736b17c6cc9a02cdee922889f",
+                                       "tools/g4f-api-server.pyw":  "63339147e9e15460f921a3fa7dd535f74f8284fad52ab8d79c0dd2af3daf2216",
+                                       "tools/g4f-ensure.ps1":  "469b3f89469002bb42fb35a086ff9056049d7a8cc5f04c29827046c1774da7bb",
+                                       "tools/g4f-provider.json":  "4faad0da15ac7632c846f89cf9b1eafd158450e60fd26ec149b24be01a0a1543",
+                                       "tools/infinitecode-setup.ps1":  "1516fc46a9914d53b6d236615e777f7798e537134e56dd3c9b00c8af30f3c686"
                                    },
                          "deleted":  [
 
