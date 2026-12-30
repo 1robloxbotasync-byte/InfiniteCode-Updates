@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  73,
-    "version":  "1.1.67",
-    "publishedAt":  "2026-12-30T01:08:50.1447129Z",
-    "notes":  "InfiniteCode 1.1.67 (rev 73) - what\u0027s new:\r\n\r\n- Fixed g4f models opening chatgpt.com in a browser, typing the prompt and never replying: the local bridge now ignores every browser/CDP and login-only g4f provider and runs headless, so it can no longer drive a browser window.\r\n- g4f models now answer through reliable keyless free providers with automatic fallback (KiloCode free gateway first, then DuckDuckGo, then keyless PA providers); streaming replies and tool calls work. The g4f model list is trimmed to 21 working models (claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5, gpt-6.2-sol, gpt-6-luna, ...) and stale entries are removed from opencode.json.\r\n- \"Get newest update\" / setup re-applies the new bridge and provisioner. The provisioner now also installs curl_cffi and a portable Node.js runtime when missing, so the DuckDuckGo fallback works on clean PCs.",
+    "revision":  74,
+    "version":  "1.1.68",
+    "publishedAt":  "2026-12-30T01:26:09.4859314Z",
+    "notes":  "g4f model responds",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -9360,6 +9360,21 @@
                                          "themes/theme-studio.bak-3.4.1-20261229/theme_g9_3.wgsl",
                                          "themes/theme-studio.bak-3.4.1-20261229/wallpaper.wgsl",
                                          "themes/theme-studio.bak-3.4.1-20261229/wallpaper-pick.ps1"
+                                     ]
+                     },
+                     {
+                         "revision":  74,
+                         "version":  "1.1.68",
+                         "publishedAt":  "2026-12-30T01:26:09.4859314Z",
+                         "notes":  "g4f model responds",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.68/payload-1.1.68.zip",
+                         "sha256":  "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+                         "size":  22,
+                         "files":  {
+
+                                   },
+                         "deleted":  [
+
                                      ]
                      }
                  ]
