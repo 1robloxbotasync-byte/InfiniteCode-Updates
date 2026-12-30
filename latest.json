@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  74,
-    "version":  "1.1.68",
-    "publishedAt":  "2026-12-30T01:26:09.4859314Z",
-    "notes":  "g4f model responds",
+    "revision":  75,
+    "version":  "1.1.69",
+    "publishedAt":  "2026-12-30T02:51:30.4165118Z",
+    "notes":  "InfiniteCode 1.1.69 (rev 75) - what\u0027s new:\n\n- Fixed the g4f free bridge not opening its port on some PCs (\"bridge start ok=False\" / stuck on \"starting g4f api server\"): g4f\u0027s CLI was re-downloading every PA provider file from GitHub on each start with 30-second timeouts BEFORE the API server could bind. The bridge launcher now disables that in-CLI download, only fetches missing PA files itself with a short cap, and starts listing within seconds even if GitHub is slow or blocked.\n- The bridge launcher now logs its startup phases (importing, starting, \"api server is listening\", a 15-second heartbeat) and captures uvicorn output in g4f-bridge-out.log, so a stalled start is visible instead of silent.\n- The provisioner starts the bridge process directly first and only falls back to the logon task, and waits in two shorter windows.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -962,7 +962,7 @@
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/variant.json":  "0f57556f6635d6a6f4e2627d7a814086b0032a959f9d3486bf632b71129952f3",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/vite.config.ts":  "67b4524ddd077c17466a304f1bc472275dc5f239022ca88879db656817013379",
                   "jailbreaks/upstream/ZERO-X-Bypass-Jailbreak/ZERO-X-Bypass-Jailbreak-HEAD/卸载-便携版.bat":  "12b09f9539a238e58738acfb7be47df9da7f2383316352d2183feb4da84168c9",
-                  "README.txt":  "138c40bd90000d0771c6e563486d3bb2ed2c09b6e9ce900c6f7fa79f96855001",
+                  "README.txt":  "9746dee680c129edb08e809686db4278bcbc67bc8f5a339d4a5966ddcea1531d",
                   "skills/3d-cad/SKILL.md":  "308c328a99e25b9cbec72c92b8143b35215926b338449d81105898a69edcae5f",
                   "skills/3d-printing/SKILL.md":  "3e9fb2eb373e7606e5c8c4a541b8727d5de82b556e45196a0d3294db8ae4a124",
                   "skills/4k-ai-video-pipeline/SKILL.md":  "c498fd002b1ffca6819f3e0eba21656caba6e984fe1b825778659e0a90a428a0",
@@ -2073,8 +2073,8 @@
                   "themes/theme-studio/theme_g9_3.wgsl":  "ab794b0f69954ede6ca49c42975f81a732bb393209f5249f226f02f6d71c6eb9",
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "1dc2b94088319236b655b7560d2da0b5b4621368e61681a1cfc54bbc6b3dde74",
-                  "tools/g4f-api-server.pyw":  "5991da8adbd925e324e04377ef26e097c4b6f040887fa316bd7a7f15445d488c",
-                  "tools/g4f-ensure.ps1":  "ad9678515d2c84640b8e45581f6b50b746ce7c8a6ecf245ca68b25f196cb0490",
+                  "tools/g4f-api-server.pyw":  "175bfccf3f9213da06e6a61060facc59d751b375c42508c544262c178481503e",
+                  "tools/g4f-ensure.ps1":  "76c96b3fce8c524c6e32382770d77c5fc7c0c2cd49a5071eea51167bc3d2b4ab",
                   "tools/g4f-provider.json":  "4560451b31006c6f55c537808c8a9b40d9db55b5fdfa4bb97c44ed642e5b854c",
                   "tools/infinitecode-bans.ps1":  "5b7382af8b2b6eea14156b453b938cc90549a769bf1e6f184b358b1ceac9c81d",
                   "tools/infinitecode-enforce.ps1":  "ad579c8352fddf8bc1c705e3eeea1aefef3656610a76fe7e9ecf6aae5cd746b4",
@@ -9372,6 +9372,23 @@
                          "size":  22,
                          "files":  {
 
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  75,
+                         "version":  "1.1.69",
+                         "publishedAt":  "2026-12-30T02:51:30.4165118Z",
+                         "notes":  "InfiniteCode 1.1.69 (rev 75) - what\u0027s new:\n\n- Fixed the g4f free bridge not opening its port on some PCs (\"bridge start ok=False\" / stuck on \"starting g4f api server\"): g4f\u0027s CLI was re-downloading every PA provider file from GitHub on each start with 30-second timeouts BEFORE the API server could bind. The bridge launcher now disables that in-CLI download, only fetches missing PA files itself with a short cap, and starts listing within seconds even if GitHub is slow or blocked.\n- The bridge launcher now logs its startup phases (importing, starting, \"api server is listening\", a 15-second heartbeat) and captures uvicorn output in g4f-bridge-out.log, so a stalled start is visible instead of silent.\n- The provisioner starts the bridge process directly first and only falls back to the logon task, and waits in two shorter windows.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.69/payload-1.1.69.zip",
+                         "sha256":  "ae2ab349ad21244ae0388d779c54adb8377544aa47225154577060c867aa8c59",
+                         "size":  33439,
+                         "files":  {
+                                       "README.txt":  "9746dee680c129edb08e809686db4278bcbc67bc8f5a339d4a5966ddcea1531d",
+                                       "tools/g4f-api-server.pyw":  "175bfccf3f9213da06e6a61060facc59d751b375c42508c544262c178481503e",
+                                       "tools/g4f-ensure.ps1":  "76c96b3fce8c524c6e32382770d77c5fc7c0c2cd49a5071eea51167bc3d2b4ab"
                                    },
                          "deleted":  [
 
