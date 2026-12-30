@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  76,
-    "version":  "1.1.70",
-    "publishedAt":  "2026-12-30T17:34:32.7208812Z",
-    "notes":  "InfiniteCode 1.1.70 rev 76 - fixes: (1) Continue from this session no longer gets denied running prompt.submit: it creates the new session through the server API and its bundled copy plus plugin trust hash are managed by setup. (2) Compaction produced no summary / Session compaction interrupted: the guard compaction hook strips the huge skills catalog from compaction requests and requires the exact template headings, so summaries finish within the output limit. (3) The update-restart helper runs a second setup pass while the app is closed so new bundled plugins and their trust hashes are recorded before relaunch.",
+    "revision":  77,
+    "version":  "1.1.71",
+    "publishedAt":  "2026-12-30T22:39:38.7959853Z",
+    "notes":  "InfiniteCode 1.1.71 rev 77 - updater and compaction fixes: (1) Update loop: \u0027Get newest updates\u0027, the update watcher and the restart helper no longer re-apply or restart when revision is 0, equal or older, and now report \u0027Already up to date\u0027; publish-time owner self-restart removed. (2) Compaction: buffer 15% with truthful per-model limits and opencode/muse-ember-1.1-free#low as the compaction model; guard no longer forces 1% buffer or 1M limits on small models. (3) Bundled plugin trust changes while the app is running no longer re-log \u0027restart required\u0027 every 30 seconds.",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1311,12 +1311,12 @@
                   "tools/InfiniteCode-Guard.exe":  "121937a97d7fc5e3fda0ac02a0bece70739562d457372caaa0b5570880b494ec",
                   "tools/infinitecode-lockdown.ps1":  "c24e7b6a4039af051e7fbf9544d0e106eff0f334fc8ea75645b96564700a0fbf",
                   "tools/infinitecode-pcs.ps1":  "47df271f2494cece5effc365f5b9be5ae6e4f82f18bf200419e0e0417a58879e",
-                  "tools/infinitecode-publish.ps1":  "fa984f4b997bfccb5d5dac4d70e5de38dc9afca51a1a014bc240f42d8ce16320",
+                  "tools/infinitecode-publish.ps1":  "c7c6f9e04fbb3e35ca89e5e8f3f10523b9cdb5567e42f0cbf4a5858d0e440e1a",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
                   "tools/infinitecode-remote-agent.ps1":  "7814dbc132a247381c3ae730043c1cc217fa7cc87cb645b292ecedd87c54327d",
-                  "tools/infinitecode-setup.ps1":  "35204bcd72902ad3720ec1730f4950892133ad70e353a393f0b1e97ee55c8bde",
+                  "tools/infinitecode-setup.ps1":  "c7b65016ec5bf48f92cf8f3d98c106d94553104ba97e92d654bb166dacf379cd",
                   "tools/infinitecode-setup.ps1.bak-compaction-fix-20261228-234307":  "7f836504a2e521b7c1dc818bcd33d18a695c93569dc40842a8a6c443be96633d",
-                  "tools/infinitecode-update-restart.ps1":  "1c92402a379c1c759b3486cb4d71ae3d4a19888a63c4bc2c2b6637fa5d275e2c",
+                  "tools/infinitecode-update-restart.ps1":  "b6f8c2fa87be8135c32fb5f098150b4a8d1c6dee5a2a745c3d9217f7f068e660",
                   "tools/skills-manifest.json":  "bc10a7f6971619fbdcf3f09dbea309b1b10aa1a8357699177750788a7cd137ff",
                   "unlimited/.gitignore":  "aa5d2ed5a1dd7e06ee34171460e0cdde7f040152b92bd9f14f2f03bdbbf645f1",
                   "unlimited/app/OpenCode-Unlimited.cmd":  "aa3c09f377d6cd92af99976cd1694f6d920a1d59cdfd1468ea01e02ce0213569",
@@ -1341,7 +1341,7 @@
                   "unlimited/README.md":  "a4b98cc724d33fda30e855d2e7dfd3c42472f84045c0adab8d56e9edca0a31d9",
                   "unlimited/scripts/release.ps1":  "2750d2027ed106e10b5200c45a5be4a464ea7559e98037a454de49b1b789ce85",
                   "updates/baseline.json":  "6d86487cdac9c5b55683e71228a039a4d727117fcfaf8e323b0b25f112cd1424",
-                  "updates/infinitecode-updates/init.js":  "86b53c4a321313c002e46bd5033199d385ec9c9f0729b058b4a2cfdc813d92fa",
+                  "updates/infinitecode-updates/init.js":  "303c9e2f57acd39a31eab6f8ed8393f85604700bd73db3a18a9b4c05d96f66f6",
                   "updates/infinitecode-updates/plugin.toml":  "4ec033635f46a884b901ba09d5eebaf41d17fc294c69ae801eec776288eb48ac"
               },
     "releases":  [
@@ -8701,6 +8701,24 @@
                                          "jailbreaks/UNIVERSAL/classic-prompts.md",
                                          "jailbreaks/UNIVERSAL/defense-notes.md",
                                          "jailbreaks/UNIVERSAL/techniques.md"
+                                     ]
+                     },
+                     {
+                         "revision":  77,
+                         "version":  "1.1.71",
+                         "publishedAt":  "2026-12-30T22:39:38.7959853Z",
+                         "notes":  "InfiniteCode 1.1.71 rev 77 - updater and compaction fixes: (1) Update loop: \u0027Get newest updates\u0027, the update watcher and the restart helper no longer re-apply or restart when revision is 0, equal or older, and now report \u0027Already up to date\u0027; publish-time owner self-restart removed. (2) Compaction: buffer 15% with truthful per-model limits and opencode/muse-ember-1.1-free#low as the compaction model; guard no longer forces 1% buffer or 1M limits on small models. (3) Bundled plugin trust changes while the app is running no longer re-log \u0027restart required\u0027 every 30 seconds.",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.71/payload-1.1.71.zip",
+                         "sha256":  "9ccec3529b2149172380315b46c19c746e86134e7d7ffad84e9579d063d76574",
+                         "size":  63965,
+                         "files":  {
+                                       "tools/infinitecode-publish.ps1":  "c7c6f9e04fbb3e35ca89e5e8f3f10523b9cdb5567e42f0cbf4a5858d0e440e1a",
+                                       "tools/infinitecode-setup.ps1":  "c7b65016ec5bf48f92cf8f3d98c106d94553104ba97e92d654bb166dacf379cd",
+                                       "tools/infinitecode-update-restart.ps1":  "b6f8c2fa87be8135c32fb5f098150b4a8d1c6dee5a2a745c3d9217f7f068e660",
+                                       "updates/infinitecode-updates/init.js":  "303c9e2f57acd39a31eab6f8ed8393f85604700bd73db3a18a9b4c05d96f66f6"
+                                   },
+                         "deleted":  [
+
                                      ]
                      }
                  ]
