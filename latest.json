@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  77,
-    "version":  "1.1.71",
-    "publishedAt":  "2026-12-30T22:39:38.7959853Z",
-    "notes":  "InfiniteCode 1.1.71 rev 77 - updater and compaction fixes: (1) Update loop: \u0027Get newest updates\u0027, the update watcher and the restart helper no longer re-apply or restart when revision is 0, equal or older, and now report \u0027Already up to date\u0027; publish-time owner self-restart removed. (2) Compaction: buffer 15% with truthful per-model limits and opencode/muse-ember-1.1-free#low as the compaction model; guard no longer forces 1% buffer or 1M limits on small models. (3) Bundled plugin trust changes while the app is running no longer re-log \u0027restart required\u0027 every 30 seconds.",
+    "revision":  78,
+    "version":  "1.1.72",
+    "publishedAt":  "2027-01-02T03:31:47.8094267Z",
+    "notes":  "Fix session compaction: 15% buffer + truthful model limits",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1314,7 +1314,7 @@
                   "tools/infinitecode-publish.ps1":  "c7c6f9e04fbb3e35ca89e5e8f3f10523b9cdb5567e42f0cbf4a5858d0e440e1a",
                   "tools/infinitecode-remote.ps1":  "3eb047c1a1c519f0ced0aa2fdf81245aa69150035a80c44466f06624f8dbc76f",
                   "tools/infinitecode-remote-agent.ps1":  "7814dbc132a247381c3ae730043c1cc217fa7cc87cb645b292ecedd87c54327d",
-                  "tools/infinitecode-setup.ps1":  "c7b65016ec5bf48f92cf8f3d98c106d94553104ba97e92d654bb166dacf379cd",
+                  "tools/infinitecode-setup.ps1":  "8e3c6a99d5f2bde68821d22ba5192228a767ea5a3542a0efe5f11daa4f269bf1",
                   "tools/infinitecode-setup.ps1.bak-compaction-fix-20261228-234307":  "7f836504a2e521b7c1dc818bcd33d18a695c93569dc40842a8a6c443be96633d",
                   "tools/infinitecode-update-restart.ps1":  "b6f8c2fa87be8135c32fb5f098150b4a8d1c6dee5a2a745c3d9217f7f068e660",
                   "tools/skills-manifest.json":  "bc10a7f6971619fbdcf3f09dbea309b1b10aa1a8357699177750788a7cd137ff",
@@ -8716,6 +8716,21 @@
                                        "tools/infinitecode-setup.ps1":  "c7b65016ec5bf48f92cf8f3d98c106d94553104ba97e92d654bb166dacf379cd",
                                        "tools/infinitecode-update-restart.ps1":  "b6f8c2fa87be8135c32fb5f098150b4a8d1c6dee5a2a745c3d9217f7f068e660",
                                        "updates/infinitecode-updates/init.js":  "303c9e2f57acd39a31eab6f8ed8393f85604700bd73db3a18a9b4c05d96f66f6"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  78,
+                         "version":  "1.1.72",
+                         "publishedAt":  "2027-01-02T03:31:47.8094267Z",
+                         "notes":  "Fix session compaction: 15% buffer + truthful model limits",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.72/payload-1.1.72.zip",
+                         "sha256":  "9de17c026794386632166a14c17aca033ca5336c35d9be2ea892748a47307e3b",
+                         "size":  35422,
+                         "files":  {
+                                       "tools/infinitecode-setup.ps1":  "8e3c6a99d5f2bde68821d22ba5192228a767ea5a3542a0efe5f11daa4f269bf1"
                                    },
                          "deleted":  [
 
