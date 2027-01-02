@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "repo":  "1robloxbotasync-byte/InfiniteCode-Updates",
-    "revision":  78,
-    "version":  "1.1.72",
-    "publishedAt":  "2027-01-02T03:31:47.8094267Z",
-    "notes":  "Fix session compaction: 15% buffer + truthful model limits",
+    "revision":  79,
+    "version":  "1.1.73",
+    "publishedAt":  "2027-01-02T04:10:09.2807889Z",
+    "notes":  "Keep compaction config fixed: g4f bridge keeper (15% buffer + truthful limits) for installs whose setup script is protected from feed updates",
     "files":  {
                   "app/i18n/am.spans":  "4c7b737c22947c5fa3ebf4dc3b1c12882f607338c228acd5a8ff791859a9c56a",
                   "app/i18n/am.txt":  "a8097928ee1694d98dbdbb512e66d3665f03ee0e6fbd02c90e64b22ebbcae226",
@@ -1303,8 +1303,8 @@
                   "themes/theme-studio/theme_g9_3.wgsl":  "ab794b0f69954ede6ca49c42975f81a732bb393209f5249f226f02f6d71c6eb9",
                   "themes/theme-studio/wallpaper.wgsl":  "fb44ad7547652080889584650e90b55d2a039ffd3908531e7548f6c1f6a66e41",
                   "themes/theme-studio/wallpaper-pick.ps1":  "1dc2b94088319236b655b7560d2da0b5b4621368e61681a1cfc54bbc6b3dde74",
-                  "tools/g4f-api-server.pyw":  "175bfccf3f9213da06e6a61060facc59d751b375c42508c544262c178481503e",
-                  "tools/g4f-ensure.ps1":  "76c96b3fce8c524c6e32382770d77c5fc7c0c2cd49a5071eea51167bc3d2b4ab",
+                  "tools/g4f-api-server.pyw":  "d31eaff9da195ff6225eb79420f98628c2b6accfdbf3070b02c2718ec3dacf0a",
+                  "tools/g4f-ensure.ps1":  "8270168badca132e040f86dcdef09f6743dbbae255573895aefd46d224732668",
                   "tools/g4f-provider.json":  "1107ba23e04104ff6dc69d58b910e05966ba47edaa2b32035b113b18e6abd861",
                   "tools/infinitecode-bans.ps1":  "5b7382af8b2b6eea14156b453b938cc90549a769bf1e6f184b358b1ceac9c81d",
                   "tools/infinitecode-enforce.ps1":  "ad579c8352fddf8bc1c705e3eeea1aefef3656610a76fe7e9ecf6aae5cd746b4",
@@ -8731,6 +8731,22 @@
                          "size":  35422,
                          "files":  {
                                        "tools/infinitecode-setup.ps1":  "8e3c6a99d5f2bde68821d22ba5192228a767ea5a3542a0efe5f11daa4f269bf1"
+                                   },
+                         "deleted":  [
+
+                                     ]
+                     },
+                     {
+                         "revision":  79,
+                         "version":  "1.1.73",
+                         "publishedAt":  "2027-01-02T04:10:09.2807889Z",
+                         "notes":  "Keep compaction config fixed: g4f bridge keeper (15% buffer + truthful limits) for installs whose setup script is protected from feed updates",
+                         "url":  "https://github.com/1robloxbotasync-byte/InfiniteCode-Updates/releases/download/v1.1.73/payload-1.1.73.zip",
+                         "sha256":  "c89b34875db7f103b666a2e64627904f48d1d6ad5ee7c1d58510b5c685b79a9a",
+                         "size":  14660,
+                         "files":  {
+                                       "tools/g4f-api-server.pyw":  "d31eaff9da195ff6225eb79420f98628c2b6accfdbf3070b02c2718ec3dacf0a",
+                                       "tools/g4f-ensure.ps1":  "8270168badca132e040f86dcdef09f6743dbbae255573895aefd46d224732668"
                                    },
                          "deleted":  [
 
